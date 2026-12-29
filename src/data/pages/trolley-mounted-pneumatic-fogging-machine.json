@@ -1,0 +1,103 @@
+{
+  "path": "/trolley-mounted-pneumatic-fogging-machine/",
+  "title": "Trolley Mounted Pneumatic Fogging Machine - Technsys",
+  "description": "Technsys offers a Trolley Mounted Pneumatic Fogging Machine designed for efficient and effective disinfection. This portable system allows for easy maneuverability, ensuring thorough coverage in various areas.",
+  "kind": "product",
+  "blocks": [
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 43.6,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/EFS-1.png",
+              "alt": "Trolley Mounted Pneumatic Fogging Machine"
+            }
+          ]
+        },
+        {
+          "w": 55.7,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Trolley Mounted Pneumatic Fogging Machine"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys offers a Trolley Mounted Pneumatic Fogging Machine designed for efficient and effective disinfection. This portable system allows for easy maneuverability, ensuring thorough coverage in various areas. Utilizing pneumatic power, it delivers a fine mist of disinfectant, making it ideal for sanitizing large spaces quickly and uniformly.</p>"
+            },
+            {
+              "t": "row",
+              "cols": [
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Enquire Now",
+                      "href": "/contact-us/"
+                    }
+                  ]
+                },
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Get The Best Price",
+                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<h3>Product Details:</h3><table><tbody><tr><td>Brand</td><td>Technsys</td></tr><tr><td>Material</td><td>Stainless Steel</td></tr><tr><td>Automation Grade</td><td>Semi-Automatic</td></tr><tr><td>Fuel Tank Capacity</td><td>2 L</td></tr><tr><td>Usage/Application</td><td>Fumigation</td></tr><tr><td>Model Name/Number</td><td>TP-17</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "video",
+              "id": "ECsJegws1JA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "html",
+      "html": "<p><b>Pneumatic 4 way Fogger<br/><br/>Model: TP-17 Mobile Fogger<br/><br/></b>It is designed for ease of operation and easy to move from place to place and can be operated with most supplied compressed air in Food &amp; Beverages Factory. All body parts are made from either SS 304 &amp; nozzles in PVC or PTFE ( upon request ) which both are compatible with all range of Sanitizers or Disinfectants that normally used for air fumigation or air sterilization. Each nozzle can be adjusted to fit with either high air flow rate or low air flow rate.<br/><br/>Stainless Steel stand will be fit for 25L Chemical Canister, help the unit in used better stability and stand can adjust its height to fit with different ceiling in the plant.</p>"
+    }
+  ],
+  "h1": "Trolley Mounted Pneumatic Fogging Machine",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Fogging System",
+      "href": "/fogging-system/"
+    },
+    {
+      "text": "Trolley Mounted Pneumatic Fogging Machine"
+    }
+  ]
+}

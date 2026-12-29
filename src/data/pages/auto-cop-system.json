@@ -1,0 +1,114 @@
+{
+  "path": "/auto-cop-system/",
+  "title": "Auto COP System Manufacturers in India - Technsys",
+  "description": "The Auto COP (Clean-Out-of-Place) System by Technsys is designed for efficient and automated cleaning of disassembled parts and equipment. Explore automated and efficient cleaning solutions designed",
+  "kind": "product",
+  "blocks": [
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 43.6,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/OPCS5-1.png",
+              "alt": "Auto COP System"
+            }
+          ]
+        },
+        {
+          "w": 55.7,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Auto COP System"
+            },
+            {
+              "t": "html",
+              "html": "<p>The Auto COP (Clean-Out-of-Place) System by Technsys is designed for efficient and automated cleaning of disassembled parts and equipment. This system ensures thorough sanitation by utilizing a combination of high-pressure water jets and detergents, reaching areas that manual cleaning might miss. Ideal for industries such as food processing, pharmaceuticals, and dairy, the Auto COP System enhances operational hygiene standards while reducing labor and downtime.</p>"
+            },
+            {
+              "t": "list",
+              "items": [
+                {
+                  "text": "Main Station - Central"
+                },
+                {
+                  "text": "Central Satellite"
+                }
+              ]
+            },
+            {
+              "t": "row",
+              "cols": [
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Enquire Now",
+                      "href": "/contact-us/"
+                    }
+                  ]
+                },
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Get The Best Price",
+                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<h3>Product Details:</h3><table><tbody><tr><td>Cable</td><td>2.5 sq.mm. x 5 Core</td></tr><tr><td>Electrical Load</td><td>10.0 HP</td></tr><tr><td>Max. Current</td><td>20 Amp</td></tr><tr><td>Max. Temp</td><td>70 Degree C</td></tr><tr><td>Min. Water pressure</td><td>3 to 4 Bar</td></tr><tr><td>Power Supply</td><td>380 V – 415 V</td></tr><tr><td>Brand</td><td>Technsys</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "video",
+              "id": "i8QAl5tZEDM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "html",
+      "html": "<p><b>Specifications:</b></p><ul><li>TechnSys <b>Automatic Foam cleaning system</b> comprises of High-Pressure Water Booster pump, Dosing pump, Pneumatic valves, Manifold &amp; nozzles.</li></ul><ul><li>The advance PLC-based control system will ensure the proper cleaning programs as per given number of lines.</li><li>Process activity for each set of conveyors will be controlled by an Automatic valve, considered as “Zone” and unit will activate the cleaning program based on the user choice.</li><li>1-1/2’’ Main piping and 1’’ distribution piping connected to nozzle manifolds via zone valves</li><li>Suitable for all moving parts like Filler, Star wheels, Capper, Bottlewasher, Pasteurizer &amp; Conveyor chains typically in an F&amp;B industry</li><li>Manual ( Non-Moving areas )</li><li>Hose reel with 25 meters, ½’’ hose with Rinsing &amp; Foaming nozzles for manual COP</li><li>All non-moving parts of the equipment need to be cleaned manually.</li></ul><p><b>Process for Automatic COP program (For moving parts):</b></p><ul><li>Rinsing using pressurized water</li><li>Foam cleaning using Foaming chemical</li><li>Rinsing using pressurized water (once or twice depending on soiling levels )</li><li>Air Purge</li></ul><p><b>SOP for Automatic COP program (For stationary parts):</b></p><ul><li>Start the main station</li><li>Ensure ready signal read from customer for start of COP</li><li>Select program from PLC &amp; start Automatic COP</li></ul><p><br/><b>SOP for Manual Conveyor COP:</b></p><ul><li>Start the main station. Select Rinse from selector switch</li><li>Connect rinsing nozzle to hose</li><li>Start ball valve on hose for rinsing</li><li>Select Foam on from selector switch</li><li>Connect foam nozzle to hose</li><li>Start ball valve on hose for foaming</li><li>Repeat Rinsing</li></ul><p><b>Utilities required at main station from end customer:</b></p><ul><li>Electrical power supply: Required at main station pump unit</li><li>Recommended Starter capacity in amp to switch ON the system</li><li>Required from customer: 20 Amp</li><li>Water supply: Line drop required at main station pump unit</li><li>Soft water ( hardness &lt; 10 ppm), min. water flow – 10 cu.m / hr,</li><li>Line size min. 1-1/2” with SMS union &amp; SS ball valve at pump inlet</li><li>Compressed Air: Industrial grade compressed air</li><li>8 x 6 mm pipe with ball valve, min. flow – 150 lpm @ min. 6 bar</li><li>Interlocks: Potential free NO contact ( ready signal ) from customer</li></ul>"
+    }
+  ],
+  "h1": "Auto COP System",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Open Plant Cleaning (COP) Systems",
+      "href": "/open-plant-cleaning-cop-systems/"
+    },
+    {
+      "text": "Auto COP System"
+    }
+  ]
+}

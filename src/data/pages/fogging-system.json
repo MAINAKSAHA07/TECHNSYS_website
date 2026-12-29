@@ -1,0 +1,210 @@
+{
+  "path": "/fogging-system/",
+  "title": "Fogging System Manufacturers in India - Technsys",
+  "description": "Leading fogging system manufacturers in India offering high-quality and efficient disinfection solutions. Explore reliable suppliers providing advanced fogging equipment for industrial, commercial, and residential applications.",
+  "kind": "category",
+  "blocks": [
+    {
+      "t": "row",
+      "bg": "#334E98",
+      "cols": [
+        {
+          "w": 100.0,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Fogging System"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys is a distinguished Manufacturer, Supplier, Exporter, and Importer offering a wide range of Cleaning and Hygiene Equipment. Among our cutting-edge solutions, we provide state-of-the-art Fogging Systems designed for effective disinfection and sanitization across various environments.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Trolley Mounted Pneumatic Fogging Machine"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys offers a Trolley Mounted Pneumatic Fogging Machine designed for efficient and effective disinfection. This portable system allows for easy maneuverability, ensuring thorough coverage in various areas. Utilizing pneumatic power, it delivers a fine mist of disinfectant, making it ideal for sanitizing large spaces quickly and uniformly.</p>"
+            },
+            {
+              "t": "button",
+              "text": "Read More",
+              "href": "/trolley-mounted-pneumatic-fogging-machine/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/EFS-1.png",
+              "alt": "Trolley Mounted Pneumatic Fogging Machine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "bg": "#D8E1FF40",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Centralized Fogging System"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys provides a Centralized Fogging System designed for large-scale disinfection needs. This system integrates into existing infrastructure to deliver consistent and effective fogging across extensive areas. Ideal for factories, warehouses, and large public spaces, it ensures thorough sanitization while reducing manual labor and enhancing operational efficiency.</p>"
+            },
+            {
+              "t": "button",
+              "text": "Read More",
+              "href": "/centralized-fogging-system/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/EFS-2.png",
+              "alt": "Centralized Fogging System"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Electric ULV Fogger"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys offers an Electric ULV Fogger that is ideal for efficient and effective disinfection. This fogger generates ultra-low volume (ULV) droplets, ensuring comprehensive coverage with minimal solution usage. Perfect for indoor and outdoor applications, it is suitable for use in hospitals, offices, factories, and public spaces, ensuring a safe and hygienic environment.</p>"
+            },
+            {
+              "t": "button",
+              "text": "Read More",
+              "href": "/electric-ulv-fogger/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/EFS-3.png",
+              "alt": "Electric ULV Fogger"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "bg": "#D8E1FF40",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "360 Deg Rotary Table For Fogging Machine"
+            },
+            {
+              "t": "html",
+              "html": "<p>The TechnSys 360° Rotary Table streamlines your disinfection process by maximizing fogging coverage. This robust turntable seamlessly rotates while dispensing disinfectant mist, ensuring comprehensive and uniform treatment of objects placed upon it.</p>"
+            },
+            {
+              "t": "button",
+              "text": "Read More",
+              "href": "/360-deg-rotary-table-for-fogging-machine/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/360deg.png",
+              "alt": "360 Deg Rotary Table For Fogging Machine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Misting System"
+            },
+            {
+              "t": "html",
+              "html": "<p>TechnSys offers misting systems designed for precise environmental control in various industrial and commercial settings. These systems utilize high-pressure pumps and specialized nozzles to generate a fine mist of water or customized solutions.</p>"
+            },
+            {
+              "t": "button",
+              "text": "Read More",
+              "href": "/misting-system/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/06/cropped-favicon.png",
+              "alt": "Technsys logo"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "h1": "Fogging System",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Fogging System"
+    }
+  ]
+}

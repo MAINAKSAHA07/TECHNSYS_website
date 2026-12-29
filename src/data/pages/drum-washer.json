@@ -1,0 +1,113 @@
+{
+  "path": "/drum-washer/",
+  "title": "Drum Washer Manufacturers in India - Technsys",
+  "description": "TechnSys offers industrial drum washer for cleaning various containers. These machines utilize high-pressure water jets and cleaning solutions for a thorough interior and exterior clean, ensuring safe and efficient drum reuse.",
+  "kind": "product",
+  "blocks": [
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 43.6,
+          "items": [
+            {
+              "t": "gallery",
+              "images": [
+                {
+                  "src": "2024/07/OPCS62.png",
+                  "alt": "Drum Washer",
+                  "cap": ""
+                },
+                {
+                  "src": "2024/07/OPCS6.png",
+                  "alt": "Drum Washer",
+                  "cap": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "w": 55.7,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Drum Washer"
+            },
+            {
+              "t": "html",
+              "html": "<p>TechnSys offers industrial drum washers for cleaning various containers. These machines utilize high-pressure water jets and cleaning solutions for a thorough interior and exterior clean, ensuring safe and efficient drum reuse.</p>"
+            },
+            {
+              "t": "row",
+              "cols": [
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Enquire Now",
+                      "href": "/contact-us/"
+                    }
+                  ]
+                },
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Get The Best Price",
+                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<h3>Product Details:</h3><table><tbody><tr><td>Is It Corrosion Resistant</td><td>Corrosion Resistant</td></tr><tr><td>Material</td><td>SS 304</td></tr><tr><td>Dimension</td><td>1350 x 1350 X 2500 mm</td></tr><tr><td>Storage Material</td><td>Water, Wine, Chemicals,Food Products,Trash/Waste</td></tr><tr><td>Gauge</td><td>16 SWG</td></tr><tr><td>Frequency</td><td>50 Hz</td></tr><tr><td>Capacity</td><td>1000 L</td></tr><tr><td>Drum Height</td><td>1200 mm</td></tr><tr><td>Weight</td><td>600 Kg</td></tr><tr><td>Voltage</td><td>440 V</td></tr><tr><td>Brand</td><td>TechnSys</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "video",
+              "id": "eUiVFpuXjwY"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "html",
+      "html": "<p>TechnSys make <b>Drum Washer System</b> is designed to wash and rinse the interior &amp; exterior of drums, barrels, IBC, Cans, etc of any size using water, detergent, solvent, hot water, etc. System standard MOC’s is in SS 304.</p><h3>Specifications:</h3><ul><li>These drum washers are custom made and can wash open as well as closed mouth Drums/ Barrels/ IBC/ Cans.</li></ul><ul><li>This system comes with features like Sturdy reinforced SS 304 cabinet, SS 304 Sump with the wire-mesh screen, Multistage Centrifugal/ AODD pump, Recirculation tanks, Angle seated valves, Y-Strainers, PLC control panel, SS 316L high impact rotating spray jet device for tank internal cleaning, Full cone nozzles for exterior cleaning.</li></ul><ul><li>Optional Heating of cleaning solutions &amp; drying of containers can also be offered.</li></ul><ul><li>Loading &amp; unloading of the containers needs to be done manually.</li></ul><ul><li>The PLC can be programmed to run 10 different cycles depending on the varying soiling levels.</li></ul><ul><li>Containers that have oil, solvent, fuel, inks, food pastes, chemicals can be washed in just 30 seconds.</li></ul>"
+    }
+  ],
+  "h1": "Drum Washer",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Open Plant Cleaning (COP) Systems",
+      "href": "/open-plant-cleaning-cop-systems/"
+    },
+    {
+      "text": "Drum Washer"
+    }
+  ]
+}

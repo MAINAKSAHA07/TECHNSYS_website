@@ -1,0 +1,99 @@
+{
+  "path": "/shoe-cleaning-machine-with-turnstile/",
+  "title": "Shoe Cleaning Machine With Turnstile Manufacturers in India",
+  "description": "Technsys introduces the Shoe Cleaning Machine with Turnstile, an advanced solution that combines footwear sanitization with access control. Explore advanced hygiene solutions combining efficient footwear cleaning and secure access control.",
+  "kind": "product",
+  "blocks": [
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 43.6,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/TSC-11.png",
+              "alt": "Shoe Cleaning Machine With Turnstile"
+            }
+          ]
+        },
+        {
+          "w": 55.7,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Shoe Cleaning Machine With Turnstile"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys introduces the Shoe Cleaning Machine with Turnstile, an advanced solution that combines footwear sanitization with access control. This system ensures that all personnel entering hygiene-sensitive areas have clean shoes, significantly reducing the risk of contamination. Ideal for industries such as food processing, pharmaceuticals, and healthcare, the integrated turnstile mechanism also helps manage and monitor the flow of people, ensuring compliance with hygiene protocols and maintaining a secure environment.</p>"
+            },
+            {
+              "t": "row",
+              "cols": [
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Enquire Now",
+                      "href": "/contact-us/"
+                    }
+                  ]
+                },
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Get The Best Price",
+                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<h3>Product Details:</h3><table><tbody><tr><td>Application</td><td>Cleaning</td></tr><tr><td>Type of Mach</td><td>Sole Cleaning Machine</td></tr><tr><td>Country of Origin</td><td>Made in India</td></tr><tr><td>Material</td><td>SS</td></tr><tr><td>Brand</td><td>TechnSys</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "video",
+              "id": "WnuQL5ATAPM"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "h1": "Shoe Cleaning Machine With Turnstile",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Personnel Hygiene Stations",
+      "href": "/personnel-hygiene-equipment/"
+    },
+    {
+      "text": "Shoe Cleaning Machine With Turnstile"
+    }
+  ]
+}

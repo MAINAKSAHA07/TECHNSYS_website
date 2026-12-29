@@ -1,0 +1,130 @@
+{
+  "path": "/fixed-cip-station-skid/",
+  "title": "Fixed CIP Station Skid Manufacturers in India - Technsys",
+  "description": "Technsys offers Fixed CIP (Cleaning in Place) Station Skids that provide a permanent, high-efficiency solution for maintaining hygiene and sanitation in various industrial processes.",
+  "kind": "product",
+  "blocks": [
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 43.6,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/B-11.png",
+              "alt": "Fixed CIP Station Skid"
+            }
+          ]
+        },
+        {
+          "w": 55.7,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Fixed CIP Station Skid"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys offers Fixed CIP (Cleaning in Place) Station Skids that provide a permanent, high-efficiency solution for maintaining hygiene and sanitation in various industrial processes. Designed to integrate seamlessly into your production line, these CIP station skids ensure thorough and consistent cleaning of equipment, minimizing downtime and enhancing operational efficiency. With robust construction and advanced cleaning technology, the fixed CIP stations deliver reliable performance and are customizable to meet specific industry requirements, ensuring optimal cleanliness and compliance with hygiene standards.</p>"
+            },
+            {
+              "t": "row",
+              "cols": [
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Enquire Now",
+                      "href": "/contact-us/"
+                    }
+                  ]
+                },
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Get The Best Price",
+                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<h3>Product Details:</h3><table><tbody><tr><td>Control Panel System</td><td>10″ Touch Screen Allen Bradley HMI &amp; PLC Control System</td></tr><tr><td>Number Of Tanks</td><td>2</td></tr><tr><td>Tank Size</td><td>1000 L(Both Tank Size)</td></tr><tr><td>Voltage</td><td>440 V AC</td></tr><tr><td>Surface Finishing</td><td>Glass</td></tr><tr><td>Power Source</td><td>Electric</td></tr><tr><td>Phase</td><td>3 Phase</td></tr><tr><td>Material</td><td>Stainless Steel</td></tr><tr><td>Material Grade</td><td>SS 304, 316</td></tr><tr><td>Frequency</td><td>50-60 Hz</td></tr><tr><td>Brand</td><td>Technsys</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<p>Clean-in-Place (CIP) is a method of cleaning the interior surfaces of pipes, vessels, process equipment, without disassembly. The benefit to industries that use CIP is that the cleaning is faster, less labor-intensive and more repeatable, and poses less of a chemical exposure risk to people. Manual CIP skids have a balance tank, centrifugal pump, and connection to the system being cleaned. Fixed CIP stations include fully automated systems with PLC, multiple balance tanks, sensors, valves, heat exchangers, data acquisition and Spray balls. The Steam-In-Place (SIP) System is responsible for repeatedly steaming areas of product contact to reduce the bio-burden on the system. The steam system must be able to measure and control steam temperature, pressure, and/or flow to ensure adequate steaming.</p>"
+            },
+            {
+              "t": "html",
+              "html": "<h3>Each equipment is designed (in single or multi-tank configuration) to achieve the most effective and easily available cleaning systems, starting from:</h3><ul><li>Type, size &amp; location of equipment to be washed</li><li>Required type of water and chemical agent</li><li>Soiling levels of the product to be removed</li><li>CIP Supply &amp; Return pump requirements</li><li>Cleaning Spray Balls/nozzles type</li><li>Washing sequence, automation level</li><li>Heating arrangements</li></ul>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<h3>In CIP/SIP automatic stations, CIP critical parameters integrated are:</h3><ul><li>Contact time of solution</li><li>CIP Supply &amp; Return temperature</li><li>Chemical conductivity for wash solutions</li><li>CIP solution flow rate &amp; pressure</li><li>Tanks levels</li></ul><p>Above parameters can be constantly monitored by the PLC and managed with cost-savings criteria. CIP/SIP System can be customized with different washing cycle programs.</p>"
+            }
+          ]
+        },
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<h3>Applications:</h3><ul><li>Fermenters, Vessels, Storage Tanks</li><li>Bioreactors, Mixers, Silos</li><li>Buffer preparation hold systems</li><li>Formulation systems</li><li>Closed loop Equipment &amp; piping systems, viz Process Piping, Heat exchangers, Boilers, Pasteurizers, etc</li></ul>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "html",
+      "html": "<h3>Specifications</h3><ul>\n<li>It consists of the following elements:</li>\n<li>One SS 304 tank, jacketed 1500L for recovered water with a conical bottom. Fitted with static spray ball.</li>\n<li>Heating carried out by a Tubular steam heat exchanger, with a Pneumatic steam control valve, drains &amp; Steam condensate valve.</li>\n<li>Air operated double diagram pumps (MOC-PP/PTFE) for concentrate chemical dosing.</li>\n<li>5.5 kW, SS 316L with Mech. Seal-C/SiC &amp; EPDM seals, CIP Supply pump with VFD &amp; 5.5 kW self-priming pump for CIP return. Both pumps fitted with SS 304 Shrouds.</li>\n<li>Pneumatic butterfly valves, SS 316L with actuators w/o feedback</li>\n<li>SS 304 Skid with adjustable level pads.</li>\n<li>Level control in the tanks.</li>\n<li>A flow switch, Temperature &amp; Conductivity controller, Inline Strainer (0.5 mm screen) &amp; Sampling valve mounted in the CIP return line.</li>\n<li>Flow &amp; Pressure transmitter, Temperature controller, Heat exchanger, Pressure gauge mounted on the CIP supply line.</li>\n<li>SS 304 Control cabinet with 10″ touch screen Allen Bradley HMI &amp; PLC control system.</li>\n<li>5 program preparation: Short tank cleaning, short line cleaning, tank long cleaning and long line cleaning, Manual valve activation. Plant state displaying, Change of parameters.</li>\n</ul>"
+    }
+  ],
+  "h1": "Fixed CIP Station Skid",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Cleaning in Place (CIP) Systems",
+      "href": "/cleaning-in-place-cip-systems/"
+    },
+    {
+      "text": "Fixed CIP Station Skid"
+    }
+  ]
+}

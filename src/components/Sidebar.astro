@@ -1,0 +1,5 @@
+---
+import { posts } from '../lib/pages';
+---
+<aside class="sidebar"><form action="/search/" role="search"><label for="side-q">Search</label><input id="side-q" name="q" type="search" /><button>Search</button></form>
+  <h2>Recent Posts</h2><ul>{posts.slice(0, 5).map((p) => <li><a href={p.path}>{p.h1}</a></li>)}</ul></aside>

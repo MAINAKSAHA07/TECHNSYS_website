@@ -1,0 +1,103 @@
+{
+  "path": "/caustic-dosing-system/",
+  "title": "Caustic Dosing System Manufacturers in India - Technsys",
+  "description": "A caustic dosing system is designed for the controlled and precise injection of caustic soda (sodium hydroxide) into industrial processes.",
+  "kind": "product",
+  "blocks": [
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 43.6,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/FCDS-3.png",
+              "alt": "Caustic Dosing System"
+            }
+          ]
+        },
+        {
+          "w": 55.7,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Caustic Dosing System"
+            },
+            {
+              "t": "html",
+              "html": "<p>A caustic dosing system is designed for the controlled and precise injection of caustic soda (sodium hydroxide) into industrial processes. This system is crucial for pH adjustment, neutralization, and cleaning applications in various industries such as water treatment, food processing, and chemical manufacturing. Caustic dosing systems ensure accurate dosing of caustic soda to maintain desired pH levels and meet process requirements effectively.</p>"
+            },
+            {
+              "t": "row",
+              "cols": [
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Enquire Now",
+                      "href": "/contact-us/"
+                    }
+                  ]
+                },
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Get The Best Price",
+                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<h3>Product Details:</h3><table><tbody><tr><td>Minimum Order Quantity</td><td>1 Unit</td></tr><tr><td>Body Material</td><td>Stainless Steel</td></tr><tr><td>Warranty</td><td>1 Year</td></tr><tr><td>Power Source</td><td>Electric</td></tr><tr><td>Automation Grade</td><td>Automatic</td></tr><tr><td>Material</td><td>SS 304</td></tr><tr><td>Brand</td><td>TechnSys</td></tr><tr><td>Automatic Grade</td><td>Automatic</td></tr><tr><td>Installation Service</td><td>Yes</td></tr><tr><td>Usage/Application</td><td>Dosing of Caustic</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "video",
+              "id": "aj_M60anbzM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "html",
+      "html": "<p>Comprehending the varied desires of our clients, we are instrumental in presenting a comprehensive range of <b>Caustic Dosing System</b>.</p><p><b>Caustic Dosing System</b> is a technically advanced range of dosing system which is used for mixing &amp; dosing of caustic. This caustic dosing system is available in varied tailored designs to meet the client’s requirements. It is extensively used in various small, medium and large scale industries for dosing of caustic (sodium hydroxide). Furthermore, our product is also equipped with Agitator motor and water tank of various capacities.</p><p><b>Features:</b></p><ul><li>Sturdy construction</li><li>Compact design</li><li>Trouble free performance</li><li>Low electricity consumption</li></ul>"
+    }
+  ],
+  "h1": "Caustic Dosing System",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Chemical Dosing Systems",
+      "href": "/chemical-dosing-systems/"
+    },
+    {
+      "text": "Caustic Dosing System"
+    }
+  ]
+}

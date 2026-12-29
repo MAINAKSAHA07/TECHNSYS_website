@@ -1,0 +1,76 @@
+{
+  "path": "/turnstile/",
+  "title": "Turnstile Manufacturers in India - Secure Access Control",
+  "description": "Technsys offers advanced turnstile systems designed to ensure secure and efficient access control in various environments. Explore a wide range of turnstiles designed.",
+  "kind": "product",
+  "blocks": [
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 43.6,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/Turnstile-1.jpg",
+              "alt": "Tripod Turnstile gate"
+            }
+          ]
+        },
+        {
+          "w": 55.7,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Turnstile"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys offers advanced turnstile systems designed to ensure secure and efficient access control in various environments. Our turnstiles are equipped with cutting-edge technology to provide reliable and user-friendly security solutions for your facility.</p>"
+            },
+            {
+              "t": "row",
+              "cols": [
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Enquire Now",
+                      "href": "/contact-us/"
+                    }
+                  ]
+                },
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Get The Best Price",
+                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "h1": "Turnstile",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Personnel Hygiene Stations",
+      "href": "/personnel-hygiene-equipment/"
+    },
+    {
+      "text": "Turnstile"
+    }
+  ]
+}

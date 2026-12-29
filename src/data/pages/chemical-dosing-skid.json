@@ -1,0 +1,103 @@
+{
+  "path": "/chemical-dosing-skid/",
+  "title": "Chemical Dosing Skid Manufacturer in India - Technsys",
+  "description": "A chemical dosing skid is a compact and integrated system used for accurate and controlled dosing of chemicals into industrial processes. These skids are designed to ensure precise mixing and injection of chemicals, enhancing process efficiency and reliability.",
+  "kind": "product",
+  "blocks": [
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 43.6,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/FCDS-1.png",
+              "alt": "Chemical Dosing Skid"
+            }
+          ]
+        },
+        {
+          "w": 55.7,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Chemical Dosing Skid"
+            },
+            {
+              "t": "html",
+              "html": "<p>A chemical dosing skid is a compact and integrated system used for accurate and controlled dosing of chemicals into industrial processes. These skids are designed to ensure precise mixing and injection of chemicals, enhancing process efficiency and reliability. TechnSys offers high-quality chemical dosing skids tailored to meet specific industry requirements.</p>"
+            },
+            {
+              "t": "row",
+              "cols": [
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Enquire Now",
+                      "href": "/contact-us/"
+                    }
+                  ]
+                },
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Get The Best Price",
+                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<h3>Product Details:</h3><table><tbody><tr><td>Minimum Order Quantity</td><td>1 Unit</td></tr><tr><td>Body Material</td><td>Stainless Steel</td></tr><tr><td>Warranty</td><td>1 Year</td></tr><tr><td>Power Source</td><td>Electric</td></tr><tr><td>Material</td><td>SS 316</td></tr><tr><td>Brand</td><td>TechnSys</td></tr><tr><td>Usage/Application</td><td>Chemical Dosing</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "video",
+              "id": "aj_M60anbzM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "html",
+      "html": "<p>\nWe are offering <b>Multiple Chemical Dosing System </b>to our clients. It is used for dosing multipe chemicals.\t\t\t\t\t\t\t\t</p>"
+    }
+  ],
+  "h1": "Chemical Dosing Skid",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Chemical Dosing Systems",
+      "href": "/chemical-dosing-systems/"
+    },
+    {
+      "text": "Chemical Dosing Skid"
+    }
+  ]
+}

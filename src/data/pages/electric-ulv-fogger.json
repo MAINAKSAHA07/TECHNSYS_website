@@ -1,0 +1,103 @@
+{
+  "path": "/electric-ulv-fogger/",
+  "title": "Electric ULV Fogger Manufacturer in India - Technsys",
+  "description": "Technsys offers an Electric ULV Fogger that is ideal for efficient and effective disinfection. This fogger generates ultra-low volume (ULV) droplets, ensuring comprehensive coverage with minimal solution usage.",
+  "kind": "product",
+  "blocks": [
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 43.6,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/EFS-3.png",
+              "alt": "Electric ULV Fogger"
+            }
+          ]
+        },
+        {
+          "w": 55.7,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Electric ULV Fogger"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys offers an Electric ULV Fogger that is ideal for efficient and effective disinfection. This fogger generates ultra-low volume (ULV) droplets, ensuring comprehensive coverage with minimal solution usage. Perfect for indoor and outdoor applications, it is suitable for use in hospitals, offices, factories, and public spaces, ensuring a safe and hygienic environment.</p>"
+            },
+            {
+              "t": "row",
+              "cols": [
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Enquire Now",
+                      "href": "/contact-us/"
+                    }
+                  ]
+                },
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Get The Best Price",
+                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<h3>Product Details:</h3><table><tbody><tr><td>Minimum Order Quantity</td><td>1 Piece</td></tr><tr><td>Type</td><td>Manual</td></tr><tr><td>Power Source</td><td>Electricity</td></tr><tr><td>Type of Machine</td><td>ULV/Cold Fogging</td></tr><tr><td>Material</td><td>Plastic/PVC</td></tr><tr><td>Liquid Capacity</td><td>4.5 Ltrs</td></tr><tr><td>Body</td><td>PP</td></tr><tr><td>Motor</td><td>26000 rpm</td></tr><tr><td>Usage/Application</td><td>Fumigation / Disinfection / Sanitization</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "video",
+              "id": "AKuav9vQxYo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "html",
+      "html": "<p>Model: TU-17, MOC-SS 304</p><p>It’s a simple, robust, easy to carry and highly effective Fogging machine,  assures effective handling of particles in range of 0.5 to 10 microns</p><h3>APPLICATIONS:</h3><p>Perfect for disinfection in areas such as Nursing homes, Hospitals, Labs, Offices,  Process Industries, Apartment buildings, Schools, Greenhouses and Restaurants, Poultry farms, animal health center, Entry-Exit Inspection and Quarantine Bureau, Airports, Customs etc.</p><h3>FEATURES:</h3><p>1. Heavy duty chemical fogger for Disinfection, pest/mould control, etc<br/>2. Body &amp; Tank – SS 304, 6 Ltrs<br/>3. Simple operation / filling / emptying / cleaning<br/>4. Strong penetration, fast spread with adjustable and uniform droplets, the fogger is applied for both space spray and residual spray<br/>5. The solution pipe are of anti corrosion Silicon, complies to FDA and USP class VI<br/>6. Nozzle assembly is Non clogging design with -Stain Steel outflow &amp; Engg Plastic</p><p>7. Patented technology adopted to prevent the solution from flowing back<br/>8. UL &amp; CE certified heavy duty, robust, two stage blower motor, 26000 rpm</p><table><tbody><tr><td>PARAMETERS</td><td>SPECIFICATIONS</td></tr><tr><td>Input  Voltage</td><td>230 V AC / 50 hz</td></tr><tr><td>Input Power</td><td>1000 Watt</td></tr><tr><td>Adjustable flow rates</td><td>20 to 100 ml / min</td></tr><tr><td>Particle size</td><td>0.5 to 10 microns</td></tr><tr><td>Coverage</td><td>20 ml / cum</td></tr><tr><td>Throw Range</td><td>20 to 30 feet</td></tr><tr><td>MOC</td><td>SS 304</td></tr><tr><td>Noise</td><td>&lt; 50 dB</td></tr><tr><td>Tank capacity</td><td>6 Ltrs</td></tr><tr><td>Cable Length</td><td>5 mtr</td></tr><tr><td>Dimensions (LxBxDia)</td><td>330 x  410 x 235 mm</td></tr><tr><td>Weight (Empty)</td><td>8.5 Kg</td></tr></tbody></table>"
+    }
+  ],
+  "h1": "Electric ULV Fogger",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Fogging System",
+      "href": "/fogging-system/"
+    },
+    {
+      "text": "Electric ULV Fogger"
+    }
+  ]
+}

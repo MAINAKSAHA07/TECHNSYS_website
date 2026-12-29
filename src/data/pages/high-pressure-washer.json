@@ -1,0 +1,240 @@
+{
+  "path": "/high-pressure-washer/",
+  "title": "High Pressure Washer Manufacturers in India - Technsys",
+  "description": "Discover leading manufacturers of high pressure washer in India. Explore robust and efficient cleaning solutions ideal for industrial, commercial, and residential applications.",
+  "kind": "category",
+  "blocks": [
+    {
+      "t": "row",
+      "bg": "#334E98",
+      "cols": [
+        {
+          "w": 100.0,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "High Pressure Washer"
+            },
+            {
+              "t": "html",
+              "html": "<p>Our premium products, we provide high-performance High Pressure Washers designed to meet various industrial and commercial cleaning needs.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "High Pressure Jet Washer"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys offers a high-performance High Pressure Jet Washer designed for efficient and effective cleaning. Ideal for industrial and commercial applications, our jet washer delivers powerful water pressure to tackle even the toughest dirt and grime. With advanced technology and durable construction, it ensures reliable performance and optimal results for all your cleaning needs.</p>"
+            },
+            {
+              "t": "button",
+              "text": "Read More",
+              "href": "/high-pressure-jet-washer/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/D11.png",
+              "alt": "High Pressure Jet Washer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "bg": "#D8E1FF40",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Centralized High Pressure Washing System"
+            },
+            {
+              "t": "html",
+              "html": "<p>Our Centralized High Pressure Washing System offers efficient and powerful cleaning solutions for a variety of applications. Designed for optimal performance, this system ensures thorough and consistent cleaning, reducing labor time and improving productivity. With advanced technology and robust construction, it delivers high-pressure water precisely where it’s needed, making it ideal for industrial, commercial, and residential use.</p>"
+            },
+            {
+              "t": "button",
+              "text": "Read More",
+              "href": "/centralized-high-pressure-washing-system/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/D1-1-2-_High_pressure_washer-removebg-preview.png",
+              "alt": "Centralized High Pressure Washing System"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Tube Cleaning HP Machine"
+            },
+            {
+              "t": "html",
+              "html": "<p>Our Tube Cleaning HP Machine is engineered for precision and efficiency, providing powerful high-pressure cleaning for a variety of tubes and pipelines. This machine is ideal for removing stubborn deposits, scale, and blockages, ensuring optimal flow and performance. With robust construction and advanced features, it delivers reliable and effective cleaning, making it an essential tool for industrial maintenance and operational excellence.</p>"
+            },
+            {
+              "t": "button",
+              "text": "Read More",
+              "href": "/tube-cleaning-hp-machine-2/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/Tube-cleaning-HP-machine.png",
+              "alt": "Tube Cleaning HP Machine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "bg": "#334E98",
+      "cols": [
+        {
+          "w": 100.0,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "High Pressure Washer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 33.0,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/06/cropped-favicon.png",
+              "alt": "Technsys logo"
+            },
+            {
+              "t": "row",
+              "bg": "#FFFFFF",
+              "cols": [
+                {
+                  "w": 100.0,
+                  "items": [
+                    {
+                      "t": "heading",
+                      "l": "h2",
+                      "text": "HP Discharge Hose Pipe"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "w": 33.0,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/06/cropped-favicon.png",
+              "alt": "Technsys logo"
+            },
+            {
+              "t": "row",
+              "bg": "#FFFFFF",
+              "cols": [
+                {
+                  "w": 100.0,
+                  "items": [
+                    {
+                      "t": "heading",
+                      "l": "h2",
+                      "text": "HP Gun"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "w": 33.0,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/06/cropped-favicon.png",
+              "alt": "Technsys logo"
+            },
+            {
+              "t": "row",
+              "bg": "#FFFFFF",
+              "cols": [
+                {
+                  "w": 100.0,
+                  "items": [
+                    {
+                      "t": "heading",
+                      "l": "h2",
+                      "text": "HP Nozzles / Lance"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "h1": "High Pressure Washer",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "High Pressure Washer"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "path": "/portable-foaming-machine-foam-nx/",
+  "title": "Portable Foaming Machine - Foam NX - Technsys",
+  "description": "The Technsys Foam NX is a portable foaming machine designed for professional applications. It brings you the convenience of a portable design in a high-pressure foaming machine.",
+  "kind": "product",
+  "blocks": [
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 43.6,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/OPCS2.png",
+              "alt": "Portable Foaming Machine - Foam NX"
+            }
+          ]
+        },
+        {
+          "w": 55.7,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Portable Foaming Machine - Foam NX"
+            },
+            {
+              "t": "html",
+              "html": "<p>The Technsys Foam NX is a portable foaming machine designed for professional applications. It brings you the convenience of a portable design in a high-pressure foaming machine. This versatile tool is perfect for a variety of applications.</p>"
+            },
+            {
+              "t": "row",
+              "cols": [
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Enquire Now",
+                      "href": "/contact-us/"
+                    }
+                  ]
+                },
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Get The Best Price",
+                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<h3>Product Details:</h3><table><tbody><tr><td>Country of Origin</td><td>Made in India</td></tr><tr><td>Automatic Grade</td><td>Manual</td></tr><tr><td>Model</td><td>TF-80</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "video",
+              "id": "-iPTWo5mV0I"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "html",
+      "html": "<h3>Specifications:</h3><ul><li>Generates Foam using water, foaming detergent &amp; compressed air</li><li>Inbuilt Rinsing &amp; Foaming options</li><li>Available in Trolley mounted OR wall mounted version</li><li>Trolley mounted system is available with 80 L foam clean solution container, Control unit, SS trolley, 10 m hose &amp; lance</li><li>Water Pressure: 3 to 4 bar</li></ul>"
+    }
+  ],
+  "h1": "Portable Foaming Machine - Foam NX",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Open Plant Cleaning (COP) Systems",
+      "href": "/open-plant-cleaning-cop-systems/"
+    },
+    {
+      "text": "Portable Foaming Machine - Foam NX"
+    }
+  ]
+}

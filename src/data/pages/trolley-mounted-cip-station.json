@@ -1,0 +1,107 @@
+{
+  "path": "/trolley-mounted-cip-station/",
+  "title": "Trolley Mounted CIP Station Manufacturers in India - Technsys",
+  "description": "Technsys offers a Trolley Mounted CIP Station designed for efficient and flexible cleaning processes. Explore portable, efficient cleaning solutions designed for easy mobility.",
+  "kind": "product",
+  "blocks": [
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 43.6,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/Trolley_mounted_CIP_station.png",
+              "alt": "Trolley Mounted CIP Station"
+            }
+          ]
+        },
+        {
+          "w": 55.7,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Trolley Mounted CIP Station"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys offers a Trolley Mounted CIP Station designed for efficient and flexible cleaning processes. This portable CIP (Cleaning in Place) station is ideal for maintaining hygiene and sanitation in various industrial settings. Equipped with high-quality components, it ensures thorough and reliable cleaning of equipment and systems, helping to maintain operational efficiency and product safety. The trolley design provides mobility, allowing for easy transport and use in multiple locations, making it a versatile addition to your cleaning arsenal.</p>"
+            },
+            {
+              "t": "row",
+              "cols": [
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Enquire Now",
+                      "href": "/contact-us/"
+                    }
+                  ]
+                },
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Get The Best Price",
+                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<h3>Product Details:</h3><table>\n<tbody>\n<tr>\n<td>Minimum Order Quantity</td>\n<td>1 Unit</td>\n</tr>\n<tr>\n<td>Number Of Tanks</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Material</td>\n<td>Stainless Steel</td>\n</tr>\n<tr>\n<td>Material Grade</td>\n<td>SS 316,SS 304</td>\n</tr>\n<tr>\n<td>Capacity</td>\n<td>200 L</td>\n</tr>\n<tr>\n<td>Frequency</td>\n<td>50 Hz</td>\n</tr>\n<tr>\n<td>Usage/Application</td>\n<td>Industrial</td>\n</tr>\n<tr>\n<td>Brand</td>\n<td>TechnSys</td>\n</tr>\n</tbody>\n</table>"
+            }
+          ]
+        },
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<p>In the food processing &amp; Pharma sector, an improper cleaning results in contamination of the product and affects its quality. TechnSys has designed a manual mobile CIP skid for small plants, where a high level of automation / Strong chemicals are not necessary, to facilitate the cleaning of these plants, to eliminate the impurities and reduce the micro count.</p>"
+            },
+            {
+              "t": "html",
+              "html": "<h3>Other Details:</h3><ul><li>Provision of additional tank (2 tank CIP system)</li><li>Tank &amp; pipe jacketing with Rockwool with Aluminum cladding</li><li>AODD / Metering pump for dosing of concentrate chemicals</li><li>CIP return filter with 0.5 mm screen</li><li>CIP return pump</li><li>Flow switch</li></ul>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "html",
+      "html": "<h3>Other Description:</h3><ul><li>SS 304/316 insulated tank (150 to 1000L) for cleaning solutions. Tank top cover half openable for the manual pouring of chemicals and view.</li><li>Nanfang CIP supply pump with Mechanical seals-C/SiC &amp; EPDM seals, MOC- SS 304 / 316L provided with or w/o SS 304 Shroud</li><li>SS 304/316L pipes connected with Ball/butterfly valves &amp; Flanges/ SMS/ TC unions.</li><li>SS 304 Skid with handle for easy movement fitted with 6’’ PU castor wheels with brakes.</li><li>Pressure gauge at the pump outlet.</li><li>Pump &amp; heaters are interlocked with Low level mounted in tank for safe operations</li><li>SS 304/ ABS control panel with / w/o temperature control.</li><li>Tested and verified in our factory</li><li>Electric Immersion heaters SS 304 / 316 in the tank.</li><li>Pickled and passivated internal weld joints. Surface finish – Mirror up to 240 grit/ Matt upto 180 grit as per requirements</li><li>CIP supply &amp; Return hoses available in PTFE with SS braiding/ SS 304 / SS 316/ Rubber / PVC</li></ul>"
+    }
+  ],
+  "h1": "Trolley Mounted CIP Station",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Cleaning in Place (CIP) Systems",
+      "href": "/cleaning-in-place-cip-systems/"
+    },
+    {
+      "text": "Trolley Mounted CIP Station"
+    }
+  ]
+}

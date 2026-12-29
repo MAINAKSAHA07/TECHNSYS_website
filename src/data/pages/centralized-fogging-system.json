@@ -1,0 +1,103 @@
+{
+  "path": "/centralized-fogging-system/",
+  "title": "Centralized Fogging System Manufacturer in India - Technsys",
+  "description": "Technsys provides a Centralized Fogging System designed for large-scale disinfection needs. This system integrates into existing infrastructure to deliver consistent and effective fogging across extensive areas.",
+  "kind": "product",
+  "blocks": [
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 43.6,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/EFS-2.png",
+              "alt": "Centralized Fogging System"
+            }
+          ]
+        },
+        {
+          "w": 55.7,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Centralized Fogging System"
+            },
+            {
+              "t": "html",
+              "html": "<p>\nTechnsys provides a Centralized Fogging System designed for large-scale disinfection needs. This system integrates into existing infrastructure to deliver consistent and effective fogging across extensive areas. Ideal for factories, warehouses, and large public spaces, it ensures thorough sanitization while reducing manual labor and enhancing operational efficiency.\t\t\t\t\t\t\t\t</p>"
+            },
+            {
+              "t": "row",
+              "cols": [
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Enquire Now",
+                      "href": "/contact-us/"
+                    }
+                  ]
+                },
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Get The Best Price",
+                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<h3>Product Details:</h3><table><tbody><tr><td>Phase</td><td>Single</td></tr><tr><td>Power</td><td>250 W</td></tr><tr><td>Power Source</td><td>Electric</td></tr><tr><td>Voltage</td><td>24 V</td></tr><tr><td>Material</td><td>Stainless Steel</td></tr><tr><td>Brand</td><td>TechnSys</td></tr><tr><td>Automation Grade</td><td>Automatic</td></tr><tr><td>Timer Device</td><td>Yes</td></tr><tr><td>Usage/Application</td><td>Fumigation of Rooms</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "video",
+              "id": "ydhUtcrDNIY"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "html",
+      "html": "<p>It is the latest technology used for automated spraying of disinfectant using water as base &amp; air as the spraying medium in atomized form. Dilute chemical solution &amp; compressed air are fed via piping to atomizing nozzles placed in the rooms to create a fine fog. The water droplet size achieved by this system would be in the range of 10 to 50 microns depending on the air pressure &amp; flow rate. The more the pressure &amp; flow, optimum would be the droplet size. The system finds application in most of the food &amp; beverage plants, Pharmaceutical plants, Dairies, Hospitals, R&amp;D Labs, etc for Air Sanitization, Humidification, Deodorization, spraying chemicals, etc in addition to Fumigation.</p>"
+    }
+  ],
+  "h1": "Centralized Fogging System",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Fogging System",
+      "href": "/fogging-system/"
+    },
+    {
+      "text": "Centralized Fogging System"
+    }
+  ]
+}

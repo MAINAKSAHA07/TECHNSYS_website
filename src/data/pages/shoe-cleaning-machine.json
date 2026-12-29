@@ -1,0 +1,76 @@
+{
+  "path": "/shoe-cleaning-machine/",
+  "title": "Shoe Cleaning Machine Manufacturers in India - Technsys",
+  "description": "Technsys presents the Shoe Cleaning Machine, an innovative solution designed to maintain cleanliness and hygiene standards in various facilities. Advanced, efficient solutions for industrial and commercial footwear cleaning.",
+  "kind": "product",
+  "blocks": [
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 43.6,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/shoe-cleaning2.png",
+              "alt": "Shoe Cleaning Machine"
+            }
+          ]
+        },
+        {
+          "w": 55.7,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Shoe Cleaning Machine"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys presents the Shoe Cleaning Machine, an innovative solution designed to maintain cleanliness and hygiene standards in various facilities. This machine effectively cleans and sanitizes footwear, preventing the spread of contaminants and ensuring a hygienic environment. Ideal for food processing plants, hospitals, and cleanrooms, the Shoe Cleaning Machine is a critical component of your hygiene protocol.</p>"
+            },
+            {
+              "t": "row",
+              "cols": [
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Enquire Now",
+                      "href": "/contact-us/"
+                    }
+                  ]
+                },
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Get The Best Price",
+                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "h1": "Shoe Cleaning Machine",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Personnel Hygiene Stations",
+      "href": "/personnel-hygiene-equipment/"
+    },
+    {
+      "text": "Shoe Cleaning Machine"
+    }
+  ]
+}

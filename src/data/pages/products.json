@@ -1,0 +1,241 @@
+{
+  "path": "/products/",
+  "title": "Delivering Excellence in Cleaning and Hygiene Equipment",
+  "description": "Technsys is a distinguished Manufacturer, Supplier, Exporter, and Importer, renowned for offering a wide range of Cleaning and Hygiene Equipment. We provide Personnel Hygiene Equipment, Cleaning in Place (CIP), Open Plant Cleaning (COP), High Pressure Washer, Fogging System, and Chemical Dosing.",
+  "kind": "category",
+  "blocks": [
+    {
+      "t": "row",
+      "bg": "#334E98",
+      "cols": [
+        {
+          "w": 100.0,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Delivering Excellence in Cleaning and Hygiene Equipment, Ensuring Top Quality and Reliability Since 2015"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Personnel Hygiene Equipment"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys is a distinguished Manufacturer, Supplier, Exporter, and Importer, renowned for offering a wide range of Cleaning and Hygiene Equipment. Among our extensive product offerings, we provide state-of-the-art Personnel Hygiene Equipment designed to ensure the highest standards of cleanliness and hygiene in critical environments.</p>"
+            },
+            {
+              "t": "button",
+              "text": "Explore More Products",
+              "href": "/personnel-hygiene-equipment/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/A1-11.png",
+              "alt": "Personnel Hygiene Equipment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "bg": "#D8E1FF40",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Cleaning in Place (CIP) Systems"
+            },
+            {
+              "t": "html",
+              "html": "<p>\nTechnsys is a distinguished Manufacturer, Supplier, Exporter, and Importer, renowned for offering a comprehensive range of Cleaning and Hygiene Equipment. Among our advanced product offerings, we provide state-of-the-art Cleaning in Place (CIP) Systems designed to ensure efficient and effective cleaning and sanitation in various industrial applications.\t\t\t\t\t\t\t\t</p>"
+            },
+            {
+              "t": "button",
+              "text": "Explore More Products",
+              "href": "/cleaning-in-place-cip-systems/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/B-11.png",
+              "alt": "Cleaning in Place (CIP) Systems"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Open Plant Cleaning (COP) Systems"
+            },
+            {
+              "t": "html",
+              "html": "<p>\nTechnsys is a distinguished Manufacturer, Supplier, Exporter, and Importer known for delivering an extensive range of Cleaning and Hygiene Equipment. Among our specialized products, we offer advanced Open Plant Cleaning (COP) Systems, designed to provide efficient and effective cleaning solutions for various industrial environments.\t\t\t\t\t\t\t\t</p>"
+            },
+            {
+              "t": "button",
+              "text": "Explore More Products",
+              "href": "/open-plant-cleaning-cop-systems/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/C-11.png",
+              "alt": "Open Plant Cleaning (COP) Systems"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "bg": "#D8E1FF40",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "High Pressure Washer"
+            },
+            {
+              "t": "html",
+              "html": "<p>\nTechnsys is a distinguished Manufacturer, Supplier, Exporter, and Importer offering an extensive range of Cleaning and Hygiene Equipment. Among our premium products, we provide high-performance High Pressure Washers designed to meet various industrial and commercial cleaning needs.\t\t\t\t\t\t\t\t</p>"
+            },
+            {
+              "t": "button",
+              "text": "Explore More Products",
+              "href": "/high-pressure-washer/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/D11.png",
+              "alt": "High Pressure Washer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Fogging System"
+            },
+            {
+              "t": "html",
+              "html": "<p>\nTechnsys is a distinguished Manufacturer, Supplier, Exporter, and Importer offering a wide range of Cleaning and Hygiene Equipment. Among our cutting-edge solutions, we provide state-of-the-art Fogging Systems designed for effective disinfection and sanitization across various environments.\t\t\t\t\t\t\t\t</p>"
+            },
+            {
+              "t": "button",
+              "text": "Explore More Products",
+              "href": "/fogging-system/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/E-11.png",
+              "alt": "Fogging System"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "bg": "#D8E1FF40",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Chemical Dosing Systems"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys is a distinguished Manufacturer, Supplier, Exporter, and Importer offering an extensive range of Cleaning and Hygiene Equipment. One of our specialized solutions is the Chemical Dosing System, designed to provide accurate and efficient chemical dosing for various industrial applications.</p>"
+            },
+            {
+              "t": "button",
+              "text": "Explore More Products",
+              "href": "/chemical-dosing-systems/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/F-11.png",
+              "alt": "Chemical Dosing Systems"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "h1": "Products List",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Products List"
+    }
+  ]
+}

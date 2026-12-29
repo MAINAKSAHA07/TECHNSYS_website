@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import Blocks from '../components/Blocks.astro';
+import Crumbs from '../components/Crumbs.astro';
+import PageHero from '../components/PageHero.astro';
+import Sidebar from '../components/Sidebar.astro';
+import Icon from '../components/Icon.astro';
+import Img from '../components/Img.astro';
+import { pages, byPath, firstImage, type Page } from '../lib/pages';
+export function getStaticPaths() { return pages.map((page) => ({ params: { slug: page.path.slice(1, -1) }, props: { page } })); }
+const page = Astro.props.page as Page;
+const { kind } = page;
+const article = kind === 'post' || kind === 'location';
+const date = page.date && new Date(page.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+// Posts open with a title banner that repeats the headline, so the headline itself is enough.
+const blocks = kind === 'post' ? page.blocks.filter((b) => !(b.t === 'row' && b.bg?.includes('mapind'))) : page.blocks;
+const related = (page.related ?? []).map((r) => byPath.get(r)).filter(Boolean) as Page[];
+const schema = kind === 'post' ? { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: page.h1, datePublished: page.date, author: { '@type': 'Organization', name: 'Technsys' }, mainEntityOfPage: new URL(page.path, Astro.site).href } : undefined;
+---
+<Base title={page.title} description={page.description} image={firstImage(page.blocks)?.src} article={kind === 'post'} schema={schema}>
+  {kind === 'india' && <PageHero title={page.h1} crumbs={page.crumbs!} />}
+  {page.path === '/products/' && <PageHero title={page.h1} crumbs={page.crumbs!} />}
+  {(kind === 'product' || kind === 'category') && page.path !== '/products/' && <div class="strip"><div class="wrap"><Crumbs items={page.crumbs!} /></div></div>}
+  {article ? (
+    <div class="wrap with-side"><article class={kind}>
+      {kind === 'post' && <Fragment><h1>{page.h1}</h1><ul class="meta"><li><Icon name="calendar" size={15} /><time datetime={page.date}>{date}</time></li><li><Icon name="folder" size={15} /><a href="/category/uncategorized/">Articles</a></li></ul></Fragment>}
+      <Blocks blocks={blocks} eager nested />
+      {related.length > 0 && <section class="related"><h2>You Might Also Like</h2><div>{related.map((r) => { const i = firstImage(r.blocks); return <a href={r.path}>{i && <Img src={i.src} alt="" width={240} />}<h3>{r.h1}</h3></a>; })}</div></section>}
+    </article><Sidebar /></div>
+  ) : <div class={`flow ${kind}`}><Blocks blocks={blocks} eager boxes={kind === 'product'} kind={kind} /></div>}
+</Base>

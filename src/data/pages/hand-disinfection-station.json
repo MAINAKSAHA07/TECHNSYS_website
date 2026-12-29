@@ -1,0 +1,76 @@
+{
+  "path": "/hand-disinfection-station/",
+  "title": "Hand Disinfection Station Manufacturers in India - Technsys",
+  "description": "Hand disinfection station manufacturers in India offering advanced and hygienic solutions for industrial, commercial, and healthcare environments. Ensure superior hand hygiene with reliable disinfection stations.",
+  "kind": "product",
+  "blocks": [
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 43.6,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/06/cropped-favicon.png",
+              "alt": "Technsys logo"
+            }
+          ]
+        },
+        {
+          "w": 55.7,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Hand Disinfection Station"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys provides state-of-the-art hand disinfection stations designed to promote hygiene and safety. Our stations are equipped with advanced features to ensure effective and user-friendly disinfection processes in various settings.</p>"
+            },
+            {
+              "t": "row",
+              "cols": [
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Enquire Now",
+                      "href": "/contact-us/"
+                    }
+                  ]
+                },
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Get The Best Price",
+                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "h1": "Hand Disinfection Station",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Personnel Hygiene Stations",
+      "href": "/personnel-hygiene-equipment/"
+    },
+    {
+      "text": "Hand Disinfection Station"
+    }
+  ]
+}

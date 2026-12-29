@@ -1,0 +1,33 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+[build.environment]
+  NODE_VERSION = "22"
+  # Set SITE_LIVE = "true" in the Netlify dashboard at launch, not here.
+
+[[redirects]]
+  from = "/high-presure-jet-washer/*"
+  to = "/high-pressure-jet-washer/"
+  status = 301
+[[redirects]]
+  from = "/personnel-hygiene-stations/*"
+  to = "/personnel-hygiene-equipment/"
+  status = 301
+[[redirects]]
+  from = "/author/*"
+  to = "/category/uncategorized/"
+  status = 301
+[[redirects]]
+  from = "/category/uncategorized/page/*"
+  to = "/category/uncategorized/"
+  status = 301
+[[redirects]]
+  from = "/"
+  query = { s = ":s" }
+  to = "/search/?q=:s"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/sitemap.xml"
+  to = "/sitemap-index.xml"
+  status = 301

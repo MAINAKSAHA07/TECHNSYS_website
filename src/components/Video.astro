@@ -1,0 +1,15 @@
+---
+import Img from './Img.astro';
+import videos from '../data/videos.json';
+interface Props { id: string; width?: number }
+const { id, width = 560 } = Astro.props;
+const v = (videos as Record<string, { title: string; channel: string }>)[id];
+if (!v) throw new Error(`Add video ${id} to src/data/videos.json`);
+---
+<div class="video-item"><div class="video" data-video={id} data-title={v.title}>
+  <a href={`https://www.youtube.com/watch?v=${id}`} aria-label={`Play video: ${v.title}`}>
+    <Img src={`yt/${id}.jpg`} alt="" width={width} />
+    <span class="video-play"><svg viewBox="0 0 24 24" width="20" height="20" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg></span>
+  </a>
+</div>
+<p class="video-title">{v.title}</p></div>

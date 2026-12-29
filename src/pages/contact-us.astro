@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import Icon from '../components/Icon.astro';
+import { site, tel } from '../lib/site';
+---
+<Base title="Contact Us - Technsys (Engineering Products)" description="Contact Technsys in Bhiwandi, Maharashtra about hygiene stations, CIP and COP systems, high pressure washers, fogging and chemical dosing. Call +91 8767077585.">
+  <PageHero title="Contact Us" crumbs={[{ text: 'Home', href: '/' }, { text: 'Contact Us' }]} />
+  <section class="wrap contact"><div><h2>Send your message</h2><QuoteForm full /></div>
+    <div><h2>Get in touch</h2>
+      <ul class="contact-list">{site.phones.map((p) => <li><Icon name="phone" size={18} /><a href={tel(p)}>{p}</a></li>)}<li><Icon name="mail" size={18} /><a href={`mailto:${site.email}`}>{site.email}</a></li></ul>
+      <a class="visit" href={site.directions}><Icon name="pin" size={18} /><span><h3>Visit our place</h3>{site.address}</span></a></div></section>
+  <iframe class="map" title="Map showing Technsys in Bhiwandi" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30131.15490435891!2d73.0380561103379!3d19.26520913788058!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7bdb27959f20d%3A0x4aef319777fb47d!2sTechnSys!5e0!3m2!1sen!2sin!4v1721028744552!5m2!1sen!2sin"></iframe>
+</Base>

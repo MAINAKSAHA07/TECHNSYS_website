@@ -1,0 +1,103 @@
+{
+  "path": "/centralized-high-pressure-washing-system/",
+  "title": "Centralized High Pressure Washing System Manufacturer in India",
+  "description": "Centralized High Pressure Washing System offers efficient and powerful cleaning solutions for a variety of applications. Contact us for tailored systems and quotes.",
+  "kind": "product",
+  "blocks": [
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 43.6,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/D1-1-2-_High_pressure_washer-removebg-preview.png",
+              "alt": "Centralized High Pressure Washing System"
+            }
+          ]
+        },
+        {
+          "w": 55.7,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Centralized High Pressure Washing System"
+            },
+            {
+              "t": "html",
+              "html": "<p>Our Centralized High Pressure Washing System offers efficient and powerful cleaning solutions for a variety of applications. Designed for optimal performance, this system ensures thorough and consistent cleaning, reducing labor time and improving productivity. With advanced technology and robust construction, it delivers high-pressure water precisely where it’s needed, making it ideal for industrial, commercial, and residential use.</p>"
+            },
+            {
+              "t": "row",
+              "cols": [
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Enquire Now",
+                      "href": "/contact-us/"
+                    }
+                  ]
+                },
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Get The Best Price",
+                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<h3>Product Details:</h3><table><tbody><tr><td>Country of Origin</td><td>Made in India</td></tr><tr><td>Application Area</td><td>Workshop Cleaning</td></tr><tr><td>Flow Rate</td><td>8 L/min</td></tr><tr><td>Motor Rating</td><td>3 HP</td></tr><tr><td>Pressure</td><td>130 Bar</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "video",
+              "id": "T5DwxQRkkT8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "html",
+      "html": "<p>TechnSys make Trolley mounted Heavy Duty High Pressure Water Jet Cleaner. The Machine is very robust in design for continuous duty cycle operation. Suitable for all industrial cleaning application, vessel cleaning, heat exchanges tube cleaning, boiler tube cleaning, surface cleaning etc. This equipment has 2 fixed and 2 swivel type castor wheels for easy travel. Comet USA make High Pressure Triplex Plunger pump gives maximum efficiency to build up pressure up to 140 Bar with a flowrate of 8 lpm. Trolley &amp; enclosure in SS 304. Trolley with PU wheels.<br/><br/>Pump Specifications:<br/>Flowrate: 8 lpm<br/>Pressure : 140 bar<br/>Power: Three Phase, 3 hp</p>"
+    }
+  ],
+  "h1": "Centralized High Pressure Washing System",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "High Pressure Washer",
+      "href": "/high-pressure-washer/"
+    },
+    {
+      "text": "Centralized High Pressure Washing System"
+    }
+  ]
+}

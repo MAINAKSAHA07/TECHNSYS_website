@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Img from '../components/Img.astro';
+import Video from '../components/Video.astro';
+import Ruler from '../components/Ruler.astro';
+const why = [
+  ['Technology', 'Technsys utilizes modern technology for superior cleaning solutions.'], ['Core Planning', 'Captures the essence of core planning as the groundwork for achieving goals.'], ['Project Result', 'Delivered project ahead of schedule with enhanced operational efficiency'],
+  ['Trusted Clients', 'Our success is reflected in the trust and satisfaction of our valued clients.'], ['Skilled Team', 'Focuses on the teamwork and ability to work together effectively.'], ['Save Money', 'Implemented cost-saving measures, optimizing financial efficiency.'],
+].map(([h, t], i) => ({ h, t, src: `2024/07/why-icon1-${i + 1}.png` }));
+---
+<Base title="Manufacturer, Supplier, and Exporter of Premium Cleaning and Hygiene Equipment" description="We are supported by a team of the trained and diligent workforce that is hired from some of the best talents present in the market. Working in synchronization with each other, some of the main members of our crew include marketing executives, logistics personnel, packaging personnel and administrative staff.">
+  <PageHero title="About Us" crumbs={[{ text: 'Home', href: '/' }, { text: 'About Us' }]} />
+  <section class="wrap about">
+    <div class="two about-home"><div><Img src="2024/07/about2bg.jpg" alt="Technician washing down food processing equipment with a pressure spray gun" width={560} eager /></div>
+      <div><h2>Leading Manufacturer, Supplier, and Exporter of Premium Cleaning and Hygiene Equipment</h2>
+        <p>Established in the year <b>2015, Technsys</b> is a distinguished <b>Manufacturer, Supplier, Exporter, Importer</b> offering an enormous consignment of <b>Cleaning and Hygiene Equipment, Cleaning System Accessories, Chemical Dosing System, Spraying Systems.</b> Immensely acclaimed in the industry owing to their preciseness, these are presented by us in standard and modified forms to our clients. To add, the only optimum class material is utilized in their production. These presented by us in various provisions, these are inspected sternly to retain their optimum quality. We are providing the <b>CIP System Installation</b> to our clients.</p></div></div>
+    <p>We are supported by a team of the trained and diligent workforce that is hired from some of the best talents present in the market. Working in synchronization with each other, some of the main members of our crew include marketing executives, logistics personnel, packaging personnel and administrative staff. Chosen after stern examinations of their knowledge and skills, these have assisted us in completing bulk orders of our customers in between the assured span of time. Under the administration of our guide <b>Mr. Nitin Valunj</b>, we have garnered a reputed position in this highly competitive industry.</p>
+    <Ruler label="Why choose us" />
+    <div class="section-head"><h2>High quality, innovative design</h2>
+      <p>We strive to be the top choice for our clients by working diligently from our inception in this industry. Our commitment to excellence is reflected in our quality-assured products, competitive pricing, and timely delivery. By consistently meeting and exceeding our clients’ expectations, we have established a strong presence in major markets, including Gulf and Asian countries.</p></div>
+    <div class="why"><div>{why.slice(0, 3).map((w) => <div class="why-item"><Img src={w.src} alt="" width={56} /><div><h3>{w.h}</h3><p>{w.t}</p></div></div>)}</div>
+      <Img src="2024/07/TSC-11258.png" alt="Technsys TSC-11 sole cleaning machine" width={330} />
+      <div>{why.slice(3).map((w) => <div class="why-item"><Img src={w.src} alt="" width={56} /><div><h3>{w.h}</h3><p>{w.t}</p></div></div>)}</div></div>
+  </section>
+  <section class="wrap"><Ruler label="Work process" /><div class="split-head"><h2>Check our latest projects</h2><a class="btn alt" href="/video/">Explore more videos</a></div></section>
+  <section class="wrap videos-4">{['Hwn_Ff2us7c', 't6OYhVng6Bo', 'aj_M60anbzM', 'ydhUtcrDNIY'].map((id) => <Video id={id} width={380} />)}</section>
+</Base>

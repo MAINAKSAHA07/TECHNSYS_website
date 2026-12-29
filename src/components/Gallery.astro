@@ -1,0 +1,16 @@
+---
+import Img from './Img.astro';
+import Icon from './Icon.astro';
+import type { Image } from '../lib/pages';
+interface Props { images: Image[]; eager?: boolean }
+const { images, eager = false } = Astro.props;
+const many = images.length > 1;
+---
+<div class="gallery" data-gallery>
+  <div class="gallery-track" tabindex={many ? 0 : undefined} aria-label={many ? 'Product photos' : undefined} role={many ? 'group' : undefined}>
+    {images.map((i, n) => (
+      <figure><div class="plate"><Img src={i.src} alt={i.alt} width={480} eager={eager && n === 0} /></div>{i.cap && <figcaption>{i.cap}</figcaption>}</figure>
+    ))}
+  </div>
+  {many && <div class="gallery-nav"><button type="button" class="gallery-prev" aria-label="Previous photo"><Icon name="left" /></button><span data-count>1 of {images.length}</span><button type="button" class="gallery-next" aria-label="Next photo"><Icon name="right" /></button></div>}
+</div>

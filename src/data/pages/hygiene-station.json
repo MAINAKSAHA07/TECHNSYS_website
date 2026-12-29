@@ -1,0 +1,117 @@
+{
+  "path": "/hygiene-station/",
+  "title": "Hygiene Station Manufacturers in India - Technsys",
+  "description": "Technsys presents the Hygiene Station, a robust and efficient solution designed to maintain the highest standards of cleanliness in various industries. Enhance cleanliness and safety in industrial, commercial, and healthcare settings.",
+  "kind": "product",
+  "blocks": [
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 43.6,
+          "items": [
+            {
+              "t": "gallery",
+              "images": [
+                {
+                  "src": "2024/07/Hygeine-station-1.png",
+                  "alt": "Hygiene Station",
+                  "cap": "Hygiene Station"
+                },
+                {
+                  "src": "2024/07/Hygeine-station-2.png",
+                  "alt": "Hygiene Station",
+                  "cap": "Hygiene Station"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "w": 55.7,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Hygiene Station"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys presents the Hygiene Station, a robust and efficient solution designed to maintain the highest standards of cleanliness in various industries. Our Hygiene Station is equipped with advanced features such as hand wash stations, hand disinfection units, and integrated turnstile mechanisms to ensure controlled access and enhanced hygiene. Ideal for environments requiring stringent hygiene protocols, our stations are customizable to meet the specific needs of your facility, ensuring safety and compliance at every step.</p>"
+            },
+            {
+              "t": "row",
+              "cols": [
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Enquire Now",
+                      "href": "/contact-us/"
+                    }
+                  ]
+                },
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Get The Best Price",
+                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<h3>Product Details:</h3><table><tbody><tr><td>Country of Origin</td><td>Made in India</td></tr><tr><td>Brand</td><td>TechnSys</td></tr><tr><td>Color</td><td>Silver</td></tr><tr><td>Dimension</td><td>2000 L X 800 W X 1500 H mm</td></tr><tr><td>Material</td><td>Stainless Steel</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "video",
+              "id": "nWDB2wUTcsA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "html",
+      "html": "<h3>Design Features:</h3><ul><li># It is designed for controlling the entrance to production site to ensure proper hygienic conditions</li><li># First step is automatic soap hand wash &amp; blower for drying</li><li># Second Step is Sole Disinfection &amp; mat for Drying</li><li># Last Step is Automatic hand Disinfection wherein fine Disinfectant is sprayed onto our hands which are detected by a sensor</li><li># In exit of the hand Disinfection station is placed a Turnstile. If any operation step is skipped, turnstile won’t open. In this situation all steps have to restart again</li><li># ABS / SS 304 Control panel to adjust process parameters</li><li># Approx weight – 250 Kg. Overall dimensions: H-1500, W-800, L-2000 mm</li><li># MOC – SS 304, Matt finish</li><li><em>Utilities required: </em></li><li># Power Supply – Max 1 Kw, 230 VAC, 1.5 sq mm x 3 core incoming cable</li><li># Water Inlet – ½’’ @ min. 2 to 3 bar, Drain outlet – 2’’ TC end connection</li><li># Disinfection chemical drum, 10 Ltr</li></ul>"
+    },
+    {
+      "t": "html",
+      "html": "<p>TechnSys Hygiene centre, Model: HS-T-100 is placed between the production area and other areas within a factory with an automatic disinfection of footwear and hands at entrance in the production. All process parameters can be adjusted as per requirements from the Control panel. It does two things at the same time: it cleans the soles and the hands.</p><p>The rotating sole cleaning brushes are automatically wetted with water with Disinfectant chemical.  Spraying of disinfectant is sensor regulated with soiled water gets drained off continuously. The person walks over a dry mat wherein the excess water if any is removed off the soles, thereby drying them.</p><p>Hand wash station provided with hand dryer to remove off the excess water from the hands and thereby drying them. The hand disinfection is regulated by sensors. Spray nozzles above and underneath the hand ensure a fine spray of the disinfectant. Only when the hands have been disinfected, the turnstile will be released and the person can proceed to the next room.</p>"
+    }
+  ],
+  "h1": "Hygiene Station",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Personnel Hygiene Stations",
+      "href": "/personnel-hygiene-equipment/"
+    },
+    {
+      "text": "Hygiene Station"
+    }
+  ]
+}

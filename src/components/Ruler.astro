@@ -1,0 +1,6 @@
+---
+// The measuring line that opens each section.
+interface Props { label?: string }
+const { label } = Astro.props;
+---
+<div class="ruler">{label && <p>{label}</p>}</div>

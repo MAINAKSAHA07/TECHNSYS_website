@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Search - Technsys (Engineering Products)" noindex>
+  <section class="wrap pad search-page"><h1>Search</h1><form role="search"><input name="q" type="search" aria-label="Search" /><button>Search</button></form><p role="status" id="count"></p><ul id="results"></ul></section>
+</Base>
+<script>
+  type Row = { p: string; t: string; d: string; x: string; w: number };
+  const q = new URLSearchParams(location.search).get('q')?.trim() ?? '';
+  const count = document.querySelector('#count')!, list = document.querySelector('#results')!;
+  (document.querySelector('.search-page input') as HTMLInputElement).value = q;
+  if (q) {
+    const rows: Row[] = await (await fetch('/search-index.json')).json();
+    const words = q.toLowerCase().split(/\s+/);
+    const hits = rows.map((r) => ({ r, s: words.every((w) => (r.t + ' ' + r.x).toLowerCase().includes(w)) ? words.reduce((s, w) => s + (r.t.toLowerCase().includes(w) ? 10 : 1), r.w) : 0 })).filter((h) => h.s).sort((a, b) => b.s - a.s);
+    count.textContent = hits.length ? `${hits.length} result${hits.length > 1 ? 's' : ''} for "${q}"` : `Nothing found for "${q}". Try a shorter word, such as "foam" or "CIP".`;
+    for (const { r } of hits) { const li = document.createElement('li'), a = document.createElement('a'), p = document.createElement('p'); a.href = r.p; a.textContent = r.t; p.textContent = r.d; li.append(a, p); list.append(li); }
+  }
+</script>

@@ -1,0 +1,22 @@
+---
+import { LIVE, interests } from '../lib/site';
+interface Props { full?: boolean }
+const { full = false } = Astro.props;
+const name = full ? 'contact' : 'quote';
+const live = LIVE ? { 'data-netlify': 'true', 'netlify-honeypot': 'company-website' } : { 'data-test-mode': '' };
+---
+<form class="quote" name={name} method="POST" action="/thank-you/" {...live}>
+  <input type="hidden" name="form-name" value={name} />
+  <p class="trap" aria-hidden="true"><label>Leave this empty <input name="company-website" tabindex="-1" autocomplete="off" /></label></p>
+  <label>Name<input name="name"  autocomplete="name" required /></label>
+  <label>Phone<input name="phone" type="tel"  autocomplete="tel" required /></label>
+  <label>Email<input name="email" type="email"  autocomplete="email" required /></label>
+  {full && <label>Location<input name="location"  required /></label>}
+  <label>Interested in<select name="interested-in">
+    <option value="">Select a product type</option>
+    {interests.map((i) => <option>{i}</option>)}
+  </select></label>
+  {full && <label class="wide">Message<textarea name="message" rows="5"></textarea></label>}
+  <button type="submit" class="btn">{full ? 'Send message' : 'Request a quote'}</button>
+  <p class="form-note" role="status" hidden></p>
+</form>

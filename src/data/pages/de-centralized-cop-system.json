@@ -1,0 +1,114 @@
+{
+  "path": "/de-centralized-cop-system/",
+  "title": "De-centralized COP System - Technsys (Engineering Products)",
+  "description": "Home Open Plant Cleaning (COP) Systems De-centralized COP System De-centralized COP System Technsys' De-centralized COP (Clean-Out-of-Place) System provides versatile cleaning solutions at various locations within a facility. This system allows individual cleaning stations to operate independently, enhancing flexibility and efficiency in maintaining sanitation standards. Ideal for facilities with multiple processing areas, the de-centralized COP system",
+  "kind": "product",
+  "blocks": [
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 43.6,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/OPCS4.png",
+              "alt": "De-centralized COP System"
+            }
+          ]
+        },
+        {
+          "w": 55.7,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "De-centralized COP System"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys’ De-centralized COP (Clean-Out-of-Place) System provides versatile cleaning solutions at various locations within a facility. This system allows individual cleaning stations to operate independently, enhancing flexibility and efficiency in maintaining sanitation standards. Ideal for facilities with multiple processing areas, the de-centralized COP system ensures thorough cleaning without the need for extensive equipment transport.</p>"
+            },
+            {
+              "t": "list",
+              "items": [
+                {
+                  "text": "Main Station - De-central"
+                },
+                {
+                  "text": "De-central Satellite"
+                }
+              ]
+            },
+            {
+              "t": "row",
+              "cols": [
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Enquire Now",
+                      "href": "/contact-us/"
+                    }
+                  ]
+                },
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Get The Best Price",
+                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<h3>Product Details:</h3><table><tbody><tr><td>MOC</td><td>SS 316</td></tr><tr><td>Country of Origin</td><td>Made in India</td></tr><tr><td>Type</td><td>Cleaning Satellite</td></tr><tr><td>Phase</td><td>3</td></tr><tr><td>Load Capacity</td><td>10kg</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "video",
+              "id": "5wbsE4dzldk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "html",
+      "html": "<p>TechnSys make De-Central Satellite is simple yet highly reliable equipment for Foam cleaning and Sanitizing. It is designed to the latest industry standards keeping in mind minute customer requirements.  The Satellite can be used for Rinsing, Foaming and Spraying of Detergents, Disinfectants &amp; De-Scalers.<br/><br/><strong>MOC- SS 316</strong></p>"
+    }
+  ],
+  "h1": "De-centralized COP System",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Open Plant Cleaning (COP) Systems",
+      "href": "/open-plant-cleaning-cop-systems/"
+    },
+    {
+      "text": "De-centralized COP System"
+    }
+  ]
+}

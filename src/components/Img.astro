@@ -1,0 +1,11 @@
+---
+import { Image } from 'astro:assets';
+import { media } from '../lib/media';
+interface Props { src: string; alt: string; width?: number; sizes?: string; eager?: boolean; class?: string }
+const { src, alt, width = 700, sizes = `(max-width: 767px) 92vw, ${width}px`, eager = false, class: cls } = Astro.props;
+const m = media(src);
+const max = Math.min(width * 2, m.width);
+const widths = [...new Set([360, width, max].filter((w) => w <= max))];
+---
+<Image src={m} alt={alt} format="webp" quality={76} width={Math.min(width, m.width)} widths={widths.length ? widths : [m.width]} sizes={sizes}
+  loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} class={cls} />

@@ -1,0 +1,103 @@
+{
+  "path": "/centralized-chemical-dosing-system/",
+  "title": "Centralized Chemical Dosing System in India - Technsys",
+  "description": "A centralized chemical dosing system is a sophisticated setup that centrally coordinates and regulates the dosing of chemicals across various points within an industrial facility.",
+  "kind": "product",
+  "blocks": [
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 43.6,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/FCDS-2.jpg",
+              "alt": "Centralized Chemical Dosing System"
+            }
+          ]
+        },
+        {
+          "w": 55.7,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Centralized Chemical Dosing System"
+            },
+            {
+              "t": "html",
+              "html": "<p>A centralized chemical dosing system is a sophisticated setup that centrally coordinates and regulates the dosing of chemicals across various points within an industrial facility. This system streamlines the management of chemical dosing operations, enabling efficient monitoring and control from a centralized location. Widely utilized in industries like water treatment and manufacturing, centralized chemical dosing systems ensure precise and consistent dosing for optimal process performance.</p>"
+            },
+            {
+              "t": "row",
+              "cols": [
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Enquire Now",
+                      "href": "/contact-us/"
+                    }
+                  ]
+                },
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Get The Best Price",
+                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<h3>Product Details:</h3><table><tbody><tr><td>Material</td><td>Stainless Steel</td></tr><tr><td>Mode Of Service</td><td>Onsite</td></tr><tr><td>Location/City</td><td>Mumbai</td></tr><tr><td>Industry Type</td><td>Manufacturing Industry</td></tr><tr><td>Type Of Property</td><td>Industrial</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "video",
+              "id": "aj_M60anbzM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "html",
+      "html": "<p>\nWe are offering <b>Multiple Chemical Dosing System </b>to our clients. It is used for dosing multipe chemicals.\t\t\t\t\t\t\t\t</p>"
+    }
+  ],
+  "h1": "Centralized Chemical Dosing System",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Chemical Dosing Systems",
+      "href": "/chemical-dosing-systems/"
+    },
+    {
+      "text": "Centralized Chemical Dosing System"
+    }
+  ]
+}

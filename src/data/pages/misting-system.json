@@ -1,0 +1,99 @@
+{
+  "path": "/misting-system/",
+  "title": "Misting System Manufacturer in India - Technsys",
+  "description": "TechnSys offers misting systems designed for precise environmental control in various industrial and commercial settings. These systems utilize high-pressure pumps and specialized nozzles to generate a fine mist of water or customized solutions.",
+  "kind": "product",
+  "blocks": [
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 43.6,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/06/cropped-favicon.png",
+              "alt": "Technsys logo"
+            }
+          ]
+        },
+        {
+          "w": 55.7,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Misting System"
+            },
+            {
+              "t": "html",
+              "html": "<p>TechnSys offers misting systems designed for precise environmental control in various industrial and commercial settings. These systems utilize high-pressure pumps and specialized nozzles to generate a fine mist of water or customized solutions.</p>"
+            },
+            {
+              "t": "row",
+              "cols": [
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Enquire Now",
+                      "href": "/contact-us/"
+                    }
+                  ]
+                },
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Get The Best Price",
+                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<h3>Product Details:</h3><table><tbody><tr><td>Minimum Order Quantity</td><td>1 Piece</td></tr><tr><td>Type</td><td>Manual</td></tr><tr><td>Power Source</td><td>Electricity</td></tr><tr><td>Type of Machine</td><td>ULV/Cold Fogging</td></tr><tr><td>Material</td><td>Plastic/PVC</td></tr><tr><td>Liquid Capacity</td><td>4.5 Ltrs</td></tr><tr><td>Body</td><td>PP</td></tr><tr><td>Motor</td><td>26000 rpm</td></tr><tr><td>Usage/Application</td><td>Fumigation / Disinfection / Sanitization</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "video",
+              "id": "AKuav9vQxYo"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "h1": "Misting System",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Fogging System",
+      "href": "/fogging-system/"
+    },
+    {
+      "text": "Misting System"
+    }
+  ]
+}

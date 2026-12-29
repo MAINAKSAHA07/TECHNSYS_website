@@ -1,0 +1,543 @@
+{
+  "path": "/personnel-hygiene-equipment/",
+  "title": "Personnel Hygiene Equipment Manufacturers in India - Technsys",
+  "description": "Find leading manufacturers of personnel hygiene equipment in India. Explore high-quality solutions designed to enhance cleanliness and safety in industrial, healthcare, and commercial environments.",
+  "kind": "category",
+  "blocks": [
+    {
+      "t": "row",
+      "bg": "#334E98",
+      "cols": [
+        {
+          "w": 100.0,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Personnel Hygiene Equipment"
+            },
+            {
+              "t": "html",
+              "html": "<p>We provide state-of-the-art Personnel Hygiene Equipment designed to ensure the highest standards of cleanliness and hygiene in critical environments.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Hand Wash Station W Auto Tap/knee/pedal/manual"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys offers a variety of hand wash stations featuring auto taps, knee/pedal, and manual options, ensuring optimal hygiene and convenience for diverse environments.</p>"
+            },
+            {
+              "t": "button",
+              "text": "View Details",
+              "href": "/hand-wash-station-with-auto-tap-knee-pedal-manual/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "gallery",
+              "images": [
+                {
+                  "src": "2024/07/2-Tap-Hand-Wash-Station.jpg",
+                  "alt": "2 Tap Hand Wash Station",
+                  "cap": "2 Tap Hand Wash Station"
+                },
+                {
+                  "src": "2024/07/Hand-Wash-Station-3-Pedal-operated-taps.jpg",
+                  "alt": "Hand wash station",
+                  "cap": "Hand wash station"
+                },
+                {
+                  "src": "2024/07/Hand-wash-station-w-4-pedal-operated-taps.jpg",
+                  "alt": "Hand Wash Station W 4 Pedal Operated Taps",
+                  "cap": "Hand Wash Station W 4 Pedal Operated Taps"
+                },
+                {
+                  "src": "2024/07/A1-1-1-TAP-HAND-WASH-STATION.jpg",
+                  "alt": "1 Tap Hand Wash Station",
+                  "cap": "1 Tap Hand Wash Station"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "bg": "#D8E1FF40",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Hand Disinfection Station"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys provides state-of-the-art hand disinfection stations designed to promote hygiene and safety. Our stations are equipped with advanced features to ensure effective and user-friendly disinfection processes in various settings.</p>"
+            },
+            {
+              "t": "button",
+              "text": "View Details",
+              "href": "/hand-disinfection-station/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/06/cropped-favicon.png",
+              "alt": "Technsys logo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Turnstile"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys offers advanced turnstile systems designed to ensure secure and efficient access control in various environments. Our turnstiles are equipped with cutting-edge technology to provide reliable and user-friendly security solutions for your facility.</p>"
+            },
+            {
+              "t": "button",
+              "text": "View Details",
+              "href": "/turnstile/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/Turnstile-1.jpg",
+              "alt": "Tripod Turnstile gate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "bg": "#D8E1FF40",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Hand Disinfection Station With Turnstile"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys offers a comprehensive Hand Disinfection Station integrated with a Turnstile, ensuring that all personnel undergo hand sanitation before accessing secure areas. This system is designed to promote hygiene compliance and enhance access control in various environments, making it ideal for facilities where both security and cleanliness are paramount.</p>"
+            },
+            {
+              "t": "button",
+              "text": "View Details",
+              "href": "/hand-disinfection-station-with-turnstile/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/Hand-Sanitization-Station-w-Turnstile.png",
+              "alt": "Hand Disinfection Station With Turnstile"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Shoe Cleaning Machine"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys presents the Shoe Cleaning Machine, an innovative solution designed to maintain cleanliness and hygiene standards in various facilities. This machine effectively cleans and sanitizes footwear, preventing the spread of contaminants and ensuring a hygienic environment. Ideal for food processing plants, hospitals, and cleanrooms, the Shoe Cleaning Machine is a critical component of your hygiene protocol.</p>"
+            },
+            {
+              "t": "button",
+              "text": "View Details",
+              "href": "/shoe-cleaning-machine/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/shoe-cleaning2.png",
+              "alt": "Shoe Cleaning Machine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "bg": "#D8E1FF40",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Shoe Cleaning Machine With Turnstile"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys introduces the Shoe Cleaning Machine with Turnstile, an advanced solution that combines footwear sanitization with access control. This system ensures that all personnel entering hygiene-sensitive areas have clean shoes, significantly reducing the risk of contamination. Ideal for industries such as food processing, pharmaceuticals, and healthcare, the integrated turnstile mechanism also helps manage and monitor the flow of people, ensuring compliance with hygiene protocols and maintaining a secure environment.</p>"
+            },
+            {
+              "t": "button",
+              "text": "View Details",
+              "href": "/shoe-cleaning-machine-with-turnstile/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/shoe-cleaning.png",
+              "alt": "Shoe Cleaning Machine With Turnstile"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Hygiene Station"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys presents the Hygiene Station, a robust and efficient solution designed to maintain the highest standards of cleanliness in various industries. Our Hygiene Station is equipped with advanced features such as hand wash stations, hand disinfection units, and integrated turnstile mechanisms to ensure controlled access and enhanced hygiene. Ideal for environments requiring stringent hygiene protocols, our stations are customizable to meet the specific needs of your facility, ensuring safety and compliance at every step.</p>"
+            },
+            {
+              "t": "button",
+              "text": "View Details",
+              "href": "/hygiene-station/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "gallery",
+              "images": [
+                {
+                  "src": "2024/07/Hygeine-station-1.png",
+                  "alt": "Hygiene Station",
+                  "cap": "Hygiene Station"
+                },
+                {
+                  "src": "2024/07/Hygeine-station-2.png",
+                  "alt": "Hygiene Station",
+                  "cap": "Hygiene Station"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "bg": "#334E98",
+      "cols": [
+        {
+          "w": 100.0,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "PERSONNEL HYGIENE STATIONS ACCESSORIES"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 25.0,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/PHSA-1.png",
+              "alt": "Auto Hand Drier"
+            },
+            {
+              "t": "row",
+              "bg": "#FFFFFF",
+              "cols": [
+                {
+                  "w": 100.0,
+                  "items": [
+                    {
+                      "t": "heading",
+                      "l": "h2",
+                      "text": "Auto Hand Drier"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "w": 25.0,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/PHSA-2.png",
+              "alt": "Auto Soap Dispenser"
+            },
+            {
+              "t": "row",
+              "bg": "#FFFFFF",
+              "cols": [
+                {
+                  "w": 100.0,
+                  "items": [
+                    {
+                      "t": "heading",
+                      "l": "h2",
+                      "text": "Auto Soap Dispenser"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "w": 25.0,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/PHSA-3.png",
+              "alt": "Manual Soap Dispenser"
+            },
+            {
+              "t": "row",
+              "bg": "#FFFFFF",
+              "cols": [
+                {
+                  "w": 100.0,
+                  "items": [
+                    {
+                      "t": "heading",
+                      "l": "h2",
+                      "text": "Manual Soap Dispenser"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "w": 25.0,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/PHSA-4.png",
+              "alt": "Auto Sensor Tap"
+            },
+            {
+              "t": "row",
+              "bg": "#FFFFFF",
+              "cols": [
+                {
+                  "w": 100.0,
+                  "items": [
+                    {
+                      "t": "heading",
+                      "l": "h2",
+                      "text": "Auto Sensor Tap"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 25.0,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/PHSA-5.png",
+              "alt": "Pedal Operated Tap"
+            },
+            {
+              "t": "row",
+              "bg": "#FFFFFF",
+              "cols": [
+                {
+                  "w": 100.0,
+                  "items": [
+                    {
+                      "t": "heading",
+                      "l": "h2",
+                      "text": "Pedal Operated Tap"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "w": 25.0,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/PHSA-6.png",
+              "alt": "Knee Operated Tap"
+            },
+            {
+              "t": "row",
+              "bg": "#FFFFFF",
+              "cols": [
+                {
+                  "w": 100.0,
+                  "items": [
+                    {
+                      "t": "heading",
+                      "l": "h2",
+                      "text": "Knee Operated Tap"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "w": 25.0,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/PHSA-7.png",
+              "alt": "Manual Tap"
+            },
+            {
+              "t": "row",
+              "bg": "#FFFFFF",
+              "cols": [
+                {
+                  "w": 100.0,
+                  "items": [
+                    {
+                      "t": "heading",
+                      "l": "h2",
+                      "text": "Manual Tap"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "w": 25.0,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/PHSA-8.png",
+              "alt": "Water Saving Nozzles"
+            },
+            {
+              "t": "row",
+              "bg": "#FFFFFF",
+              "cols": [
+                {
+                  "w": 100.0,
+                  "items": [
+                    {
+                      "t": "heading",
+                      "l": "h2",
+                      "text": "Water Saving Nozzles"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "h1": "Personnel Hygiene Equipment",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Personnel Hygiene Stations"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "path": "/high-pressure-jet-washer/",
+  "title": "High Pressure Jet Washer - Technsys (Engineering Products)",
+  "description": "Discover leading manufacturers of high pressure jet washers in India. Explore robust and efficient cleaning solutions designed for industrial and commercial applications, delivering powerful and reliable performance.",
+  "kind": "product",
+  "blocks": [
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 43.6,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/D11.png",
+              "alt": "High Pressure Jet Washer"
+            }
+          ]
+        },
+        {
+          "w": 55.7,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "High Pressure Jet Washer"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys offers a high-performance High Pressure Jet Washer designed for efficient and effective cleaning. Ideal for industrial and commercial applications, our jet washer delivers powerful water pressure to tackle even the toughest dirt and grime. With advanced technology and durable construction, it ensures reliable performance and optimal results for all your cleaning needs.</p>"
+            },
+            {
+              "t": "row",
+              "cols": [
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Enquire Now",
+                      "href": "/contact-us/"
+                    }
+                  ]
+                },
+                {
+                  "w": 50.0,
+                  "items": [
+                    {
+                      "t": "button",
+                      "text": "Get The Best Price",
+                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "html",
+              "html": "<h3>Product Details:</h3><table><tbody><tr><td>Country of Origin</td><td>Made in India</td></tr><tr><td>Application Area</td><td>Workshop Cleaning</td></tr><tr><td>Flow Rate</td><td>8 L/min</td></tr><tr><td>Motor Rating</td><td>3 HP</td></tr><tr><td>Pressure</td><td>130 Bar</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "w": 50.0,
+          "items": [
+            {
+              "t": "video",
+              "id": "T5DwxQRkkT8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "html",
+      "html": "<p>TechnSys make Trolley mounted Heavy Duty High Pressure Water Jet Cleaner. The Machine is very robust in design for continuous duty cycle operation. Suitable for all industrial cleaning application, vessel cleaning, heat exchanges tube cleaning, boiler tube cleaning, surface cleaning etc. This equipment has 2 fixed and 2 swivel type castor wheels for easy travel. Comet USA make High Pressure Triplex Plunger pump gives maximum efficiency to build up pressure up to 140 Bar with a flowrate of 8 lpm. Trolley &amp; enclosure in SS 304. Trolley with PU wheels.<br/><br/>Pump Specifications:<br/>Flowrate: 8 lpm<br/>Pressure : 140 bar<br/>Power: Three Phase, 3 hp</p>"
+    }
+  ],
+  "h1": "High Pressure Jet Washer",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "High Pressure Washer",
+      "href": "/high-pressure-washer/"
+    },
+    {
+      "text": "High Pressure Jet Washer"
+    }
+  ]
+}

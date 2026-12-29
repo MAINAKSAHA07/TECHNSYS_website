@@ -1,0 +1,28 @@
+---
+import Img from './Img.astro';
+import Video from './Video.astro';
+import Gallery from './Gallery.astro';
+import Icon from './Icon.astro';
+import type { Block } from '../lib/pages';
+interface Props { blocks: Block[]; eager?: boolean; boxes?: boolean; nested?: boolean; kind?: string }
+const { blocks, eager = false, boxes = false, nested = false, kind } = Astro.props;
+const dark = (c?: string) => c?.toUpperCase().startsWith('#334E98');
+const boxed = (h: string) => boxes && /^\s*<h3/.test(h);
+const pretty = (s: string) => ({ 'Enquire Now': 'Enquire now', 'Get The Best Price': 'Get the best price', 'Read More': 'Read more', 'View Details': 'View details', 'Explore More Peoducts': 'Explore more products', 'Explore More Products': 'Explore more products' })[s.trim()] ?? s;
+---
+{blocks.map((b, n) => {
+  if (b.t === 'heading') { const H = (/^h[1-6]$/.test(b.l) ? b.l : 'p') as any; return <H class={/^h/.test(b.l) ? undefined : 'subhead'}>{b.text}</H>; }
+  if (b.t === 'html') return <div class:list={['prose', { box: boxed(b.html) }]} set:html={b.html} />;
+  if (b.t === 'image') return <figure class="photo"><div class="plate"><Img src={b.src} alt={b.alt} width={560} eager={eager && n === 0} /></div>{b.cap && <figcaption>{b.cap}</figcaption>}</figure>;
+  if (b.t === 'gallery') return <Gallery images={b.images} eager={eager} />;
+  if (b.t === 'video') return <Video id={b.id} />;
+  if (b.t === 'list') return <ul class="ticks">{b.items.map((i) => <li>{i.href ? <a href={i.href}>{i.text}</a> : i.text}</li>)}</ul>;
+  if (b.t === 'button') { const wa = b.href.includes('whatsapp'); return <a class:list={['btn', { alt: wa || kind === 'category' }]} href={b.href}>{wa && <Icon name="whatsapp" />}{pretty(b.text)}</a>; }
+  if (b.t === 'row') {
+    const buttons = b.cols.every((c) => c.items.every((i) => i.t === 'button'));
+    const inner = <div class:list={['row', { buttons }, `cols-${b.cols.length}`]} style={`--cols:${b.cols.map((c) => `${c.w}fr`).join(' ')}`}>
+      {b.cols.map((c) => <div class="col"><Astro.self blocks={c.items} eager={eager && n === 0} boxes={boxes} kind={kind} nested /></div>)}
+    </div>;
+    return nested ? inner : <section class:list={['band', { dark: dark(b.bg), }]}><div class="wrap">{inner}</div></section>;
+  }
+})}

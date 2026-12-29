@@ -1,0 +1,52 @@
+---
+import { nav, site, social, tel, languages } from '../lib/site';
+import Icon from './Icon.astro';
+import Img from './Img.astro';
+const path = Astro.url.pathname;
+const inProducts = nav[2].children!.some((c) => c.href === path || c.children?.some((k) => k.href === path));
+const active = (href: string) => href === path || (href === '/products/' && inProducts);
+const alias: Record<string, string> = { iw: 'he', jw: 'jv', no: 'nb', tl: 'fil' };
+const names = new Intl.DisplayNames(['en'], { type: 'language' });
+const langs = languages.map((c) => {
+  let own = c; try { own = new Intl.DisplayNames([alias[c] ?? c], { type: 'language' }).of(alias[c] ?? c) ?? c; } catch {}
+  return { c, en: names.of(alias[c] ?? c) ?? c, own };
+}).sort((a, b) => (a.c === 'en' ? -1 : b.c === 'en' ? 1 : a.en.localeCompare(b.en)));
+---
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="wrap">
+  <ul class="top-contact">
+    <li><a href={tel(site.phones[0])}>{site.phones[0]}</a></li>
+    <li><a href={tel(site.phones[1])}>{site.phones[1]}</a></li>
+    <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
+    <li><a href={site.map}>{site.addressShort}</a></li>
+  </ul>
+  <ul class="top-social">{social.map((s) => <li><a href={s.href} aria-label={s.label}><Icon name={s.icon} size={16} /></a></li>)}</ul>
+  <div class="lang notranslate" translate="no">
+    <button type="button" class="lang-btn" aria-expanded="false" aria-controls="lang-list"><Icon name="globe" size={16} /><span data-lang-current>English</span><Icon name="chevron" size={16} /></button>
+    <div class="lang-panel" id="lang-list" hidden>
+      <input type="search" placeholder="Find a language" aria-label="Find a language" />
+      <ul>{langs.map((l) => <li><button type="button" data-lang={l.c} data-find={`${l.en} ${l.own}`.toLowerCase()}>{l.en}{l.own.toLowerCase() !== l.en.toLowerCase() && <small lang={l.c}>{l.own}</small>}</button></li>)}</ul>
+    </div>
+  </div>
+</div></div>
+<header class="header"><div class="wrap">
+  <a class="logo" href="/" aria-label="Technsys home"><Img src="2024/06/Technsys-Logo-CTC.png" alt="Technsys, Hygiene Ahead" width={200} eager /></a>
+  <nav id="nav" class="nav" aria-label="Main">
+    <ul>{nav.map((n) => (
+      <li class:list={{ has: n.children }}>
+        <a href={n.href} class:list={{ on: active(n.href) }} aria-current={n.href === path ? 'page' : undefined}>{n.text}</a>
+        {n.children && <button type="button" class="sub-btn" aria-expanded="false" aria-label="Show product menu"><Icon name="chevron" size={16} /></button>}
+        {n.children && <div class="mega"><div class="wrap">{n.children.map((c) => (
+          <section class="has"><a class="mega-head" href={c.href}>{c.text}</a><button type="button" class="sub-btn" aria-expanded="false" aria-label={`Show ${c.text}`}><Icon name="chevron" size={16} /></button>
+            <ul>{c.children!.map((k) => <li><a href={k.href} aria-current={k.href === path ? 'page' : undefined}>{k.text}</a></li>)}</ul></section>))}</div></div>}
+      </li>))}</ul>
+  </nav>
+  <form class="search" action="/search/" role="search"><Icon name="search" size={16} /><input name="q" type="search" placeholder="Search products" aria-label="Search products" /></form>
+  <a class="btn small" href="/contact-us/">Get a quote</a>
+  <button type="button" class="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
+</div></header>
+<nav class="dock" aria-label="Quick contact">
+  <a href={tel(site.phones[0])}><Icon name="phone" /><span>Call</span></a>
+  <a href={site.whatsapp}><Icon name="whatsapp" /><span>WhatsApp</span></a>
+  <a href={`mailto:${site.email}`}><Icon name="mail" /><span>Email</span></a>
+</nav>

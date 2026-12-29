@@ -1,0 +1,85 @@
+---
+import Base from '../layouts/Base.astro';
+import Img from '../components/Img.astro';
+import Icon from '../components/Icon.astro';
+import Ruler from '../components/Ruler.astro';
+import Video from '../components/Video.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import { bg } from '../lib/media';
+import { byPath, firstImage } from '../lib/pages';
+import { products, site, tel } from '../lib/site';
+const poster = (await bg('tube-poster.jpg', 960)).slice(4, -1);
+const catalogue = products.map((c) => ({ ...c, image: firstImage(byPath.get(c.href)!.blocks)! }));
+const services = [
+  ['Manufacturing', 'Crafting high-quality cleaning and hygiene equipment, accessories, dosing systems, and spraying systems.'],
+  ['Supplying', 'Distributing reliable and comprehensive cleaning solutions to meet diverse client needs.'],
+  ['Exporting', 'Providing international markets with top-tier cleaning equipment and systems.'],
+  ['Importing', 'Sourcing and importing advanced cleaning technologies from global markets.'],
+];
+const testimonials = [
+  "TechnSys has transformed our cleaning operations. Their top-quality hygiene equipment is reliable and efficient, and the customizable solutions fit our needs perfectly. We couldn't be happier with the results!",
+  'The Chemical Dosing Systems from TechnSys have streamlined our processes and significantly reduced waste. Their equipment is both innovative and easy to use, making our daily operations smoother and more effective.',
+  'Working with TechnSys has been a fantastic experience. Their exceptional customer service and high-quality products make them a standout in the industry. We highly recommend them for all your cleaning and hygiene needs.',
+];
+---
+<Base title="Leading Manufacturer of Cleaning Equipment, Hygiene Systems" description="Technsys is a distinguished Manufacturer, Supplier, Exporter, Importer offering an enormous consignment of Cleaning and Hygiene Equipment, Cleaning System Accessories, Chemical Dosing System, Spraying Systems.">
+  <section class="hero">
+    <Img src="2024/07/bgcover.jpg" alt="Technician foam washing a stainless steel processing machine" width={1440} sizes="100vw" eager />
+    <div class="wrap"><div class="hero-text">
+      <h1>Cleaning and hygiene equipment for food and pharma plants</h1>
+      <p>Hygiene stations, CIP and COP systems, pressure washers, fogging and chemical dosing, in standard or custom builds.</p>
+      <div class="actions"><a class="btn light" href="/products/">See products</a><a class="btn glass" href="/contact-us/">Get a quote</a></div>
+    </div></div>
+  </section>
+
+  <section class="wrap intro">
+    <div class="intro-text"><h2>Industry experience since {site.since}</h2>
+      <p class="lead">We're an award winning company making cleaning and hygiene equipment in standard and custom builds.</p>
+      <a class="btn" href="/contact-us/">Let’s work together</a></div>
+    <Img src="2024/07/move-img.png" alt="Technsys hygiene station with turnstile and sole cleaner" width={520} eager />
+  </section>
+  <section class="wrap reach">
+    <a href={site.directions}><Icon name="pin" /><h3>Get directions</h3><p>{site.addressFooter}</p></a>
+    <a href={tel(site.phones[0])}><Icon name="phone" /><h3>Call any time</h3><p>{site.phones[0]}</p></a>
+    <a href={`mailto:${site.email}`}><Icon name="mail" /><h3>Write to us</h3><p>{site.email}</p></a>
+  </section>
+
+  <section class="wrap"><Ruler label="About us" />
+    <div class="two about-home"><div><h2>We manufacture everything you need</h2><p>Established in the year <b>2015, Technsys</b> is a distinguished <b>Manufacturer, Supplier, Exporter, Importer</b> offering an enormous consignment of <b>Cleaning and Hygiene Equipment, Cleaning System Accessories, Chemical Dosing System, Spraying Systems.</b> Immensely acclaimed in the industry owing to their preciseness, these are presented by us in standard and modified forms to our clients. To add, the only optimum class material is utilized in their production. These presented by us in various provisions, these are inspected sternly to retain their optimum quality. We are providing the <b>CIP System Installation</b> to our clients.</p>
+      <a class="btn alt" href="/about-us/">Explore our company</a></div>
+      <Img src="2024/06/aboubgimg.jpg" alt="Technsys dosing and CIP equipment. 2.6k+ client satisfaction with our services" width={560} /></div>
+    <dl class="stats"><div><dt>Products delivered</dt><dd>2.8k+</dd></div><div><dt>Customers satisfied</dt><dd>98%</dd></div><div><dt>Special machinery</dt><dd>1k+</dd></div><div><dt>In business since</dt><dd>{site.since}</dd></div></dl>
+  </section>
+
+  <section class="wrap"><Ruler label="What we offer" />
+    <div class="section-head"><h2>Delivering precision and excellence in cleaning solutions</h2><p>Our top-tier cleaning and hygiene equipment ensures immaculate results.</p></div>
+    <ul class="catalogue">{catalogue.map((c) => <li><a href={c.href}><div class="plate"><Img src={c.image.src} alt="" width={360} /></div><h3>{c.text}</h3><p>{c.children!.length} products</p></a></li>)}</ul>
+    <a class="btn alt" href="/products/">Explore all products</a>
+  </section>
+
+  <section class="wrap"><Ruler label="What we do" />
+    <div class="two services"><div><h2>Our services that we provide</h2><p>Technsys is dedicated to providing high-quality and precise solutions for all your cleaning and hygiene needs, with a commitment to both standard and customized offerings.</p></div>
+      <dl>{services.map(([h, t]) => <div><dt>{h}</dt><dd>{t}</dd></div>)}</dl></div>
+  </section>
+
+  <section class="wrap world"><div><h2>Cleaning solutions worldwide</h2>
+    <p>Technsys is your trusted partner for comprehensive cleaning solutions across PAN India and globally, including key regions in the Gulf, South Africa, and other APAC countries. Our extensive reach and expertise ensure top-quality hygiene and cleaning services, tailored to meet the diverse needs of our clients worldwide.</p></div>
+    <Img src="2024/07/infomapbgupdate.jpg" alt="World map with India, the Gulf and South Africa highlighted" width={1140} />
+  </section>
+
+  <section class="wrap"><Ruler label="Request a quote" />
+    <div class="two request"><div><h2>Request your quote today</h2><p>Precision in every clean</p>
+      <div class="need"><h3>Need any services?</h3><p>Get in touch with us today</p>{site.phones.map((p) => <a href={tel(p)}>{p}</a>)}</div></div><QuoteForm /></div>
+  </section>
+
+  <section class="clip"><video data-src="/tube-cleaning.mp4" poster={poster} muted loop playsinline aria-hidden="true" preload="none"></video>
+    <div class="wrap"><h2>Clean like never before, customized for your needs</h2><p>Forget generic cleaning. We create personalized solutions to tackle your toughest messes, delivering a clean that surpasses your expectations.</p></div></section>
+  <section class="wrap home-videos"><div class="videos-3"><Video id="Hwn_Ff2us7c" width={380} /><Video id="t6OYhVng6Bo" width={380} /><Video id="aj_M60anbzM" width={380} /></div>
+    <a class="btn alt" href="/video/">Explore more videos</a></section>
+
+  <section class="wrap"><Ruler label="Testimonials" />
+    <h2>Our happy customers</h2>
+    <div class="quotes">{testimonials.map((t) => <blockquote><p>{t}</p></blockquote>)}</div>
+    <div class="ask"><div><h2>Have you any questions?</h2><p>Our dedicated support team is here to assist you with any inquiries. Feel free to reach out to us for personalized guidance and expert advice.</p></div><a class="btn light" href="/contact-us/">Contact us</a></div>
+  </section>
+</Base>

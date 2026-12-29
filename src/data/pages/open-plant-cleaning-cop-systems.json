@@ -1,0 +1,511 @@
+{
+  "path": "/open-plant-cleaning-cop-systems/",
+  "title": "Open Plant Cleaning (COP) Systems Manufacturers in India - Technsys",
+  "description": "Find leading manufacturers of Open Plant Cleaning (COP) systems in India. Explore efficient and reliable cleaning solutions designed for food processing, pharmaceutical, and industrial environments.",
+  "kind": "category",
+  "blocks": [
+    {
+      "t": "row",
+      "bg": "#334E98",
+      "cols": [
+        {
+          "w": 100.0,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h1",
+              "text": "Open Plant Cleaning (COP) Systems"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys is a distinguished Manufacturer, Supplier, Exporter, and Importer known for delivering an extensive range of Cleaning and Hygiene Equipment. Among our specialized products, we offer advanced Open Plant Cleaning (COP) Systems, designed to provide efficient and effective cleaning solutions for various industrial environments.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Trolley Mounted Pneumatic Foam Cleaning Machine"
+            },
+            {
+              "t": "html",
+              "html": "<p>A Trolley Mounted Pneumatic Foam Cleaning Machine is a mobile cleaning unit that utilizes compressed air to generate thick, clinging foam for cleaning various surfaces.</p>"
+            },
+            {
+              "t": "button",
+              "text": "View Details",
+              "href": "/trolley-mounted-pneumatic-foam-cleaning-machine/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/C-11.png",
+              "alt": "Trolley Mounted Pneumatic Foam Cleaning Machine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "bg": "#D8E1FF40",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Portable Foaming Machine - Foam NX"
+            },
+            {
+              "t": "html",
+              "html": "<p>The Technsys Foam NX is a portable foaming machine designed for professional applications. It brings you the convenience of a portable design in a high-pressure foaming machine. This versatile tool is perfect for a variety of applications.</p>"
+            },
+            {
+              "t": "button",
+              "text": "View Details",
+              "href": "/portable-foaming-machine-foam-nx/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/OPCS2.png",
+              "alt": "Portable Foaming Machine - Foam NX"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Centralized COP System"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys’ Centralized COP (Clean-Out-of-Place) System is engineered to streamline the cleaning process for disassembled equipment parts across multiple stations. This centralized approach ensures consistent and efficient sanitation, reducing manual labor and enhancing operational hygiene. Ideal for large-scale operations, the system delivers high-performance cleaning while minimizing water and detergent usage, making it both cost-effective and environmentally friendly.</p>"
+            },
+            {
+              "t": "list",
+              "items": [
+                {
+                  "text": "Main Station - Central"
+                },
+                {
+                  "text": "Central Satellite"
+                }
+              ]
+            },
+            {
+              "t": "button",
+              "text": "View Details",
+              "href": "/centralized-cop-system/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/OPCS3-1.png",
+              "alt": "Centralized COP System"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "bg": "#D8E1FF40",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "De-centralized COP System"
+            },
+            {
+              "t": "html",
+              "html": "<p>Technsys’ De-centralized COP (Clean-Out-of-Place) System provides versatile cleaning solutions at various locations within a facility. This system allows individual cleaning stations to operate independently, enhancing flexibility and efficiency in maintaining sanitation standards. Ideal for facilities with multiple processing areas, the de-centralized COP system ensures thorough cleaning without the need for extensive equipment transport.</p>"
+            },
+            {
+              "t": "list",
+              "items": [
+                {
+                  "text": "Main Station - De-central"
+                },
+                {
+                  "text": "De-central Satellite"
+                }
+              ]
+            },
+            {
+              "t": "button",
+              "text": "Read More",
+              "href": "/de-centralized-cop-system/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/OPCS4.png",
+              "alt": "De-centralized COP System"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Auto COP System"
+            },
+            {
+              "t": "html",
+              "html": "<p>The Auto COP (Clean-Out-of-Place) System by Technsys is designed for efficient and automated cleaning of disassembled parts and equipment. This system ensures thorough sanitation by utilizing a combination of high-pressure water jets and detergents, reaching areas that manual cleaning might miss. Ideal for industries such as food processing, pharmaceuticals, and dairy, the Auto COP System enhances operational hygiene standards while reducing labor and downtime.</p>"
+            },
+            {
+              "t": "button",
+              "text": "Read More",
+              "href": "/auto-cop-system/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/07/OPCS5-1.png",
+              "alt": "Auto COP System"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "bg": "#D8E1FF40",
+      "cols": [
+        {
+          "w": 58.3,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "Drum Washer"
+            },
+            {
+              "t": "html",
+              "html": "<p>TechnSys offers industrial drum washers for cleaning various containers. These machines utilize high-pressure water jets and cleaning solutions for a thorough interior and exterior clean, ensuring safe and efficient drum reuse.</p>"
+            },
+            {
+              "t": "button",
+              "text": "Read More",
+              "href": "/drum-washer/"
+            }
+          ]
+        },
+        {
+          "w": 41.7,
+          "items": [
+            {
+              "t": "gallery",
+              "images": [
+                {
+                  "src": "2024/07/OPCS62.png",
+                  "alt": "Drum Washer",
+                  "cap": ""
+                },
+                {
+                  "src": "2024/07/OPCS6.png",
+                  "alt": "Drum Washer",
+                  "cap": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "bg": "#334E98",
+      "cols": [
+        {
+          "w": 100.0,
+          "items": [
+            {
+              "t": "heading",
+              "l": "h2",
+              "text": "COP System Accessories"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 25.0,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/06/cropped-favicon.png",
+              "alt": "Technsys logo"
+            },
+            {
+              "t": "row",
+              "bg": "#FFFFFF",
+              "cols": [
+                {
+                  "w": 100.0,
+                  "items": [
+                    {
+                      "t": "heading",
+                      "l": "h2",
+                      "text": "Hot Water Saving Gun"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "w": 25.0,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/06/cropped-favicon.png",
+              "alt": "Technsys logo"
+            },
+            {
+              "t": "row",
+              "bg": "#FFFFFF",
+              "cols": [
+                {
+                  "w": 100.0,
+                  "items": [
+                    {
+                      "t": "heading",
+                      "l": "h2",
+                      "text": "Rotary Jet Head (RJH)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "w": 25.0,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/06/cropped-favicon.png",
+              "alt": "Technsys logo"
+            },
+            {
+              "t": "row",
+              "bg": "#FFFFFF",
+              "cols": [
+                {
+                  "w": 100.0,
+                  "items": [
+                    {
+                      "t": "heading",
+                      "l": "h2",
+                      "text": "Spray Balls"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "w": 25.0,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/06/cropped-favicon.png",
+              "alt": "Technsys logo"
+            },
+            {
+              "t": "row",
+              "bg": "#FFFFFF",
+              "cols": [
+                {
+                  "w": 100.0,
+                  "items": [
+                    {
+                      "t": "heading",
+                      "l": "h2",
+                      "text": "Nozzles"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "row",
+      "cols": [
+        {
+          "w": 25.0,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/06/cropped-favicon.png",
+              "alt": "Technsys logo"
+            },
+            {
+              "t": "row",
+              "bg": "#FFFFFF",
+              "cols": [
+                {
+                  "w": 100.0,
+                  "items": [
+                    {
+                      "t": "heading",
+                      "l": "h2",
+                      "text": "Lance"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "w": 25.0,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/06/cropped-favicon.png",
+              "alt": "Technsys logo"
+            },
+            {
+              "t": "row",
+              "bg": "#FFFFFF",
+              "cols": [
+                {
+                  "w": 100.0,
+                  "items": [
+                    {
+                      "t": "heading",
+                      "l": "h2",
+                      "text": "Hose Reel"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "w": 25.0,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/06/cropped-favicon.png",
+              "alt": "Technsys logo"
+            },
+            {
+              "t": "row",
+              "bg": "#FFFFFF",
+              "cols": [
+                {
+                  "w": 100.0,
+                  "items": [
+                    {
+                      "t": "heading",
+                      "l": "h2",
+                      "text": "Cop Discharge Hose Pipe"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "w": 25.0,
+          "items": [
+            {
+              "t": "image",
+              "src": "2024/06/cropped-favicon.png",
+              "alt": "Technsys logo"
+            },
+            {
+              "t": "row",
+              "bg": "#FFFFFF",
+              "cols": [
+                {
+                  "w": 100.0,
+                  "items": [
+                    {
+                      "t": "heading",
+                      "l": "h2",
+                      "text": "Steam Water Mixing Battery"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "h1": "Open Plant Cleaning (COP) Systems",
+  "crumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Open Plant Cleaning (COP) Systems"
+    }
+  ]
+}
