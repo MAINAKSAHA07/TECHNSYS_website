@@ -1,7 +1,7 @@
 {
   "path": "/caustic-dosing-system/",
   "title": "Caustic Dosing System Manufacturers in India - Technsys",
-  "description": "A caustic dosing system is designed for the controlled and precise injection of caustic soda (sodium hydroxide) into industrial processes.",
+  "description": "Automatic caustic dosing system in SS 304 for mixing and dosing sodium hydroxide, with agitator motor, water tank and a 1 year warranty.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -99,5 +99,16 @@
     {
       "text": "Caustic Dosing System"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What is a caustic dosing system used for?",
+      "a": "It mixes and doses caustic soda (sodium hydroxide) for pH adjustment, neutralization and cleaning in water treatment, food processing and chemical manufacturing."
+    },
+    {
+      "q": "What is included with the system?",
+      "a": "It comes with an agitator motor and a water tank, and tank capacity can vary. The body is SS 304, installation service is available and the warranty is 1 year."
+    }
+  ],
+  "updated": "2026-12-28"
 }

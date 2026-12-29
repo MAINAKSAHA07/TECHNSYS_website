@@ -1,7 +1,7 @@
 {
   "path": "/centralized-chemical-dosing-system/",
   "title": "Centralized Chemical Dosing System in India - Technsys",
-  "description": "A centralized chemical dosing system is a sophisticated setup that centrally coordinates and regulates the dosing of chemicals across various points within an industrial facility.",
+  "description": "A centralized chemical dosing system from Technsys that controls the dosing of several chemicals at different points in a plant from one place.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -99,5 +99,16 @@
     {
       "text": "Centralized Chemical Dosing System"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What does a centralized chemical dosing system do?",
+      "a": "It controls the dosing of chemicals at several points in a plant from one central place."
+    },
+    {
+      "q": "Can it dose more than one chemical?",
+      "a": "Yes. It is used for dosing multiple chemicals."
+    }
+  ],
+  "updated": "2026-12-28"
 }

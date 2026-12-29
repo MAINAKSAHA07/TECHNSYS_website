@@ -1,7 +1,7 @@
 {
   "path": "/misting-system/",
   "title": "Misting System Manufacturer in India - Technsys",
-  "description": "TechnSys offers misting systems designed for precise environmental control in various industrial and commercial settings. These systems utilize high-pressure pumps and specialized nozzles to generate a fine mist of water or customized solutions.",
+  "description": "Misting systems from Technsys that use high pressure pumps and special nozzles to create a fine mist for industrial and commercial spaces.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -95,5 +95,13 @@
     {
       "text": "Misting System"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "How does a misting system work?",
+      "a": "High pressure pumps push water or a custom solution through special nozzles to make a fine mist."
+    }
+  ],
+  "specsUnconfirmed": true,
+  "updated": "2026-12-28"
 }

@@ -1,7 +1,7 @@
 {
   "path": "/electric-ulv-fogger/",
   "title": "Electric ULV Fogger Manufacturer in India - Technsys",
-  "description": "Technsys offers an Electric ULV Fogger that is ideal for efficient and effective disinfection. This fogger generates ultra-low volume (ULV) droplets, ensuring comprehensive coverage with minimal solution usage.",
+  "description": "Electric ULV cold fogger from Technsys for disinfecting hospitals, offices, factories and public spaces, with droplets of 0.5 to 10 microns.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -99,5 +99,17 @@
     {
       "text": "Electric ULV Fogger"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What does ULV mean?",
+      "a": "ULV stands for ultra low volume. The fogger makes very small droplets, so it covers an area with little solution."
+    },
+    {
+      "q": "Where can I use an electric ULV fogger?",
+      "a": "In hospitals, offices, factories and public spaces, indoors or outdoors."
+    }
+  ],
+  "specsUnconfirmed": true,
+  "updated": "2026-12-28"
 }

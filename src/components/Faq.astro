@@ -1,0 +1,8 @@
+---
+import Ruler from './Ruler.astro';
+import type { Faq } from '../lib/pages';
+interface Props { items: Faq[] }
+---
+<section class="wrap faq" id="questions"><Ruler label="Questions" />
+  <div class="two"><h2>Common questions</h2><div>{Astro.props.items.map((f) => <div class="qa"><h3>{f.q}</h3><p>{f.a}</p></div>)}</div></div>
+</section>

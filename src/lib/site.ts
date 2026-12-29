@@ -7,13 +7,13 @@ export const LIVE = process.env.SITE_LIVE === 'true';
 export const site = {
   name: 'Technsys (Engineering Products)',
   email: 'sales@technsys.com',
-  phones: ['+91 8767077585', '+91 9833151533'],
+  phones: ['+91 98331 51533'],
   addressShort: 'G6/111 Bhiwandi - 421302 Maharashtra',
   addressFooter: 'G6/111, Bhumi World, Pimplas Village, Bhiwandi',
   address: 'G6/111, Bhumi world industrial park, Pimplas, Bhiwandi, Maharashtra 421302',
   map: 'https://maps.app.goo.gl/JvUVVmnmixPmNRZa9',
   directions: 'https://maps.app.goo.gl/eHaZZVefQZRYm6ei6',
-  whatsapp: 'https://api.whatsapp.com/send?phone=918767077585&text=Hi',
+  whatsapp: 'https://api.whatsapp.com/send?phone=919833151533&text=Hi',
   analyticsId: 'G-M09YTE9Y5P',
   since: 2015,
 };
@@ -55,6 +55,7 @@ export const products: Link[] = [
     { text: 'Trolley Mounted Pneumatic Foam Cleaning Machine', href: '/trolley-mounted-pneumatic-foam-cleaning-machine/' },
     { text: 'Portable Foaming Machine – Foam NX', href: '/portable-foaming-machine-foam-nx/' },
     { text: 'Centralized COP System', href: '/centralized-cop-system/' },
+    { text: 'De-centralized COP System', href: '/de-centralized-cop-system/' },
     { text: 'Auto COP System', href: '/auto-cop-system/' },
     { text: 'Drum Washer', href: '/drum-washer/' },
   ] },

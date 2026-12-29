@@ -1,7 +1,7 @@
 {
   "path": "/trolley-mounted-fixed-cip-skid-system-manufacturer/",
   "title": "Trolley Mounted/Fixed CIP Skid & System Manufacturer in India",
-  "description": "Explore premium trolley mounted or fixed CIP skid and system manufacturers in India. Perfect for businesses seeking reliable hygiene solutions.",
+  "description": "Trolley mounted and fixed CIP skid systems made in India by Technsys. Compare mobile and permanent cleaning in place for your plant.",
   "kind": "india",
   "blocks": [
     {
@@ -56,5 +56,10 @@
     {
       "text": "Trolley Mounted/Fixed CIP Skid & System"
     }
-  ]
+  ],
+  "products": [
+    "/trolley-mounted-cip-station/",
+    "/fixed-cip-station-skid/"
+  ],
+  "updated": "2024-08-24"
 }

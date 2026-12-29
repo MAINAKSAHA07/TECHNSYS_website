@@ -1,7 +1,7 @@
 {
   "path": "/drum-washer/",
   "title": "Drum Washer Manufacturers in India - Technsys",
-  "description": "TechnSys offers industrial drum washer for cleaning various containers. These machines utilize high-pressure water jets and cleaning solutions for a thorough interior and exterior clean, ensuring safe and efficient drum reuse.",
+  "description": "Custom made SS 304 drum washers that clean the inside and outside of drums, barrels, IBCs and cans. PLC control with 10 programmable cycles.",
   "kind": "product",
   "blocks": [
     {
@@ -58,7 +58,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -109,5 +109,20 @@
     {
       "text": "Drum Washer"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What containers can the drum washer clean?",
+      "a": "Drums, barrels, IBCs and cans, with open or closed mouths. Each washer is custom made."
+    },
+    {
+      "q": "How long does it take to wash a drum?",
+      "a": "Containers that held oil, solvent, fuel, ink, food paste or chemicals can be washed in as little as 30 seconds. The PLC can hold 10 cycles for different soiling levels."
+    },
+    {
+      "q": "Is loading automatic?",
+      "a": "No. Containers are loaded and unloaded by hand. Heating of the cleaning solution and drying are available as options."
+    }
+  ],
+  "updated": "2026-12-28"
 }

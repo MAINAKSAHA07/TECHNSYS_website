@@ -1,7 +1,7 @@
 {
   "path": "/de-centralized-cop-system/",
-  "title": "De-centralized COP System - Technsys (Engineering Products)",
-  "description": "Home Open Plant Cleaning (COP) Systems De-centralized COP System De-centralized COP System Technsys' De-centralized COP (Clean-Out-of-Place) System provides versatile cleaning solutions at various locations within a facility. This system allows individual cleaning stations to operate independently, enhancing flexibility and efficiency in maintaining sanitation standards. Ideal for facilities with multiple processing areas, the de-centralized COP system",
+  "title": "De-centralized COP System Manufacturer in India - Technsys",
+  "description": "A de-centralized COP satellite in SS 316 for rinsing, foaming and spraying detergents, disinfectants and de-scalers at separate points in a plant.",
   "kind": "product",
   "blocks": [
     {
@@ -59,7 +59,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -110,5 +110,16 @@
     {
       "text": "De-centralized COP System"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What is a de-centralized COP satellite?",
+      "a": "It is a cleaning station that works on its own at one point in the plant. It can rinse, foam and spray detergents, disinfectants and de-scalers."
+    },
+    {
+      "q": "What is it made of?",
+      "a": "SS 316 stainless steel."
+    }
+  ],
+  "updated": "2026-12-28"
 }

@@ -1,7 +1,7 @@
 {
   "path": "/chemical-dosing-pumps/",
   "title": "Chemical Dosing Pumps Manufacturers in India",
-  "description": "Chemical dosing pumps are precision devices used to accurately inject chemicals into a system or process at a controlled rate.",
+  "description": "Chemical dosing pumps from Technsys that inject chemicals at a controlled rate for water treatment, agriculture and manufacturing. 1 year warranty.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -99,5 +99,20 @@
     {
       "text": "Chemical Dosing Pumps"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What does a chemical dosing pump do?",
+      "a": "It injects chemical into a system or process at an accurate, controlled rate."
+    },
+    {
+      "q": "Which types of dosing pump are there?",
+      "a": "The main types are diaphragm, peristaltic and piston pumps. The right one depends on the chemical, the flow rate and the accuracy you need."
+    },
+    {
+      "q": "What warranty do the pumps have?",
+      "a": "1 year. The minimum order is 1 unit."
+    }
+  ],
+  "updated": "2026-12-28"
 }

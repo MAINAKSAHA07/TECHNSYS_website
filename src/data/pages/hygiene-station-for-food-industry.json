@@ -77,5 +77,10 @@
       "t": "html",
       "html": "<p>In the food industry, hygiene is non-negotiable. With the growing demand for food safety and cleanliness, businesses must equip themselves with the best tools available to maintain a contamination-free environment. Technsys stands out as a trusted partner, offering a wide array of cleaning and hygiene equipment, <strong>Hygiene Station for Food Industry</strong>, accessories, chemical dosing systems, and spraying systems. With their innovative solutions, Technsys helps food businesses meet industry regulations, improve operational efficiency, and ensure the safety of their products. Investing in top-tier hygiene equipment from Technsys is not just a smart choice; it’s a crucial step toward safeguarding public health and maintaining the reputation of your food business.</p>"
     }
-  ]
+  ],
+  "products": [
+    "/hygiene-station/",
+    "/personnel-hygiene-equipment/"
+  ],
+  "updated": "2025-05-20"
 }

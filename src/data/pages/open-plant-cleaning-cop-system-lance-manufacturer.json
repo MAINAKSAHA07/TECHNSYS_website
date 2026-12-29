@@ -1,7 +1,7 @@
 {
   "path": "/open-plant-cleaning-cop-system-lance-manufacturer/",
   "title": "Open Plant Cleaning COP System, Lance Manufacturer in India",
-  "description": "Find leading Open Plant Cleaning COP System, Lance Manufacturer in India. Enhance workplace safety with reliable, high-quality solutions.",
+  "description": "Open plant cleaning COP systems and lances made in India by Technsys for food processing, pharmaceutical and chemical plants.",
   "kind": "india",
   "blocks": [
     {
@@ -56,5 +56,10 @@
     {
       "text": "Open Plant Cleaning COP System, Lance Manufacturer"
     }
-  ]
+  ],
+  "products": [
+    "/open-plant-cleaning-cop-systems/",
+    "/auto-cop-system/"
+  ],
+  "updated": "2024-08-24"
 }

@@ -1,7 +1,7 @@
 {
   "path": "/trolley-mounted-pneumatic-foam-cleaning-machine/",
   "title": "Trolley Mounted Pneumatic Foam Cleaning Machine - Technsys",
-  "description": "A Trolley Mounted Pneumatic Foam Cleaning Machine is a mobile cleaning unit that utilizes compressed air to generate thick, clinging foam for cleaning various surfaces.",
+  "description": "Mobile foam cleaning machine that uses compressed air to make thick, clinging foam. 80 litre container, stainless steel trolley, 10 m hose and lance.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -99,5 +99,16 @@
     {
       "text": "Trolley Mounted Pneumatic Foam Cleaning Machine"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What does the machine need to make foam?",
+      "a": "Water at 3 to 4 bar, foaming detergent and compressed air."
+    },
+    {
+      "q": "What comes with the trolley version?",
+      "a": "An 80 litre foam solution container, a control unit, a stainless steel trolley, and a 10 m hose with lance."
+    }
+  ],
+  "updated": "2026-12-28"
 }

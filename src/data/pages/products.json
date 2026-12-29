@@ -1,7 +1,7 @@
 {
   "path": "/products/",
-  "title": "Delivering Excellence in Cleaning and Hygiene Equipment",
-  "description": "Technsys is a distinguished Manufacturer, Supplier, Exporter, and Importer, renowned for offering a wide range of Cleaning and Hygiene Equipment. We provide Personnel Hygiene Equipment, Cleaning in Place (CIP), Open Plant Cleaning (COP), High Pressure Washer, Fogging System, and Chemical Dosing.",
+  "title": "Cleaning and Hygiene Equipment Products | Technsys",
+  "description": "See all Technsys cleaning and hygiene equipment: hygiene stations, CIP and COP systems, high pressure washers, fogging systems and chemical dosing.",
   "kind": "category",
   "blocks": [
     {
@@ -237,5 +237,6 @@
     {
       "text": "Products List"
     }
-  ]
+  ],
+  "updated": "2026-12-28"
 }

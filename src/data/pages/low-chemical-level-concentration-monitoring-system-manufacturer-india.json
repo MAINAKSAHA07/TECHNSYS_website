@@ -1,7 +1,7 @@
 {
   "path": "/low-chemical-level-concentration-monitoring-system-manufacturer-india/",
-  "title": "Low Chemical Level, Concentration Monitoring System Manufacturer in India",
-  "description": "Discover leading manufacturers of low chemical level and concentration monitoring systems in India. Explore advanced solutions for precise monitoring and control of chemical concentrations in industrial processes.",
+  "title": "Chemical Level and Concentration Monitoring Systems in India",
+  "description": "Low chemical level and concentration monitoring systems from Technsys in India, for safer and more accurate chemical dosing in industry.",
   "kind": "india",
   "blocks": [
     {
@@ -36,5 +36,9 @@
     {
       "text": "Low Chemical Level, Concentration Monitoring System"
     }
-  ]
+  ],
+  "products": [
+    "/chemical-dosing-systems/"
+  ],
+  "updated": "2024-08-26"
 }

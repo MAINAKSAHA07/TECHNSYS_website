@@ -1,7 +1,7 @@
 {
   "path": "/centralized-fogging-fumigation-system-manufacturer-india/",
   "title": "Centralized Fogging & Fumigation System Manufacturer in India",
-  "description": "Find leading manufacturers of centralized fogging and fumigation systems in India. Explore advanced, reliable solutions for comprehensive pest control and sanitization in industrial and commercial environments.",
+  "description": "Technsys makes centralized fogging and fumigation systems in India for manufacturing, healthcare and agriculture sites. See how they work.",
   "kind": "india",
   "blocks": [
     {
@@ -56,5 +56,9 @@
     {
       "text": "Centralized Fogging & Fumigation System"
     }
-  ]
+  ],
+  "products": [
+    "/centralized-fogging-system/"
+  ],
+  "updated": "2024-08-26"
 }

@@ -1,7 +1,7 @@
 {
   "path": "/trolley-mounted-pneumatic-fogging-machine/",
   "title": "Trolley Mounted Pneumatic Fogging Machine - Technsys",
-  "description": "Technsys offers a Trolley Mounted Pneumatic Fogging Machine designed for efficient and effective disinfection. This portable system allows for easy maneuverability, ensuring thorough coverage in various areas.",
+  "description": "TP-17 four way pneumatic fogger on a stainless steel stand. Runs on compressed air, with adjustable nozzles and room for a 25 litre canister.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -99,5 +99,16 @@
     {
       "text": "Trolley Mounted Pneumatic Fogging Machine"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What powers the TP-17 fogger?",
+      "a": "Compressed air. It works with most compressed air supplies in food and beverage factories."
+    },
+    {
+      "q": "Can I adjust the nozzles?",
+      "a": "Yes. Each of the four nozzles can be set for high or low air flow, and the stand height is adjustable."
+    }
+  ],
+  "updated": "2026-12-28"
 }

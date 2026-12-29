@@ -1,7 +1,7 @@
 {
   "path": "/chemical-dosing-tanks/",
   "title": "Chemical Dosing Tanks Manufacturers in India - Technsys",
-  "description": "Chemical dosing tanks are containers specifically designed for storing and dispensing chemicals used in various industrial processes.",
+  "description": "Cylindrical LLDPE chemical dosing tanks in 60 and 100 litres with level graduations and mounts for a dosing pump, agitator and suction lance.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -99,5 +99,20 @@
     {
       "text": "Chemical Dosing Tanks"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What sizes do the dosing tanks come in?",
+      "a": "60 and 100 litres, with a 5 mm wall."
+    },
+    {
+      "q": "What can be mounted on the tank?",
+      "a": "The tank has provision for a dosing pump, an agitator motor, a drain point and a suction lance or low level switch."
+    },
+    {
+      "q": "How do I check the chemical level?",
+      "a": "The tank is translucent and marked with graduations, so you can see the level from outside."
+    }
+  ],
+  "updated": "2026-12-28"
 }

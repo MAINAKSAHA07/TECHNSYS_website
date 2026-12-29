@@ -1,7 +1,7 @@
 {
   "path": "/cleaning-hygiene-disinfection-sanitization-system-manufacturer-india/",
-  "title": "Cleaning, Hygiene, Disinfection & Sanitization System Manufacturer in India",
-  "description": "Find the cleaning, hygiene, disinfection, and sanitation system manufacturer in India. High-quality solutions designed specifically for industrial and commercial purposes.",
+  "title": "Cleaning, Hygiene and Disinfection System Manufacturer in India",
+  "description": "Technsys makes cleaning, hygiene, disinfection and sanitization systems in India for industrial and commercial sites. See the range.",
   "kind": "india",
   "blocks": [
     {
@@ -61,5 +61,9 @@
     {
       "text": "Cleaning, Hygiene, Disinfection & Sanitization System"
     }
-  ]
+  ],
+  "products": [
+    "/products/"
+  ],
+  "updated": "2024-08-23"
 }

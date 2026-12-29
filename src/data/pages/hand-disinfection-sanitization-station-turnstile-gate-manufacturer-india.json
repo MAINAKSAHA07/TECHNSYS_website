@@ -1,7 +1,7 @@
 {
   "path": "/hand-disinfection-sanitization-station-turnstile-gate-manufacturer-india/",
-  "title": "Hand Disinfection, Sanitization Station, Turnstile Gate Manufacturer in India",
-  "description": "Hand Disinfection, Sanitization Station, Turnstile Gate Manufacturer in India. Find high-quality, reliable solutions for maintaining hygiene and controlling access in various settings.",
+  "title": "Hand Disinfection Station and Turnstile Gate Manufacturer India",
+  "description": "Hand disinfection stations, sanitization stations and turnstile gates made in India by Technsys for hygienic, controlled access.",
   "kind": "india",
   "blocks": [
     {
@@ -61,5 +61,10 @@
     {
       "text": "Hand Disinfection, Sanitization Station, Turnstile Gate"
     }
-  ]
+  ],
+  "products": [
+    "/hand-disinfection-station-with-turnstile/",
+    "/turnstile/"
+  ],
+  "updated": "2024-08-26"
 }

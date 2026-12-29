@@ -1,7 +1,7 @@
 {
   "path": "/fogging-system-fogger-cold-ulv-machine-manufacturer/",
   "title": "Fogging system, Fogger, Cold ULV Machine Manufacturer in India",
-  "description": "Discover the best fogging system, fogger, and cold ULV machine manufacturer in India. Find trusted manufacturers offering efficient solutions for pest control, disinfection, and sanitization across various industries.",
+  "description": "Fogging systems, foggers and cold ULV machines made in India by Technsys for disinfection, pest control and odour management.",
   "kind": "india",
   "blocks": [
     {
@@ -56,5 +56,10 @@
     {
       "text": "Fogging system, Fogger, Cold ULV Machine Manufacturer"
     }
-  ]
+  ],
+  "products": [
+    "/electric-ulv-fogger/",
+    "/fogging-system/"
+  ],
+  "updated": "2024-08-24"
 }

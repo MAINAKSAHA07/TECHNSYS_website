@@ -1,7 +1,7 @@
 {
   "path": "/centralized-fogging-system/",
   "title": "Centralized Fogging System Manufacturer in India - Technsys",
-  "description": "Technsys provides a Centralized Fogging System designed for large-scale disinfection needs. This system integrates into existing infrastructure to deliver consistent and effective fogging across extensive areas.",
+  "description": "Centralized fogging system that feeds disinfectant and compressed air to nozzles in each room, creating a fine fog of 10 to 50 micron droplets.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -99,5 +99,20 @@
     {
       "text": "Centralized Fogging System"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "How does a centralized fogging system work?",
+      "a": "Diluted chemical and compressed air are piped to atomizing nozzles in each room, where they create a fine fog."
+    },
+    {
+      "q": "How large are the droplets?",
+      "a": "About 10 to 50 microns, depending on air pressure and flow rate."
+    },
+    {
+      "q": "Where is it used?",
+      "a": "In food and beverage plants, pharmaceutical plants, dairies, hospitals and R&D labs, for air sanitization, humidification, deodorization and fumigation."
+    }
+  ],
+  "updated": "2026-12-28"
 }

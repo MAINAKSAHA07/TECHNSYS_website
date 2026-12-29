@@ -86,5 +86,10 @@
       "t": "html",
       "html": "<p>Technsys hand sanitation stations are an essential part of maintaining a clean, safe, and hygienic environment in any industry. By offering touchless, durable, customizable, and efficient hand sanitation solutions, Technsys helps businesses promote hygiene, improve safety, and comply with health regulations. Whether you’re in the food industry, healthcare, manufacturing, or hospitality, investing in Technsys hand sanitation stations ensures that you’re taking proactive steps to protect employees, customers, and visitors. Technsys provides businesses with the tools they need to foster a hygienic environment, ultimately enhancing operational efficiency and safety across all industries.</p>"
     }
-  ]
+  ],
+  "products": [
+    "/hand-disinfection-station/",
+    "/hand-disinfection-station-with-turnstile/"
+  ],
+  "updated": "2025-05-23"
 }

@@ -1,7 +1,7 @@
 {
   "path": "/chemical-dosing-pumps-lldpe-tanks-skid-manufacturer-india/",
   "title": "Chemical Dosing pumps, LLDPE Tanks, Skid Manufacturer in India",
-  "description": "Chemical dosing pumps, LLDPE tanks, and skid manufacturers in India. Our high-quality solutions cater to various industrial needs, ensuring durability and efficiency. Contact us now.",
+  "description": "Chemical dosing pumps, LLDPE tanks and dosing skids made in India by Technsys for water treatment, chemical processing and industrial plants.",
   "kind": "india",
   "blocks": [
     {
@@ -61,5 +61,9 @@
     {
       "text": "Chemical Dosing pumps, LLDPE Tanks, Skid"
     }
-  ]
+  ],
+  "products": [
+    "/chemical-dosing-systems/"
+  ],
+  "updated": "2024-08-23"
 }

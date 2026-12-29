@@ -1,7 +1,7 @@
 {
   "path": "/hygiene-station/",
   "title": "Hygiene Station Manufacturers in India - Technsys",
-  "description": "Technsys presents the Hygiene Station, a robust and efficient solution designed to maintain the highest standards of cleanliness in various industries. Enhance cleanliness and safety in industrial, commercial, and healthcare settings.",
+  "description": "Hygiene station with hand wash and dryer, sole disinfection, hand disinfection and a turnstile that opens only when every step is complete. SS 304.",
   "kind": "product",
   "blocks": [
     {
@@ -58,7 +58,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -113,5 +113,20 @@
     {
       "text": "Hygiene Station"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What steps does a person go through in the hygiene station?",
+      "a": "Automatic soap and hand wash with a dryer, then sole disinfection and a drying mat, then automatic hand disinfection. The turnstile opens at the end."
+    },
+    {
+      "q": "What happens if someone skips a step?",
+      "a": "The turnstile stays locked and the person has to repeat all the steps."
+    },
+    {
+      "q": "How much space and power does it need?",
+      "a": "It measures 2000 x 800 x 1500 mm (length, width, height) and weighs about 250 kg. It needs up to 1 kW at 230 V AC, and water at a minimum of 2 to 3 bar."
+    }
+  ],
+  "updated": "2026-12-28"
 }

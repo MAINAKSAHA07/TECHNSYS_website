@@ -1,7 +1,7 @@
 {
   "path": "/fixed-cip-station-skid/",
   "title": "Fixed CIP Station Skid Manufacturers in India - Technsys",
-  "description": "Technsys offers Fixed CIP (Cleaning in Place) Station Skids that provide a permanent, high-efficiency solution for maintaining hygiene and sanitation in various industrial processes.",
+  "description": "Fixed CIP station skids with PLC and 10 inch touch screen control for cleaning tanks, fermenters, piping and heat exchangers without disassembly.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -126,5 +126,20 @@
     {
       "text": "Fixed CIP Station Skid"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What can a fixed CIP station clean?",
+      "a": "Fermenters, vessels, storage tanks, bioreactors, mixers, silos, process piping, heat exchangers, boilers and pasteurizers."
+    },
+    {
+      "q": "Which cleaning values does the system control?",
+      "a": "The PLC monitors contact time, supply and return temperature, chemical conductivity, flow rate, pressure and tank levels."
+    },
+    {
+      "q": "What do you need to know to design a CIP system?",
+      "a": "The type, size and location of the equipment, the water and chemicals needed, soiling levels, pump requirements, spray ball or nozzle type, washing sequence, automation level and heating arrangement."
+    }
+  ],
+  "updated": "2026-12-28"
 }

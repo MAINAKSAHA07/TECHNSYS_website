@@ -1,7 +1,7 @@
 {
   "path": "/high-pressure-jet-washer-machine-spares-manufacturer/",
   "title": "High Pressure Jet/Washer Machine & Spares Manufacturer in India",
-  "description": "Find leading high pressure jet/washer machine and spares manufacturers in India. Explore trusted suppliers offering durable and efficient cleaning equipment and replacement parts.",
+  "description": "High pressure jet washers and spares from Technsys in India for cleaning heavy machinery, production lines and industrial equipment.",
   "kind": "india",
   "blocks": [
     {
@@ -56,5 +56,10 @@
     {
       "text": "High Pressure Jet/Washer Machine & Spares Manufacturer"
     }
-  ]
+  ],
+  "products": [
+    "/high-pressure-jet-washer/",
+    "/high-pressure-washer/"
+  ],
+  "updated": "2024-08-24"
 }

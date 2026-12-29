@@ -1,7 +1,7 @@
 {
   "path": "/turnstile/",
   "title": "Turnstile Manufacturers in India - Secure Access Control",
-  "description": "Technsys offers advanced turnstile systems designed to ensure secure and efficient access control in various environments. Explore a wide range of turnstiles designed.",
+  "description": "Turnstiles from Technsys for secure, controlled entry to production areas and other sites. Also available with hand disinfection or shoe cleaning.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -72,5 +72,12 @@
     {
       "text": "Turnstile"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "Can a turnstile be linked to hand or shoe cleaning?",
+      "a": "Yes. Technsys makes a hand disinfection station with turnstile, a shoe cleaning machine with turnstile, and a hygiene station that combines all of these."
+    }
+  ],
+  "updated": "2026-12-28"
 }

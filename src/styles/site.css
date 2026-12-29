@@ -153,3 +153,7 @@ iframe.skiptranslate,.skiptranslate>iframe,body>.skiptranslate,#goog-gt-tt { dis
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto } *,*::before,*::after { animation:none !important; transition-property:opacity,background-color,visibility !important } @view-transition { navigation:none } }
 @media (prefers-reduced-transparency:reduce),(prefers-contrast:more) { .header,.dock { background:#fff; backdrop-filter:none;} .video-play { background:var(--dark); backdrop-filter:none } }
 @media (prefers-contrast:more) { :root { --line:#141a2280; --text:#141a22; --muted:#2c3440; --edge:#141a22 } }
+/* Questions and related pages */
+.faq .two { align-items:start } .qa { padding:1.25rem 0; border-bottom:1px solid var(--line) } .qa:first-child { padding-top:0 } .qa:last-child { border-bottom:0 } .qa h3 { font-size:1.125rem; margin:0 0 .5rem } .qa p { margin:0; max-width:42rem }
+.links h2 { font-size:1.5rem } .flow .links>div { grid-template-columns:repeat(auto-fill,minmax(13rem,1fr)) } .with-side .links { width:auto; margin-inline:0 }
+.links ul { list-style:none; padding:0; margin:0; border-top:1px solid var(--line) } .links li { border-bottom:1px solid var(--line) } .links li a { display:block; padding:.875rem 0; color:var(--ink) } .links li a:hover { color:var(--blue) }

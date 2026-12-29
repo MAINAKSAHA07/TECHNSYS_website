@@ -1,7 +1,7 @@
 {
   "path": "/portable-mobile-trolley-mounted-foam-cleaning-machine-tf-40-india/",
-  "title": "Portable Mobile Trolley Mounted Foam Cleaning Machine TF-40 in India",
-  "description": "Explore the Portable Mobile Trolley Mounted Foam Cleaning Machine TF-40 in India. efficient foam cleaning solutions ideal for industrial and commercial cleaning applications.",
+  "title": "TF-40 Trolley Mounted Foam Cleaning Machine in India",
+  "description": "The TF-40 is a mobile, trolley mounted foam cleaning machine from Technsys for factories, large facilities and commercial spaces in India.",
   "kind": "india",
   "blocks": [
     {
@@ -56,5 +56,10 @@
     {
       "text": "Portable Mobile Trolley Mounted Foam Cleaning Machine TF-40"
     }
-  ]
+  ],
+  "products": [
+    "/trolley-mounted-pneumatic-foam-cleaning-machine/",
+    "/portable-foaming-machine-foam-nx/"
+  ],
+  "updated": "2024-08-26"
 }

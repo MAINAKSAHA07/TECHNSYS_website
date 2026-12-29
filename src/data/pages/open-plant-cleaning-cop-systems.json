@@ -1,7 +1,7 @@
 {
   "path": "/open-plant-cleaning-cop-systems/",
-  "title": "Open Plant Cleaning (COP) Systems Manufacturers in India - Technsys",
-  "description": "Find leading manufacturers of Open Plant Cleaning (COP) systems in India. Explore efficient and reliable cleaning solutions designed for food processing, pharmaceutical, and industrial environments.",
+  "title": "Open Plant Cleaning (COP) Systems Manufacturer - Technsys",
+  "description": "COP systems from Technsys: trolley and portable foam machines, centralized and automatic COP, and drum washers for food, dairy and pharma plants.",
   "kind": "category",
   "blocks": [
     {
@@ -507,5 +507,20 @@
     {
       "text": "Open Plant Cleaning (COP) Systems"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What is a COP system?",
+      "a": "A COP system cleans plant equipment, parts and surfaces that are not cleaned in place. The Technsys range includes foam cleaning machines, centralized and automatic COP systems, and drum washers."
+    },
+    {
+      "q": "How does foam cleaning work?",
+      "a": "A foam machine mixes water, foaming detergent and compressed air into a thick foam that clings to the surface. The surface is rinsed, foamed and then rinsed again."
+    },
+    {
+      "q": "Which equipment can an automatic COP system clean?",
+      "a": "The Auto COP System suits moving parts such as fillers, star wheels, cappers, bottle washers, pasteurizers and conveyor chains. Parts that do not move are cleaned by hand with the hose reel."
+    }
+  ],
+  "updated": "2026-12-28"
 }

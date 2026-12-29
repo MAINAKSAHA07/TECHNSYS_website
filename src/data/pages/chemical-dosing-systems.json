@@ -1,7 +1,7 @@
 {
   "path": "/chemical-dosing-systems/",
   "title": "Chemical Dosing Systems Manufacturers in India - Technsys",
-  "description": "Find leading chemical dosing systems manufacturers in India. Explore high-precision dosing solutions for industrial, water treatment, and chemical processing applications, ensuring accurate and efficient operations.",
+  "description": "Chemical dosing skids, centralized dosing, caustic dosing, dosing tanks, dosing pumps and online dilutors from Technsys for accurate chemical dosing.",
   "kind": "category",
   "blocks": [
     {
@@ -241,5 +241,20 @@
     {
       "text": "Chemical Dosing Systems"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What is a chemical dosing system?",
+      "a": "A chemical dosing system adds a measured amount of chemical to a process at a controlled rate. It can combine a dosing pump, a tank, an agitator and controls, often on one skid."
+    },
+    {
+      "q": "Which dosing equipment does Technsys make?",
+      "a": "Technsys offers dosing skids, centralized dosing systems, caustic dosing systems, dosing tanks, online dilutors and dosing pumps."
+    },
+    {
+      "q": "What sizes are the dosing tanks?",
+      "a": "The chemical dosing tanks come in 60 and 100 litres."
+    }
+  ],
+  "updated": "2026-12-28"
 }

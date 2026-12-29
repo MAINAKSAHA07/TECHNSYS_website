@@ -2,7 +2,7 @@
 interface Props { items: { text: string; href?: string }[] }
 const { items } = Astro.props;
 const site = Astro.site!;
-const ld = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map((i, n) => ({
+const ld = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', '@id': new URL(Astro.url.pathname, site).href + '#breadcrumb', itemListElement: items.map((i, n) => ({
   '@type': 'ListItem', position: n + 1, name: i.text, item: new URL(i.href ?? Astro.url.pathname, site).href })) };
 ---
 <nav class="crumbs" aria-label="Breadcrumb"><ol>

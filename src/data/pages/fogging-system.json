@@ -1,7 +1,7 @@
 {
   "path": "/fogging-system/",
   "title": "Fogging System Manufacturers in India - Technsys",
-  "description": "Leading fogging system manufacturers in India offering high-quality and efficient disinfection solutions. Explore reliable suppliers providing advanced fogging equipment for industrial, commercial, and residential applications.",
+  "description": "Fogging systems from Technsys: trolley mounted pneumatic foggers, centralized fogging, electric ULV foggers, a rotary table and misting systems.",
   "kind": "category",
   "blocks": [
     {
@@ -206,5 +206,20 @@
     {
       "text": "Fogging System"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What is a fogging system used for?",
+      "a": "A fogging system spreads disinfectant as a fine mist to treat the air and surfaces of a room. It is used in food and beverage plants, pharmaceutical plants, dairies, hospitals and laboratories."
+    },
+    {
+      "q": "What is the difference between a portable and a centralized fogger?",
+      "a": "A portable fogger is moved from room to room. A centralized system pipes disinfectant and compressed air to nozzles fixed in each room."
+    },
+    {
+      "q": "How fine is the fog?",
+      "a": "The centralized system makes droplets of about 10 to 50 microns, depending on air pressure and flow. The TU-17 cold fogger handles particles of 0.5 to 10 microns."
+    }
+  ],
+  "updated": "2026-12-28"
 }

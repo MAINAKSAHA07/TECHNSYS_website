@@ -1,7 +1,7 @@
 {
   "path": "/shoe-cleaning-machine/",
   "title": "Shoe Cleaning Machine Manufacturers in India - Technsys",
-  "description": "Technsys presents the Shoe Cleaning Machine, an innovative solution designed to maintain cleanliness and hygiene standards in various facilities. Advanced, efficient solutions for industrial and commercial footwear cleaning.",
+  "description": "Shoe cleaning machines from Technsys that clean and sanitize footwear before people enter food plants, hospitals and cleanrooms. Ask for a quote.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -72,5 +72,16 @@
     {
       "text": "Shoe Cleaning Machine"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "Where are shoe cleaning machines used?",
+      "a": "In food processing plants, hospitals and cleanrooms, to stop footwear from carrying contaminants inside."
+    },
+    {
+      "q": "Is there a version with access control?",
+      "a": "Yes. The Shoe Cleaning Machine With Turnstile adds a turnstile."
+    }
+  ],
+  "updated": "2026-12-28"
 }

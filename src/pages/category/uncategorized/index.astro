@@ -4,7 +4,7 @@ import Sidebar from '../../../components/Sidebar.astro';
 import Img from '../../../components/Img.astro';
 import { posts, firstImage, plainText } from '../../../lib/pages';
 ---
-<Base title="Articles - Technsys (Engineering Products)" description="Guides from Technsys on hygiene stations, foam cleaning, CIP and COP systems, chemical dosing and tank cleaning.">
+<Base title="Articles - Technsys (Engineering Products)" description="Guides from Technsys on hygiene stations, foam cleaning, CIP and COP systems, chemical dosing and tank cleaning." type="CollectionPage">
   <div class="wrap with-side"><div><h1>Articles</h1>
     {posts.map((p) => { const i = firstImage(p.blocks); return <article class="teaser">{i && <Img src={i.src} alt="" width={220} />}<div><h2><a href={p.path}>{p.h1}</a></h2><p>{plainText(p.blocks).slice(p.h1.length).split(' ').slice(0, 32).join(' ')}…</p></div></article>; })}
   </div><Sidebar /></div>

@@ -1,10 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
+import { videoSchema } from '../lib/schema';
 import Video from '../components/Video.astro';
 const ids = ['Hwn_Ff2us7c', 'ydhUtcrDNIY', '5MH1F9HHhkg', '5wbsE4dzldk', 'eLvqJALYfuQ', 't6OYhVng6Bo', 'aj_M60anbzM', '6SxDq01evhg'];
 ---
-<Base title="Video - Technsys (Engineering Products)" description="Technsys excels as a premier manufacturer, supplier, exporter, and importer of Cleaning and Hygiene Equipment, Chemical Dosing Systems, and more.">
+<Base title="Product Videos: Foam Cleaning, Fogging and Dosing | Technsys" description="Watch Technsys machines at work: foam cleaning, centralized fogging, de-centralized satellites and disinfectant dosing systems for food and pharma plants." type="CollectionPage" updated="2026-12-28" schema={ids.map(videoSchema)}>
   <PageHero title="Our Videos" crumbs={[{ text: 'Home', href: '/' }, { text: 'Our Videos' }]} />
   <section class="wrap videos-3">{ids.map((id) => <Video id={id} width={380} />)}</section>
 </Base>

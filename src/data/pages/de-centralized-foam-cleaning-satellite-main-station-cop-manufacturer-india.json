@@ -1,7 +1,7 @@
 {
   "path": "/de-centralized-foam-cleaning-satellite-main-station-cop-manufacturer-india/",
-  "title": "De-Centralized Foam Cleaning Satellite Main Station COP Manufacturer in India",
-  "description": "De-Centralized Foam Cleaning Satellite Main Station COP Manufacturer in India. Explore advanced, efficient solutions for industrial and commercial cleaning systems designed for comprehensive coverage and ease of use.",
+  "title": "De-centralized Foam Cleaning Satellite Manufacturer in India",
+  "description": "De-centralized foam cleaning satellites and main stations made in India by Technsys, for rinsing, foaming and disinfecting at several points.",
   "kind": "india",
   "blocks": [
     {
@@ -56,5 +56,9 @@
     {
       "text": "De-Centralized Foam Cleaning Satellite Main Station COP"
     }
-  ]
+  ],
+  "products": [
+    "/de-centralized-cop-system/"
+  ],
+  "updated": "2024-08-26"
 }

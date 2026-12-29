@@ -1,7 +1,7 @@
 {
   "path": "/proportionate-online-dilutor/",
   "title": "Proportionate Online Dilutor Manufacturers in India",
-  "description": "A proportionate online dilutor is a device used to dilute a concentrated solution with a solvent or diluent in a controlled and proportional manner.",
+  "description": "A proportionate online dilutor from Technsys that mixes concentrate and water at a steady, controlled ratio. Stainless steel, 1 year warranty.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -99,5 +99,16 @@
     {
       "text": "Proportionate Online Dilutor"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What does an online dilutor do?",
+      "a": "It mixes a concentrated solution with water or another diluent at a controlled, proportional ratio."
+    },
+    {
+      "q": "What is the minimum order?",
+      "a": "1 unit. The warranty is 1 year."
+    }
+  ],
+  "updated": "2026-12-28"
 }

@@ -1,7 +1,7 @@
 {
   "path": "/auto-cop-system/",
   "title": "Auto COP System Manufacturers in India - Technsys",
-  "description": "The Auto COP (Clean-Out-of-Place) System by Technsys is designed for efficient and automated cleaning of disassembled parts and equipment. Explore automated and efficient cleaning solutions designed",
+  "description": "PLC controlled foam cleaning for fillers, conveyors, cappers and bottle washers. The Technsys Auto COP System rinses, foams and air purges by zone.",
   "kind": "product",
   "blocks": [
     {
@@ -59,7 +59,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -110,5 +110,20 @@
     {
       "text": "Auto COP System"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "Which equipment can the Auto COP System clean?",
+      "a": "It suits moving parts such as fillers, star wheels, cappers, bottle washers, pasteurizers and conveyor chains in food and beverage plants."
+    },
+    {
+      "q": "What are the steps in the automatic cleaning program?",
+      "a": "The system rinses with pressurized water, applies cleaning foam, rinses once or twice more and finishes with an air purge."
+    },
+    {
+      "q": "What utilities does it need on site?",
+      "a": "It needs a 380 to 415 V supply with a 20 amp starter, soft water at a minimum of 10 cubic metres an hour, and compressed air at a minimum of 150 litres a minute and 6 bar."
+    }
+  ],
+  "updated": "2026-12-28"
 }

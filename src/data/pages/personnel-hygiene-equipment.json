@@ -1,7 +1,7 @@
 {
   "path": "/personnel-hygiene-equipment/",
   "title": "Personnel Hygiene Equipment Manufacturers in India - Technsys",
-  "description": "Find leading manufacturers of personnel hygiene equipment in India. Explore high-quality solutions designed to enhance cleanliness and safety in industrial, healthcare, and commercial environments.",
+  "description": "Hand wash stations, hand disinfection, turnstiles, shoe cleaning machines and complete hygiene stations for controlled entry to production areas.",
   "kind": "category",
   "blocks": [
     {
@@ -539,5 +539,20 @@
     {
       "text": "Personnel Hygiene Stations"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What is personnel hygiene equipment?",
+      "a": "Personnel hygiene equipment cleans and disinfects people’s hands and footwear before they enter a production area. The Technsys range covers hand wash stations, hand disinfection stations, shoe cleaning machines, turnstiles and complete hygiene stations."
+    },
+    {
+      "q": "How do you make sure nobody skips a hygiene step?",
+      "a": "Use a hygiene station with a turnstile. On the Technsys Hygiene Station the turnstile stays locked if any step is skipped, and the person has to start again."
+    },
+    {
+      "q": "Which hand wash taps can I choose?",
+      "a": "Technsys hand wash stations come with automatic, knee, foot pedal or manual taps."
+    }
+  ],
+  "updated": "2026-12-28"
 }

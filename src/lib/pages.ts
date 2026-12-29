@@ -13,7 +13,16 @@ export type Page = {
   path: string; kind: 'product' | 'category' | 'india' | 'location' | 'post';
   title: string; description: string; h1: string; blocks: Block[];
   crumbs?: { text: string; href?: string }[]; date?: string; related?: string[];
+  /** Questions shown on the page. Keep answers to facts the page can back up. */
+  faq?: Faq[];
+  /** Main product pages for an article or location page. */
+  products?: string[];
+  /** The specification table looks copied from another product, so it is left out of search data. */
+  specsUnconfirmed?: boolean;
+  /** Last real change, YYYY-MM-DD. Used in the sitemap. */
+  updated?: string;
 };
+export type Faq = { q: string; a: string };
 
 const files = import.meta.glob<{ default: Page }>('../data/pages/*.json', { eager: true });
 export const pages = Object.values(files).map((f) => f.default);
@@ -28,6 +37,22 @@ export function firstImage(blocks: Block[]): Image | undefined {
     if (b.t === 'row') for (const c of b.cols) { const i = firstImage(c.items); if (i) return i; }
   }
 }
+export function allImages(blocks: Block[]): Image[] {
+  return blocks.flatMap((b) => b.t === 'image' ? [b] : b.t === 'gallery' ? b.images : b.t === 'row' ? b.cols.flatMap((c) => allImages(c.items)) : []);
+}
+export function videoIds(blocks: Block[]): string[] {
+  return blocks.flatMap((b) => b.t === 'video' ? [b.id] : b.t === 'row' ? b.cols.flatMap((c) => videoIds(c.items)) : []);
+}
+/** Rows of the "Product Details" table. */
+export function specs(page: Page): [string, string][] {
+  if (page.specsUnconfirmed) return [];
+  const html = (bs: Block[]): string => bs.map((b) => b.t === 'html' ? b.html : b.t === 'row' ? b.cols.map((c) => html(c.items)).join('') : '').join('');
+  const clean = (s: string) => s.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/\s+/g, ' ').trim();
+  const table = html(page.blocks).match(/Product Details:?[\s\S]*?<table>([\s\S]*?)<\/table>/)?.[1] ?? '';
+  return [...table.matchAll(/<tr>\s*<td[^>]*>([\s\S]*?)<\/td>\s*<td[^>]*>([\s\S]*?)<\/td>/g)]
+    .map((m) => [clean(m[1]), clean(m[2])] as [string, string]).filter(([k, v]) => k && v && !/^I Deal In|Read More/.test(k));
+}
+export const guidesFor = (path: string) => pages.filter((p) => (p.kind === 'post' || p.kind === 'india') && p.products?.includes(path));
 export function plainText(blocks: Block[]): string {
   return blocks.map((b) => b.t === 'html' ? b.html.replace(/<[^>]+>/g, ' ')
     : b.t === 'heading' ? b.text : b.t === 'row' ? b.cols.map((c) => plainText(c.items)).join(' ') : '')

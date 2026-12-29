@@ -1,7 +1,7 @@
 {
   "path": "/personnel-entrance-hygiene-station-equipment-manufacturer/",
-  "title": "Personnel Entrance Hygiene Station & Equipment Manufacturer in India",
-  "description": "Discover the top personnel entrance hygiene station and equipment manufacturers in India. Ensure optimal hygiene and safety with advanced equipment for your facility.",
+  "title": "Personnel Entrance Hygiene Station Manufacturer in India",
+  "description": "Personnel entrance hygiene stations and equipment made in India by Technsys to keep contaminants out of clean and production areas.",
   "kind": "india",
   "blocks": [
     {
@@ -56,5 +56,10 @@
     {
       "text": "Personnel Entrance Hygiene Station & Equipment, Manufacturer"
     }
-  ]
+  ],
+  "products": [
+    "/hygiene-station/",
+    "/personnel-hygiene-equipment/"
+  ],
+  "updated": "2024-08-24"
 }

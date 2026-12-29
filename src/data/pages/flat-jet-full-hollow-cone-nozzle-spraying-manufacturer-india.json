@@ -1,7 +1,7 @@
 {
   "path": "/flat-jet-full-hollow-cone-nozzle-spraying-manufacturer-india/",
-  "title": "Flat Jet, Full, Hollow Cone Nozzle & Spraying Manufacturer in India",
-  "description": "Discover leading manufacturers of flat jet, full cone, and hollow cone nozzles in India. Find high-quality spraying equipment designed for precise and efficient application in various industrial and agricultural settings.",
+  "title": "Flat Jet, Full and Hollow Cone Nozzle Manufacturer in India",
+  "description": "Flat jet, full cone and hollow cone nozzles and spraying systems from Technsys in India for cleaning, cooling, coating and misting.",
   "kind": "india",
   "blocks": [
     {
@@ -56,5 +56,10 @@
     {
       "text": "Flat Jet, Full, Hollow Cone Nozzle & Spraying"
     }
-  ]
+  ],
+  "products": [
+    "/high-pressure-jet-washer/",
+    "/high-pressure-washer/"
+  ],
+  "updated": "2024-08-26"
 }

@@ -1,0 +1,8 @@
+---
+import Img from './Img.astro';
+import { byPath, firstImage, type Page } from '../lib/pages';
+interface Props { title: string; paths: string[] }
+const { title, paths } = Astro.props;
+const list = paths.map((p) => { const page = byPath.get(p); if (!page) throw new Error(`No page at ${p}`); return page; }) as Page[];
+---
+{list.length > 0 && <section class="related links wrap"><h2>{title}</h2>{list.every((p) => p.kind === 'post' || p.kind === 'india') ? <ul>{list.map((p) => <li><a href={p.path}>{p.h1}</a></li>)}</ul> : <div>{list.map((p) => { const i = firstImage(p.blocks); return <a href={p.path}>{i && <Img src={i.src} alt="" width={240} />}<h3>{p.h1}</h3></a>; })}</div>}</section>}

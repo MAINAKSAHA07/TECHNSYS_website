@@ -1,7 +1,7 @@
 {
   "path": "/hand-disinfection-station-with-turnstile/",
   "title": "Hand Disinfection Station With Turnstile Manufacturers in India",
-  "description": "Technsys offers a versatile Hand Wash Station designed to meet diverse hygiene needs in various industrial settings. Secure and efficient hygiene solutions designed for industrial, commercial, and healthcare environments.",
+  "description": "Hand disinfection station with a turnstile that lets up to 20 people a minute through, one at a time. SS 304 body, one or two way passage.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -128,5 +128,20 @@
     {
       "text": "Hand Disinfection Station With Turnstile"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "How many people can pass through?",
+      "a": "Up to 20 people a minute, one at a time."
+    },
+    {
+      "q": "What happens in a power failure?",
+      "a": "The turnstile is set up to fail safe if the power goes out."
+    },
+    {
+      "q": "Which disinfectants can it use?",
+      "a": "Alcohol gel, liquid alcohol, liquid soap, hand sanitizers and sterilised iodine."
+    }
+  ],
+  "updated": "2026-12-28"
 }

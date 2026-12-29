@@ -86,5 +86,9 @@
       "t": "html",
       "html": "<p>Technsys hygiene systems are an essential investment for businesses that prioritize cleanliness, safety, and operational efficiency. With advanced technology, durable construction, and customized solutions, these systems help businesses maintain the highest hygiene standards while reducing costs and improving productivity. Whether in food processing, pharmaceuticals, or any other industry, Technsys hygiene systems provide the tools necessary to ensure that equipment, facilities, and products remain clean and safe, contributing to the success and sustainability of your business</p>"
     }
-  ]
+  ],
+  "products": [
+    "/products/"
+  ],
+  "updated": "2025-05-23"
 }

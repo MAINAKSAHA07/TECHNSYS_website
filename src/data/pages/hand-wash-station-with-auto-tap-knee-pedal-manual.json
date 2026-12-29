@@ -1,7 +1,7 @@
 {
   "path": "/hand-wash-station-with-auto-tap-knee-pedal-manual/",
-  "title": "Hand Wash Station With Auto Tap/knee/pedal/manual - Technsys",
-  "description": "Discover leading hand wash station manufacturers in India offering a variety of options including auto tap, knee, pedal, and manual models. Explore reliable and hygienic solutions for industrial, commercial, and healthcare settings.",
+  "title": "Hand Wash Station: Auto, Knee, Pedal or Manual Tap - Technsys",
+  "description": "SS 304 hand wash stations with automatic, knee, foot pedal or manual taps, 2 to 8 litres a minute and a one year warranty. Made in India by Technsys.",
   "kind": "product",
   "blocks": [
     {
@@ -58,7 +58,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -159,5 +159,20 @@
     {
       "text": "Hand Wash Station With Auto Tap/knee/pedal/manual"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "Which tap options are available?",
+      "a": "Automatic, knee, foot pedal and hand operated taps."
+    },
+    {
+      "q": "How much water does it use?",
+      "a": "You can choose a flow rate from 2 to 8 litres a minute."
+    },
+    {
+      "q": "What is it made of?",
+      "a": "SS 304 stainless steel, with a one year warranty."
+    }
+  ],
+  "updated": "2026-12-28"
 }

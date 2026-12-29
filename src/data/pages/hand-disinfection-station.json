@@ -1,7 +1,7 @@
 {
   "path": "/hand-disinfection-station/",
   "title": "Hand Disinfection Station Manufacturers in India - Technsys",
-  "description": "Hand disinfection station manufacturers in India offering advanced and hygienic solutions for industrial, commercial, and healthcare environments. Ensure superior hand hygiene with reliable disinfection stations.",
+  "description": "Hand disinfection stations from Technsys for industrial, commercial and healthcare sites, made for hygienic entry to clean areas. Ask for a quote.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -72,5 +72,12 @@
     {
       "text": "Hand Disinfection Station"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "Can hand disinfection be combined with access control?",
+      "a": "Yes. The Hand Disinfection Station With Turnstile adds a turnstile, and the Hygiene Station also adds hand washing and sole disinfection."
+    }
+  ],
+  "updated": "2026-12-28"
 }

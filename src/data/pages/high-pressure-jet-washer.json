@@ -1,7 +1,7 @@
 {
   "path": "/high-pressure-jet-washer/",
-  "title": "High Pressure Jet Washer - Technsys (Engineering Products)",
-  "description": "Discover leading manufacturers of high pressure jet washers in India. Explore robust and efficient cleaning solutions designed for industrial and commercial applications, delivering powerful and reliable performance.",
+  "title": "High Pressure Jet Washer Manufacturer in India - Technsys",
+  "description": "Trolley mounted high pressure jet washer in SS 304 for vessels, heat exchangers and surfaces. Up to 140 bar at 8 litres a minute, 3 hp three phase.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -99,5 +99,20 @@
     {
       "text": "High Pressure Jet Washer"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What pressure and flow does the jet washer give?",
+      "a": "Up to 140 bar at 8 litres a minute, from a 3 hp three phase motor."
+    },
+    {
+      "q": "What can it clean?",
+      "a": "Vessels, heat exchanger tubes, boiler tubes, surfaces and other industrial equipment."
+    },
+    {
+      "q": "Is it easy to move?",
+      "a": "Yes. It sits on an SS 304 trolley with two fixed and two swivel wheels."
+    }
+  ],
+  "updated": "2026-12-28"
 }

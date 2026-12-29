@@ -1,7 +1,7 @@
 {
   "path": "/high-pressure-washer/",
   "title": "High Pressure Washer Manufacturers in India - Technsys",
-  "description": "Discover leading manufacturers of high pressure washer in India. Explore robust and efficient cleaning solutions ideal for industrial, commercial, and residential applications.",
+  "description": "High pressure washers from Technsys: a trolley jet washer, centralized washing systems and tube cleaning machines that work up to 350 bar.",
   "kind": "category",
   "blocks": [
     {
@@ -236,5 +236,20 @@
     {
       "text": "High Pressure Washer"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What pressure do Technsys high pressure washers reach?",
+      "a": "The trolley mounted jet washer builds up to 140 bar at 8 litres a minute. The tube cleaning machines cover 150 to 350 bar, depending on the model."
+    },
+    {
+      "q": "What are high pressure washers used for in a plant?",
+      "a": "They are used for vessel cleaning, heat exchanger and boiler tube cleaning, surface cleaning and other industrial cleaning jobs."
+    },
+    {
+      "q": "Which machine should I use for boiler and heat exchanger tubes?",
+      "a": "Choose the Tube Cleaning HP Machine. It is made to remove deposits, scale and blockages from tubes and pipelines."
+    }
+  ],
+  "updated": "2026-12-28"
 }

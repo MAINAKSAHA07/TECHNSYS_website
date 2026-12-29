@@ -1,7 +1,7 @@
 {
   "path": "/360-deg-rotary-table-for-fogging-machine/",
   "title": "360 Deg Rotary Table For Fogging Machine - Technsys",
-  "description": "The TechnSys 360° Rotary Table streamlines your disinfection process by maximizing fogging coverage. Contact top suppliers today.",
+  "description": "A 360 degree rotary table that turns while a fogger sprays, so disinfectant mist reaches every side. Works with the TU-17 cold fogger from Technsys.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -99,5 +99,20 @@
     {
       "text": "360 Deg Rotary Table For Fogging Machine"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What does the 360 degree rotary table do?",
+      "a": "It turns while the fogger sprays, so disinfectant mist reaches all sides of the area or the objects being treated."
+    },
+    {
+      "q": "How long does a cycle take?",
+      "a": "About 1 minute, depending on how dirty the items are and what you need."
+    },
+    {
+      "q": "Which fogger is shown with the rotary table?",
+      "a": "The TU-17 cold fogger, which has a 6 litre SS 304 tank and an adjustable flow of 20 to 100 ml a minute."
+    }
+  ],
+  "updated": "2026-12-28"
 }

@@ -1,7 +1,7 @@
 {
   "path": "/tube-cleaning-hp-machine-2/",
   "title": "Tube Cleaning HP Machine Manufacturer in India - Technsys",
-  "description": "Tube Cleaning HP Machine is engineered for precision and efficiency, providing powerful high-pressure cleaning for a variety of tubes and pipelines.",
+  "description": "High pressure tube cleaning machines for boilers, condensers and heat exchangers. Three models from 150 to 350 bar and 18 to 53 litres a minute.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -99,5 +99,20 @@
     {
       "text": "Tube Cleaning HP Machine"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What pressure do the tube cleaning machines reach?",
+      "a": "The three models work at 200 bar and 32 litres a minute, 150 bar and 53 litres a minute, or 350 bar and 18 litres a minute."
+    },
+    {
+      "q": "What can it clean?",
+      "a": "Heat exchanger tubes, boiler tubes, vessels and surfaces."
+    },
+    {
+      "q": "What comes with the machine?",
+      "a": "A 10 m high pressure hose, a trigger gun with safety lock, an unloader valve, a safety valve, a 15 degree flat jet nozzle, a straight jet nozzle and a star delta starter."
+    }
+  ],
+  "updated": "2026-12-28"
 }

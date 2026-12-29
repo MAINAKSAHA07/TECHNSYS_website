@@ -1,7 +1,7 @@
 {
   "path": "/trolley-mounted-cip-station/",
   "title": "Trolley Mounted CIP Station Manufacturers in India - Technsys",
-  "description": "Technsys offers a Trolley Mounted CIP Station designed for efficient and flexible cleaning processes. Explore portable, efficient cleaning solutions designed for easy mobility.",
+  "description": "Mobile CIP station on a stainless steel trolley for small food and pharma plants. Insulated SS 304 or 316 tanks from 150 to 1000 litres.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -103,5 +103,20 @@
     {
       "text": "Trolley Mounted CIP Station"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "Who is the trolley mounted CIP station for?",
+      "a": "Small food and pharma plants that do not need a high level of automation or strong chemicals."
+    },
+    {
+      "q": "What tank sizes are available?",
+      "a": "Insulated SS 304 or 316 tanks from 150 to 1000 litres. A second tank can be added."
+    },
+    {
+      "q": "Which hoses can I choose?",
+      "a": "PTFE with stainless steel braiding, SS 304, SS 316, rubber or PVC."
+    }
+  ],
+  "updated": "2026-12-28"
 }

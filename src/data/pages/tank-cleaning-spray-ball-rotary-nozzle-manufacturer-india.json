@@ -1,7 +1,7 @@
 {
   "path": "/tank-cleaning-spray-ball-rotary-nozzle-manufacturer-india/",
   "title": "Tank cleaning Spray Ball, Rotary Nozzle Manufacturer in India",
-  "description": "Partner with India’s trusted tank cleaning spray ball and rotary nozzle manufacturer in India. Ideal for industrial and commercial use.",
+  "description": "Tank cleaning spray balls and rotary nozzles from Technsys in India for food, beverage, pharmaceutical and chemical processing tanks.",
   "kind": "india",
   "blocks": [
     {
@@ -56,5 +56,10 @@
     {
       "text": "Tank cleaning Spray Ball, Rotary Nozzle"
     }
-  ]
+  ],
+  "products": [
+    "/fixed-cip-station-skid/",
+    "/trolley-mounted-cip-station/"
+  ],
+  "updated": "2024-08-23"
 }

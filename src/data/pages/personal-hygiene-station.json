@@ -86,5 +86,10 @@
       "t": "html",
       "html": "<p>Technsys personal hygiene stations are essential for maintaining cleanliness, safety, and regulatory compliance in any industry. With their durable, hygienic, touchless designs, customizable features, and space-efficient layouts, these stations offer an ideal solution for businesses looking to promote hand hygiene and prevent the spread of contaminants. Whether in a food production plant, healthcare facility, public space, or manufacturing environment, Technsys personal hygiene stations provide a reliable, cost-effective, and compliant way to ensure the safety of employees, customers, and visitors. By investing in a Technsys personal hygiene station, businesses can promote a cleaner, safer, and healthier environment for everyone.</p>"
     }
-  ]
+  ],
+  "products": [
+    "/hygiene-station/",
+    "/personnel-hygiene-equipment/"
+  ],
+  "updated": "2025-05-28"
 }

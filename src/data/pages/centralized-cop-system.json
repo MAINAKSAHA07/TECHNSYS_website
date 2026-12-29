@@ -1,7 +1,7 @@
 {
   "path": "/centralized-cop-system/",
   "title": "Centralized COP System Manufacturers in India - Technsys",
-  "description": "Technsys’ Centralized COP (Clean-Out-of-Place) System is engineered to streamline the cleaning process for disassembled equipment parts across multiple stations.",
+  "description": "A centralized COP system from Technsys that brings consistent cleaning to several stations in a plant and cuts manual work, water and detergent use.",
   "kind": "product",
   "blocks": [
     {
@@ -59,7 +59,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -110,5 +110,17 @@
     {
       "text": "Centralized COP System"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What is a centralized COP system?",
+      "a": "It is a clean out of place system that serves several cleaning stations from one central unit, so every station gets consistent cleaning."
+    },
+    {
+      "q": "When should I choose centralized over de-centralized COP?",
+      "a": "Centralized COP suits large operations that want one system for many stations. De-centralized COP suits plants that want each cleaning station to work on its own."
+    }
+  ],
+  "specsUnconfirmed": true,
+  "updated": "2026-12-28"
 }

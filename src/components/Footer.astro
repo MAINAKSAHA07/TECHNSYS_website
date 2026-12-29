@@ -9,7 +9,7 @@ import Icon from './Icon.astro';
   <div><h2>Useful links</h2><ul>{nav.map((n) => <li><a href={n.href}>{n.text}</a></li>)}</ul></div>
   <div><h2>Products</h2><ul>{products.map((n) => <li><a href={n.href}>{n.text}</a></li>)}</ul></div>
   <div><h2>Contact details</h2>
-    <ul><li><a href={tel(site.phones[0])}>{site.phones[0]}</a></li><li><a href={tel(site.phones[1])}>{site.phones[1]}</a></li><li><a href={`mailto:${site.email}`}>{site.email}</a></li><li><a href={site.directions}>{site.addressFooter}</a></li></ul>
+    <ul><li><a href={tel(site.phones[0])}>{site.phones[0]}</a></li><li><a href={`mailto:${site.email}`}>{site.email}</a></li><li><a href={site.directions}>{site.addressFooter}</a></li></ul>
     <ul class="f-icons" aria-label="Social media"><li><a href={site.whatsapp} aria-label="WhatsApp"><Icon name="whatsapp" /></a></li>{social.map((s) => <li><a href={s.href} aria-label={s.label}><Icon name={s.icon} /></a></li>)}</ul></div>
   <p class="copy"><span>Copyright © {new Date().getFullYear()} Technsys. All rights reserved</span><a href="#top">Back to top</a></p>
 </div></footer>

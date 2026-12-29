@@ -1,7 +1,7 @@
 {
   "path": "/centralized-high-pressure-washing-system/",
   "title": "Centralized High Pressure Washing System Manufacturer in India",
-  "description": "Centralized High Pressure Washing System offers efficient and powerful cleaning solutions for a variety of applications. Contact us for tailored systems and quotes.",
+  "description": "A centralized high pressure washing system from Technsys that delivers high pressure water where it is needed across an industrial site.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -99,5 +99,13 @@
     {
       "text": "Centralized High Pressure Washing System"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What does a centralized high pressure washing system do?",
+      "a": "It delivers high pressure water to the points where it is needed across a site, which cuts labour time and keeps cleaning consistent."
+    }
+  ],
+  "specsUnconfirmed": true,
+  "updated": "2026-12-28"
 }

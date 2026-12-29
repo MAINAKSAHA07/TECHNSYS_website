@@ -4,15 +4,14 @@ import '../styles/site.css';
 import { getImage } from 'astro:assets';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { LIVE, site, social } from '../lib/site';
+import { LIVE, site } from '../lib/site';
+import { organization, website, webPage } from '../lib/schema';
 import { media } from '../lib/media';
-interface Props { title: string; description?: string; image?: string; noindex?: boolean; schema?: object; article?: boolean }
-const { title, description, image = '2024/07/bgcover.jpg', noindex = false, schema, article = false } = Astro.props;
+interface Props { title: string; description?: string; image?: string; noindex?: boolean; schema?: object[]; type?: string; updated?: string; article?: boolean }
+const { title, description, image = '2024/07/bgcover.jpg', noindex = false, schema = [], type, updated, article = false } = Astro.props;
 const url = new URL(Astro.url.pathname, Astro.site).href;
 const og = new URL((await getImage({ src: media(image), format: 'jpeg', width: Math.min(1200, media(image).width), background: '#ffffff' } as any)).src, Astro.site).href;
-const org = { '@context': 'https://schema.org', '@type': 'Organization', name: site.name, url: Astro.site!.href, logo: new URL('/favicon.png', Astro.site).href,
-  email: site.email, telephone: site.phones, foundingDate: String(site.since), sameAs: social.map((s) => s.href),
-  address: { '@type': 'PostalAddress', streetAddress: 'G6/111, Bhumi world industrial park, Pimplas', addressLocality: 'Bhiwandi', addressRegion: 'Maharashtra', postalCode: '421302', addressCountry: 'IN' } };
+const graph = JSON.stringify({ '@context': 'https://schema.org', '@graph': [organization, website, webPage({ url, title, description, image: og, type, updated }), ...schema] }).replace(/</g, '\u003c');
 ---
 <!doctype html>
 <html lang="en" id="top">
@@ -25,10 +24,10 @@ const org = { '@context': 'https://schema.org', '@type': 'Organization', name: s
   <link rel="canonical" href={url} />
   <link rel="icon" type="image/png" href="/favicon.png" />
   <meta name="theme-color" content="#ffffff" />
-  <meta property="og:site_name" content={site.name} /><meta property="og:type" content={article ? 'article' : 'website'} />
+  <meta property="og:locale" content="en_IN" /><meta property="og:site_name" content={site.name} /><meta property="og:type" content={article ? 'article' : 'website'} />
   <meta property="og:title" content={title} />{description && <meta property="og:description" content={description} />}
   <meta property="og:url" content={url} /><meta property="og:image" content={og} /><meta name="twitter:card" content="summary_large_image" />
-  <script type="application/ld+json" is:inline set:html={JSON.stringify(schema ? [org, schema] : org)} />
+  <script type="application/ld+json" is:inline set:html={graph} />
   {LIVE && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${site.analyticsId}`}></script>}
   {LIVE && <script is:inline set:html={`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${site.analyticsId}')`} />}
 </head>

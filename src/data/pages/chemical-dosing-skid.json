@@ -1,7 +1,7 @@
 {
   "path": "/chemical-dosing-skid/",
   "title": "Chemical Dosing Skid Manufacturer in India - Technsys",
-  "description": "A chemical dosing skid is a compact and integrated system used for accurate and controlled dosing of chemicals into industrial processes. These skids are designed to ensure precise mixing and injection of chemicals, enhancing process efficiency and reliability.",
+  "description": "A compact chemical dosing skid from Technsys for controlled mixing and injection of chemicals into industrial processes. SS 316, 1 year warranty.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -99,5 +99,16 @@
     {
       "text": "Chemical Dosing Skid"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What is a chemical dosing skid?",
+      "a": "It is a compact, ready assembled system that mixes and injects chemicals into an industrial process in a controlled way."
+    },
+    {
+      "q": "Can the skid be built to our needs?",
+      "a": "Yes. Technsys tailors dosing skids to specific industry requirements. The minimum order is 1 unit and the warranty is 1 year."
+    }
+  ],
+  "updated": "2026-12-28"
 }

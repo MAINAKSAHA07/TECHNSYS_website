@@ -1,7 +1,7 @@
 {
   "path": "/cleaning-in-place-cip-systems/",
   "title": "Cleaning in Place (CIP) Systems Manufacturers in India - Technsys",
-  "description": "Discover leading manufacturers of Cleaning in Place (CIP) systems in India. Explore advanced, automated cleaning solutions designed for effective and efficient sanitation in various industrial processes.",
+  "description": "Trolley mounted and fixed CIP systems from Technsys that clean tanks, pipes and process equipment without taking them apart. Made in SS 304 and SS 316.",
   "kind": "category",
   "blocks": [
     {
@@ -103,5 +103,20 @@
     {
       "text": "Cleaning in Place (CIP) Systems"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What is cleaning in place (CIP)?",
+      "a": "Cleaning in place is a method of cleaning the inside of pipes, vessels and process equipment without taking them apart. It is faster, needs less labour, is easier to repeat and exposes people to less chemical risk than manual cleaning."
+    },
+    {
+      "q": "What is the difference between CIP and COP?",
+      "a": "CIP cleans equipment where it stands, without taking it apart. COP, or clean out of place, is for parts that are removed or isolated and cleaned separately."
+    },
+    {
+      "q": "Should I choose a trolley mounted or a fixed CIP system?",
+      "a": "A trolley mounted CIP station suits small plants that do not need a high level of automation, and it can move between locations. A fixed CIP skid suits permanent use, with PLC control, sensors, valves and set cleaning programs."
+    }
+  ],
+  "updated": "2026-12-28"
 }

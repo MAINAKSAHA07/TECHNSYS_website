@@ -8,6 +8,9 @@ import QuoteForm from '../components/QuoteForm.astro';
 import { bg } from '../lib/media';
 import { byPath, firstImage } from '../lib/pages';
 import { products, site, tel } from '../lib/site';
+import Faq from '../components/Faq.astro';
+import { faqSchema, videoSchema } from '../lib/schema';
+import faq from '../data/faq.json';
 const poster = (await bg('tube-poster.jpg', 960)).slice(4, -1);
 const catalogue = products.map((c) => ({ ...c, image: firstImage(byPath.get(c.href)!.blocks)! }));
 const services = [
@@ -22,7 +25,7 @@ const testimonials = [
   'Working with TechnSys has been a fantastic experience. Their exceptional customer service and high-quality products make them a standout in the industry. We highly recommend them for all your cleaning and hygiene needs.',
 ];
 ---
-<Base title="Leading Manufacturer of Cleaning Equipment, Hygiene Systems" description="Technsys is a distinguished Manufacturer, Supplier, Exporter, Importer offering an enormous consignment of Cleaning and Hygiene Equipment, Cleaning System Accessories, Chemical Dosing System, Spraying Systems.">
+<Base title="Cleaning and Hygiene Equipment Manufacturer in India | Technsys" description="Technsys makes hygiene stations, CIP and COP systems, high pressure washers, fogging and chemical dosing equipment for food and pharma plants in India." updated="2026-12-28" schema={[faqSchema('/', faq), ...['Hwn_Ff2us7c', 't6OYhVng6Bo', 'aj_M60anbzM'].map(videoSchema)]}>
   <section class="hero">
     <Img src="2024/07/bgcover.jpg" alt="Technician foam washing a stainless steel processing machine" width={1440} sizes="100vw" eager />
     <div class="wrap"><div class="hero-text">
@@ -80,6 +83,9 @@ const testimonials = [
   <section class="wrap"><Ruler label="Testimonials" />
     <h2>Our happy customers</h2>
     <div class="quotes">{testimonials.map((t) => <blockquote><p>{t}</p></blockquote>)}</div>
+  </section>
+  <Faq items={faq} />
+  <section class="wrap">
     <div class="ask"><div><h2>Have you any questions?</h2><p>Our dedicated support team is here to assist you with any inquiries. Feel free to reach out to us for personalized guidance and expert advice.</p></div><a class="btn light" href="/contact-us/">Contact us</a></div>
   </section>
 </Base>

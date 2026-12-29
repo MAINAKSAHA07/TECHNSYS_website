@@ -1,7 +1,7 @@
 {
   "path": "/portable-foaming-machine-foam-nx/",
   "title": "Portable Foaming Machine - Foam NX - Technsys",
-  "description": "The Technsys Foam NX is a portable foaming machine designed for professional applications. It brings you the convenience of a portable design in a high-pressure foaming machine.",
+  "description": "Foam NX portable foaming machine that makes cleaning foam from water, detergent and compressed air. Trolley or wall mounted, with rinsing built in.",
   "kind": "product",
   "blocks": [
     {
@@ -48,7 +48,7 @@
                     {
                       "t": "button",
                       "text": "Get The Best Price",
-                      "href": "https://api.whatsapp.com/send?phone=918767077585&text=Hi"
+                      "href": "https://api.whatsapp.com/send?phone=919833151533&text=Hi"
                     }
                   ]
                 }
@@ -99,5 +99,16 @@
     {
       "text": "Portable Foaming Machine - Foam NX"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What does the Foam NX need to make foam?",
+      "a": "Water at 3 to 4 bar, foaming detergent and compressed air."
+    },
+    {
+      "q": "Can it be mounted on a wall?",
+      "a": "Yes. It comes as a trolley mounted or a wall mounted version."
+    }
+  ],
+  "updated": "2026-12-28"
 }
