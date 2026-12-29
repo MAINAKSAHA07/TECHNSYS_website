@@ -118,5 +118,37 @@
       "a": "A trolley mounted CIP station suits small plants that do not need a high level of automation, and it can move between locations. A fixed CIP skid suits permanent use, with PLC control, sensors, valves and set cleaning programs."
     }
   ],
-  "updated": "2026-12-28"
+  "updated": "2026-12-28",
+  "compare": {
+    "title": "Compare trolley mounted and fixed CIP",
+    "cols": [
+      "Product",
+      "Best for",
+      "Control",
+      "Can be moved",
+      "Material"
+    ],
+    "rows": [
+      {
+        "href": "/trolley-mounted-cip-station/",
+        "cells": [
+          "Trolley Mounted CIP Station",
+          "Small food and pharma plants",
+          "Manual",
+          "Yes, on castor wheels with brakes",
+          "SS 304 or SS 316"
+        ]
+      },
+      {
+        "href": "/fixed-cip-station-skid/",
+        "cells": [
+          "Fixed CIP Station Skid",
+          "Permanent use on a production line",
+          "PLC with 10 inch touch screen",
+          "No, fixed in place",
+          "SS 304 and SS 316"
+        ]
+      }
+    ]
+  }
 }

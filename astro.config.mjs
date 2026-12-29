@@ -13,6 +13,7 @@ for (const p of ['', 'about-us', 'contact-us', 'video']) {
 export default defineConfig({
   site: 'https://www.technsys.com',
   trailingSlash: 'always',
+  build: { inlineStylesheets: 'always' }, // styles travel with the page, so text shows sooner
   integrations: [
     sitemap({
       filter: (page) => !/\/(search|thank-you)\/$/.test(page),

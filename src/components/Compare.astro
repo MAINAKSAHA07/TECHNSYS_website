@@ -1,0 +1,10 @@
+---
+import type { Compare } from '../lib/pages';
+type Props = Compare;
+const { title, cols, rows } = Astro.props;
+---
+<section class="wrap compare"><h2 id="compare">{title}</h2>
+  <div class="scroll" role="region" aria-labelledby="compare" tabindex="0"><table>
+    <thead><tr>{cols.map((c) => <th scope="col">{c}</th>)}</tr></thead>
+    <tbody>{rows.map((r) => <tr>{r.cells.map((c, n) => n === 0 ? <th scope="row">{r.href ? <a href={r.href}>{c}</a> : c}</th> : <td>{c}</td>)}</tr>)}</tbody>
+  </table></div></section>

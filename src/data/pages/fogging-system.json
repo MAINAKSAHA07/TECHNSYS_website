@@ -221,5 +221,55 @@
       "a": "The centralized system makes droplets of about 10 to 50 microns, depending on air pressure and flow. The TU-17 cold fogger handles particles of 0.5 to 10 microns."
     }
   ],
-  "updated": "2026-12-28"
+  "updated": "2026-12-28",
+  "compare": {
+    "title": "Compare fogging systems",
+    "cols": [
+      "Product",
+      "Best for",
+      "Runs on"
+    ],
+    "rows": [
+      {
+        "href": "/trolley-mounted-pneumatic-fogging-machine/",
+        "cells": [
+          "Trolley Mounted Pneumatic Fogging Machine",
+          "Moving between large spaces",
+          "Compressed air"
+        ]
+      },
+      {
+        "href": "/centralized-fogging-system/",
+        "cells": [
+          "Centralized Fogging System",
+          "Several rooms with fixed nozzles",
+          "Compressed air and electricity"
+        ]
+      },
+      {
+        "href": "/electric-ulv-fogger/",
+        "cells": [
+          "Electric ULV Fogger",
+          "Hand carried fogging, indoors or outdoors",
+          "Electricity"
+        ]
+      },
+      {
+        "href": "/360-deg-rotary-table-for-fogging-machine/",
+        "cells": [
+          "360 Deg Rotary Table",
+          "Even coverage on all sides",
+          "Used with a fogging machine"
+        ]
+      },
+      {
+        "href": "/misting-system/",
+        "cells": [
+          "Misting System",
+          "A fine mist for environmental control",
+          "High pressure pumps"
+        ]
+      }
+    ]
+  }
 }

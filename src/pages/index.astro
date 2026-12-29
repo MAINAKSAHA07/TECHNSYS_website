@@ -39,7 +39,7 @@ const testimonials = [
     <div class="intro-text"><h2>Industry experience since {site.since}</h2>
       <p class="lead">We're an award winning company making cleaning and hygiene equipment in standard and custom builds.</p>
       <a class="btn" href="/contact-us/">Let’s work together</a></div>
-    <Img src="2024/07/move-img.png" alt="Technsys hygiene station with turnstile and sole cleaner" width={520} eager />
+    <Img src="2024/07/move-img.png" alt="Technsys hygiene station with turnstile and sole cleaner" width={520} />
   </section>
   <section class="wrap reach">
     <a href={site.directions}><Icon name="pin" /><h3>Get directions</h3><p>{site.addressFooter}</p></a>
@@ -56,7 +56,7 @@ const testimonials = [
 
   <section class="wrap"><Ruler label="What we offer" />
     <div class="section-head"><h2>Delivering precision and excellence in cleaning solutions</h2><p>Our top-tier cleaning and hygiene equipment ensures immaculate results.</p></div>
-    <ul class="catalogue">{catalogue.map((c) => <li><a href={c.href}><div class="plate"><Img src={c.image.src} alt="" width={360} /></div><h3>{c.text}</h3><p>{c.children!.length} products</p></a></li>)}</ul>
+    <ul class="catalogue">{catalogue.map((c) => <li><a href={c.href}><div class="plate"><Img src={c.image.src} alt="" width={360} sizes="(max-width: 767px) 42vw, 360px" /></div><h3>{c.text}</h3><p>{c.children!.length} products</p></a></li>)}</ul>
     <a class="btn alt" href="/products/">Explore all products</a>
   </section>
 

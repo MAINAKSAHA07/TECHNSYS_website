@@ -15,6 +15,8 @@ export type Page = {
   crumbs?: { text: string; href?: string }[]; date?: string; related?: string[];
   /** Questions shown on the page. Keep answers to facts the page can back up. */
   faq?: Faq[];
+  /** Comparison table. Each row starts with a product and its page. */
+  compare?: Compare;
   /** Main product pages for an article or location page. */
   products?: string[];
   /** The specification table looks copied from another product, so it is left out of search data. */
@@ -22,6 +24,7 @@ export type Page = {
   /** Last real change, YYYY-MM-DD. Used in the sitemap. */
   updated?: string;
 };
+export type Compare = { title: string; cols: string[]; rows: { href?: string; cells: string[] }[] };
 export type Faq = { q: string; a: string };
 
 const files = import.meta.glob<{ default: Page }>('../data/pages/*.json', { eager: true });
@@ -36,6 +39,18 @@ export function firstImage(blocks: Block[]): Image | undefined {
     if (b.t === 'gallery') return b.images[0];
     if (b.t === 'row') for (const c of b.cols) { const i = firstImage(c.items); if (i) return i; }
   }
+}
+/** The source text skips heading levels (H2 to H4). Close the gaps so the outline reads properly. */
+export function outline(blocks: Block[]): Block[] {
+  const stack: [number, number][] = [[1, 1]];
+  const level = (n: number) => { if (n === 1) { stack.length = 1; return 1; } while (stack.length > 1 && stack.at(-1)![0] >= n) stack.pop(); const to = stack.at(-1)![1] + 1; stack.push([n, to]); return to; };
+  const walk = (bs: Block[]): Block[] => bs.map((b) => {
+    if (b.t === 'heading' && /^h[1-6]$/.test(b.l)) return { ...b, l: `h${level(+b.l[1])}` };
+    if (b.t === 'html') { let now = 0; return { ...b, html: b.html.replace(/<(\/?)h([1-6])\b/g, (_, end, n) => { if (!end) now = level(+n); return `<${end}h${now}`; }) }; }
+    if (b.t === 'row') return { ...b, cols: b.cols.map((c) => ({ ...c, items: walk(c.items) })) };
+    return b;
+  });
+  return walk(blocks);
 }
 export function allImages(blocks: Block[]): Image[] {
   return blocks.flatMap((b) => b.t === 'image' ? [b] : b.t === 'gallery' ? b.images : b.t === 'row' ? b.cols.flatMap((c) => allImages(c.items)) : []);

@@ -14,6 +14,7 @@ for (const f of files) {
   const ids = new Set([...h.matchAll(/ id="([^"]+)"/g)].map((m) => m[1]));
   for (const [, raw] of h.matchAll(/(?:href|src|action|poster|data-src)="([^"]*)"/g)) {
     const u = raw.replace(/&#38;|&amp;/g, '&');
+    if (/utm_/.test(u)) say(`UTM tag on a link inside the site: ${u}`);
     if (u.startsWith('#')) { if (u.length < 2 || !ids.has(u.slice(1))) say(`dead anchor ${u}`); continue; }
     if (/technsys\.com/.test(u) && !/^mailto|^https:\/\/www\.technsys\.com\//.test(u)) { if (!/linkedin/.test(u)) say(`old-site link ${u}`); }
     if (!u.startsWith('/')) { if (!/^(https:|mailto:|tel:)/.test(u)) say(`odd link "${u}"`); continue; }
@@ -29,6 +30,8 @@ for (const f of files) {
   const page = '/' + f.replace(/index\.html$/, ''), hidden = /^(404|search|thank-you)/.test(f);
   if (!hidden && !h.includes(`rel="canonical" href="https://www.technsys.com${page}"`)) say('wrong canonical address');
   if (hidden === sitemap.includes(`<loc>https://www.technsys.com${page}</loc>`)) say(hidden ? 'should not be in the sitemap' : 'missing from the sitemap');
+  const levels = [...h.replace(/<(header|footer|nav)[\s\S]*?<\/\1>/g, '').matchAll(/<h([1-6])[\s>]/g)].map((m) => +m[1]);
+  const jump = levels.findIndex((l, i) => i && l > levels[i - 1] + 1); if (jump > 0) say(`heading jumps from H${levels[jump - 1]} to H${levels[jump]}`);
   const visible = text(h);
   for (const [, raw] of h.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {
     let data; try { data = JSON.parse(raw); } catch { say('structured data is not valid JSON'); continue; }

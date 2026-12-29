@@ -522,5 +522,63 @@
       "a": "The Auto COP System suits moving parts such as fillers, star wheels, cappers, bottle washers, pasteurizers and conveyor chains. Parts that do not move are cleaned by hand with the hose reel."
     }
   ],
-  "updated": "2026-12-28"
+  "updated": "2026-12-28",
+  "compare": {
+    "title": "Compare COP systems",
+    "cols": [
+      "Product",
+      "Best for",
+      "How it works"
+    ],
+    "rows": [
+      {
+        "href": "/trolley-mounted-pneumatic-foam-cleaning-machine/",
+        "cells": [
+          "Trolley Mounted Pneumatic Foam Cleaning Machine",
+          "Foam cleaning that moves around the plant",
+          "Compressed air makes foam from an 80 litre container"
+        ]
+      },
+      {
+        "href": "/portable-foaming-machine-foam-nx/",
+        "cells": [
+          "Portable Foaming Machine – Foam NX",
+          "Portable foaming, on a trolley or a wall",
+          "Water at 3 to 4 bar, detergent and compressed air"
+        ]
+      },
+      {
+        "href": "/centralized-cop-system/",
+        "cells": [
+          "Centralized COP System",
+          "Large plants with many cleaning stations",
+          "One central system serves every station"
+        ]
+      },
+      {
+        "href": "/de-centralized-cop-system/",
+        "cells": [
+          "De-centralized COP System",
+          "Plants with several processing areas",
+          "Each station rinses, foams and sprays on its own"
+        ]
+      },
+      {
+        "href": "/auto-cop-system/",
+        "cells": [
+          "Auto COP System",
+          "Fillers, conveyors, cappers and bottle washers",
+          "PLC runs rinse, foam, rinse and air purge by zone"
+        ]
+      },
+      {
+        "href": "/drum-washer/",
+        "cells": [
+          "Drum Washer",
+          "Drums, barrels, IBCs and cans",
+          "Jets wash inside and outside in a steel cabinet"
+        ]
+      }
+    ]
+  }
 }

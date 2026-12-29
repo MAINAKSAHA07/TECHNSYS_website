@@ -7,7 +7,7 @@ import type { Block } from '../lib/pages';
 interface Props { blocks: Block[]; eager?: boolean; boxes?: boolean; nested?: boolean; kind?: string }
 const { blocks, eager = false, boxes = false, nested = false, kind } = Astro.props;
 const dark = (c?: string) => c?.toUpperCase().startsWith('#334E98');
-const boxed = (h: string) => boxes && /^\s*<h3/.test(h);
+const boxed = (h: string) => boxes && /^\s*<h[23]/.test(h);
 const pretty = (s: string) => ({ 'Enquire Now': 'Enquire now', 'Get The Best Price': 'Get the best price', 'Read More': 'Read more', 'View Details': 'View details', 'Explore More Peoducts': 'Explore more products', 'Explore More Products': 'Explore more products' })[s.trim()] ?? s;
 ---
 {blocks.map((b, n) => {

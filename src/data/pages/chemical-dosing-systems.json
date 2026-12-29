@@ -256,5 +256,63 @@
       "a": "The chemical dosing tanks come in 60 and 100 litres."
     }
   ],
-  "updated": "2026-12-28"
+  "updated": "2026-12-28",
+  "compare": {
+    "title": "Compare chemical dosing equipment",
+    "cols": [
+      "Product",
+      "What it does",
+      "Material"
+    ],
+    "rows": [
+      {
+        "href": "/chemical-dosing-skid/",
+        "cells": [
+          "Chemical Dosing Skid",
+          "Mixes and injects chemicals from one compact unit",
+          "SS 316"
+        ]
+      },
+      {
+        "href": "/centralized-chemical-dosing-system/",
+        "cells": [
+          "Centralized Chemical Dosing System",
+          "Controls dosing at several points from one place",
+          "Stainless steel"
+        ]
+      },
+      {
+        "href": "/caustic-dosing-system/",
+        "cells": [
+          "Caustic Dosing System",
+          "Mixes and doses caustic soda",
+          "SS 304"
+        ]
+      },
+      {
+        "href": "/chemical-dosing-tanks/",
+        "cells": [
+          "Chemical Dosing Tanks",
+          "Stores and feeds chemicals, 60 or 100 litres",
+          "LLDPE"
+        ]
+      },
+      {
+        "href": "/proportionate-online-dilutor/",
+        "cells": [
+          "Proportionate Online Dilutor",
+          "Dilutes concentrate at a steady ratio",
+          "SS 316"
+        ]
+      },
+      {
+        "href": "/chemical-dosing-pumps/",
+        "cells": [
+          "Chemical Dosing Pumps",
+          "Injects chemical at a controlled rate",
+          "SS 316"
+        ]
+      }
+    ]
+  }
 }

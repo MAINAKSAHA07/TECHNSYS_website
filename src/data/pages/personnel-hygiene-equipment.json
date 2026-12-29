@@ -554,5 +554,79 @@
       "a": "Technsys hand wash stations come with automatic, knee, foot pedal or manual taps."
     }
   ],
-  "updated": "2026-12-28"
+  "updated": "2026-12-28",
+  "compare": {
+    "title": "Compare personnel hygiene equipment",
+    "cols": [
+      "Product",
+      "Cleans hands",
+      "Cleans soles",
+      "Controls entry"
+    ],
+    "rows": [
+      {
+        "href": "/hand-wash-station-with-auto-tap-knee-pedal-manual/",
+        "cells": [
+          "Hand Wash Station",
+          "Yes, washes",
+          "No",
+          "No"
+        ]
+      },
+      {
+        "href": "/hand-disinfection-station/",
+        "cells": [
+          "Hand Disinfection Station",
+          "Yes, disinfects",
+          "No",
+          "No"
+        ]
+      },
+      {
+        "href": "/hand-disinfection-station-with-turnstile/",
+        "cells": [
+          "Hand Disinfection Station With Turnstile",
+          "Yes, disinfects",
+          "No",
+          "Yes, up to 20 people a minute"
+        ]
+      },
+      {
+        "href": "/shoe-cleaning-machine/",
+        "cells": [
+          "Shoe Cleaning Machine",
+          "No",
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "href": "/shoe-cleaning-machine-with-turnstile/",
+        "cells": [
+          "Shoe Cleaning Machine With Turnstile",
+          "No",
+          "Yes",
+          "Yes"
+        ]
+      },
+      {
+        "href": "/turnstile/",
+        "cells": [
+          "Turnstile",
+          "No",
+          "No",
+          "Yes"
+        ]
+      },
+      {
+        "href": "/hygiene-station/",
+        "cells": [
+          "Hygiene Station",
+          "Yes, washes and disinfects",
+          "Yes",
+          "Yes, opens after every step"
+        ]
+      }
+    ]
+  }
 }

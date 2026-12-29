@@ -20,6 +20,7 @@ export function short() {
 }
 export function full() {
   const qa = (f: { q: string; a: string }[] = []) => f.map((x) => `**${x.q}** ${x.a}`).join('\n\n');
+  const table = (path: string) => { const t = byPath.get(path)!.compare; const row = (r: string[]) => `| ${r.join(' | ')} |`; return t ? `${t.title}\n\n${[row(t.cols), row(t.cols.map(() => '---')), ...t.rows.map((r) => row(r.cells))].join('\n')}\n\n` : ''; };
   const product = (path: string) => { const p = byPath.get(path)!, s = specs(p); return [`### ${p.h1}`, url(path), p.description, s.map(([k, v]) => `- ${k}: ${v}`).join('\n'), qa(p.faq)].filter(Boolean).join('\n\n'); };
-  return `${intro}\n## Common questions\n\n${qa(faq)}\n\n${products.map((c) => `## ${c.text}\n\n${url(c.href)}\n\n${qa(byPath.get(c.href)!.faq)}\n\n${c.children!.map((p) => product(p.href)).join('\n\n')}`).join('\n\n')}\n`;
+  return `${intro}\n## Common questions\n\n${qa(faq)}\n\n${products.map((c) => `## ${c.text}\n\n${url(c.href)}\n\n${table(c.href)}${qa(byPath.get(c.href)!.faq)}\n\n${c.children!.map((p) => product(p.href)).join('\n\n')}`).join('\n\n')}\n`;
 }

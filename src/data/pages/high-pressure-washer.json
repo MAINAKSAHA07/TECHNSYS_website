@@ -251,5 +251,52 @@
       "a": "Choose the Tube Cleaning HP Machine. It is made to remove deposits, scale and blockages from tubes and pipelines."
     }
   ],
-  "updated": "2026-12-28"
+  "updated": "2026-12-28",
+  "compare": {
+    "title": "Compare pressure, flow and power",
+    "cols": [
+      "Machine",
+      "Pressure",
+      "Flow",
+      "Motor"
+    ],
+    "rows": [
+      {
+        "href": "/high-pressure-jet-washer/",
+        "cells": [
+          "High Pressure Jet Washer",
+          "Up to 140 bar",
+          "8 litres a minute",
+          "3 hp"
+        ]
+      },
+      {
+        "href": "/tube-cleaning-hp-machine-2/",
+        "cells": [
+          "Tube Cleaning HP Machine, TW14022S",
+          "150 bar",
+          "53 litres a minute",
+          "22 hp"
+        ]
+      },
+      {
+        "href": "/tube-cleaning-hp-machine-2/",
+        "cells": [
+          "Tube Cleaning HP Machine, TW8030S",
+          "200 bar",
+          "32 litres a minute",
+          "20 hp"
+        ]
+      },
+      {
+        "href": "/tube-cleaning-hp-machine-2/",
+        "cells": [
+          "Tube Cleaning HP Machine, TW4550S",
+          "350 bar",
+          "18 litres a minute",
+          "15 hp"
+        ]
+      }
+    ]
+  }
 }

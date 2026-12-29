@@ -7,17 +7,18 @@ import Sidebar from '../components/Sidebar.astro';
 import Icon from '../components/Icon.astro';
 import Img from '../components/Img.astro';
 import Faq from '../components/Faq.astro';
+import Compare from '../components/Compare.astro';
 import Links from '../components/Links.astro';
 import { articleSchema, faqSchema, listSchema, productSchema, videoSchema } from '../lib/schema';
 import { products } from '../lib/site';
-import { pages, byPath, firstImage, guidesFor, videoIds, type Page } from '../lib/pages';
+import { pages, byPath, firstImage, guidesFor, outline, videoIds, type Page } from '../lib/pages';
 export function getStaticPaths() { return pages.map((page) => ({ params: { slug: page.path.slice(1, -1) }, props: { page } })); }
 const page = Astro.props.page as Page;
 const { kind } = page;
 const article = kind === 'post' || kind === 'location';
 const date = page.date && new Date(page.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 // Posts open with a title banner that repeats the headline, so the headline itself is enough.
-const blocks = kind === 'post' ? page.blocks.filter((b) => !(b.t === 'row' && b.bg?.includes('mapind'))) : page.blocks;
+const blocks = outline(kind === 'post' ? page.blocks.filter((b) => !(b.t === 'row' && b.bg?.includes('mapind'))) : page.blocks);
 const related = (page.related ?? []).map((r) => byPath.get(r)).filter(Boolean) as Page[];
 const toProducts = page.products ?? [];
 const guides = kind === 'product' || kind === 'category' ? guidesFor(page.path).map((p) => p.path) : [];
@@ -42,7 +43,8 @@ const schema = [
       <Links title="See the product" paths={toProducts} />
       {related.length > 0 && <section class="related"><h2>You Might Also Like</h2><div>{related.map((r) => { const i = firstImage(r.blocks); return <a href={r.path}>{i && <Img src={i.src} alt="" width={240} />}<h3>{r.h1}</h3></a>; })}</div></section>}
     </article><Sidebar /></div>
-  ) : <div class={`flow ${kind}`}><Blocks blocks={blocks} eager boxes={kind === 'product'} kind={kind} />
+  ) : <div class={`flow ${kind}`} data-product={page.path === '/products/' ? undefined : page.h1}><Blocks blocks={blocks} eager boxes={kind === 'product'} kind={kind} />
+    {page.compare && <Compare {...page.compare} />}
     {page.faq && <Faq items={page.faq} />}
     <Links title={toProducts.length ? 'See the product' : 'Guides'} paths={toProducts.length ? toProducts : guides} /></div>}
 </Base>
